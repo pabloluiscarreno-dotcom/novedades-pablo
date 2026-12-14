@@ -1,0 +1,252 @@
+{
+ "actualizado": "2026-12-11",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y sitios web, monotributo y dólar, y marketing digital e infoproductos en el mundo (Hotmart, Shopify, ClickBank, Gumroad, Kajabi, Thinkific y plataformas similares).",
+ "nota": "Selección hecha con búsqueda web el 11 de diciembre de 2026. Las cotizaciones cambian durante el día.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "Anthropic abre Claude Duet sin lista de espera en más de 150 países",
+     "fuentes": [
+      {
+       "nombre": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "es la app que usás para trabajar con Claude. Salió de la etapa de prueba, pide aprobación con menos frecuencia en correo, calendario y documentos, y acepta reglas fijas para lo que no querés que te pregunte."
+    },
+    {
+     "titulo": "El agente de Gemini para empresas llega a todo el mundo y suma modelos de Claude en Workspace",
+     "fuentes": [
+      {
+       "nombre": "FayerWayer",
+       "url": "https://fayerwayer.com/internet/2026/12/10/google-lleva-su-agente-gemini-a-todo-el-mundo-minis-claude-y-modelos-de-openai-llegan-a-workspace",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "en Workspace Business el administrador puede habilitar Claude (y pronto modelos de OpenAI), y los «minis» automatizan tareas repetidas, como un reporte semanal para un cliente, sin escribir código."
+    },
+    {
+     "titulo": "ChatGPT suma los «Dots», agentes que trabajan en segundo plano, al plan Plus",
+     "fuentes": [
+      {
+       "nombre": "Engadget",
+       "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+       "fecha": "2 de diciembre de 2026"
+      }
+     ],
+     "porque": "con el plan de 20 dólares podés dejar un agente siguiendo una tarea y ver qué hizo en una vista de actividad. Lo que hace descuenta del mismo límite de uso de ChatGPT."
+    },
+    {
+     "titulo": "Meta deja afuera de la API de WhatsApp Business a los asistentes de IA de uso general",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance (24/7 Wall St)",
+       "url": "https://finance.yahoo.com/technology/ai/articles/meta-closing-whatsapp-outside-ai-121815040.html",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "rige desde el lunes 14. Si armás atención por WhatsApp para un cliente con un asistente de IA genérico, conviene revisar que entre en las reglas nuevas de Meta."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Google se prepara para mostrar anuncios dentro de la app de Gemini",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Land",
+       "url": "https://searchengineland.com/google-prepares-to-bring-ads-to-the-gemini-app-503824",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "todavía no hay anuncio oficial ni fecha, pero sería un canal nuevo para clientes como Latin Autos, con anuncios según lo que la gente conversa con la IA."
+    },
+    {
+     "titulo": "Google Ads activa por defecto una barra de «Llamar» o «WhatsApp» sobre la landing",
+     "fuentes": [
+      {
+       "nombre": "PPC News Feed",
+       "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-introduces-featured-actions/",
+       "fecha": "2 de diciembre de 2026"
+      }
+     ],
+     "porque": "aparece cuando alguien llega desde un anuncio de búsqueda en la app de Google. En las cuentas de generación de leads conviene revisar si quedó activa y cómo se miden esos contactos."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Google terminó su actualización contra el spam de diciembre",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "corrió del 8 al 9 de diciembre en todos los idiomas. Vale mirar en Search Console si los sitios WordPress que manejás perdieron tráfico esos días."
+    },
+    {
+     "titulo": "Google une «Fuentes preferidas» y «Seguir» de Discover en una función llamada Favoritos",
+     "fuentes": [
+      {
+       "nombre": "MacRumors",
+       "url": "https://www.macrumors.com/2026/12/01/google-launches-favorites/",
+       "fecha": "1 de diciembre de 2026"
+      }
+     ],
+     "porque": "los sitios que el lector marca como favoritos aparecen más en Top Stories, Discover y las funciones de IA del buscador. A los sitios de noticias que manejás les conviene invitar a sus lectores a agregarlos."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "Monotributo: la cuota de diciembre vence el lunes 21 y ya tiene los montos nuevos",
+     "fuentes": [
+      {
+       "nombre": "MDZ",
+       "url": "https://www.mdzol.com/economia/2026/12/3/arca-las-fechas-que-deben-tener-en-cuenta-los-contribuyentes-en-diciembre-1999683.html",
+       "fecha": "3 de diciembre de 2026"
+      },
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/impuestos/469210-monotributo-arca-cuanto-se-paga-en-diciembre-2026-y-nuevos-topes",
+       "fecha": "17 de noviembre de 2026"
+      }
+     ],
+     "porque": "el 20 cae domingo, así que el vencimiento pasa al 21. Las cuotas y los topes subieron 16,8%, y la categoría A queda en $49.527,18."
+    },
+    {
+     "titulo": "Dólar hoy: el MEP está prácticamente igual que el oficial",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-viernes-11-diciembre-n6354713",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "a media mañana el MEP estaba en $1.653,87 y el oficial del Banco Nación en $1.655 a la venta. Sirve para decidir cómo pasar a pesos lo que cobrás en dólares por Upwork o tu cliente de Estados Unidos."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "Instagram deja de recomendar contenido realista hecho con IA que no esté etiquetado",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+       "fecha": "2 de diciembre de 2026"
+      }
+     ],
+     "porque": "si publicás imágenes o videos realistas hechos con IA, tuyos o de clientes, etiquetalos para no perder alcance. Los perfiles que lo hacen seguido quedan fuera de las recomendaciones."
+    },
+    {
+     "titulo": "ChatGPT Ads permite chatear con el agente de una marca desde el anuncio y compartir su link",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "el link del agente se puede compartir en la web, el email o las redes sin tener una campaña activa. Anticipa cómo se van a vender productos y cursos dentro de los chats de IA."
+    },
+    {
+     "titulo": "Canva lanza Cora, su nueva IA para crear diseños editables",
+     "fuentes": [
+      {
+       "nombre": "Nation Thailand (comunicado de Canva)",
+       "url": "https://nationthailand.com/pr-news/pr-news/40074512",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "arma piezas editables a partir de un brief y las adapta a varios formatos en una sola conversación, útil para creatividades de anuncios y materiales de cursos. Llega a todo el mundo de forma escalonada desde hoy."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "Los cursos sobre IA vendieron 27,2 millones de dólares en Hotmart en 2025",
+     "fuentes": [
+      {
+       "nombre": "Es Noticia MX",
+       "url": "https://esnoticia.mx/2026/12/cursos-de-inteligencia-artificial-generaron-mas-de-27-millones-de-dolares-en-hotmart-durante-2025/",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "según un informe de Hotmart, es casi ocho veces más que en 2023 y ya son unos 4.000 creadores vendiendo cursos de IA. Muestra que enseñar IA tiene demanda para tu proyecto de infoproducto."
+    },
+    {
+     "titulo": "Hotmart permite pagar cursos en cuotas quincenales sin tarjeta en México",
+     "fuentes": [
+      {
+       "nombre": "Geek and Life",
+       "url": "https://geekandlife.com.mx/2026/12/09/hotmart-kueski-pay-mexico-cursos-pago-quincenas/",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "con Kueski Pay el comprador divide el pago de 2 a 12 quincenas, previa aprobación. Si vendés a México puede destrabar ventas; por ahora es solo para ese país."
+    },
+    {
+     "titulo": "Las tiendas de Shopify vendieron 18.100 millones de dólares entre Black Friday y Cyber Monday",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/",
+       "fecha": "1 de diciembre de 2026"
+      }
+     ],
+     "porque": "fue 24% más que en 2025, y los pedidos que llegaron desde canales de IA se multiplicaron por 6,6. Muestra que vender productos, también digitales, empieza a pasar por los chats de IA."
+    },
+    {
+     "titulo": "Thinkific lanza Thinker, un asistente de IA que responde a los alumnos",
+     "fuentes": [
+      {
+       "nombre": "Kalkine Media",
+       "url": "https://kalkinemedia.com/ca/stocks/artificial-intelligence/thinkific-labs-inc-tsxthnc-moves-upmarket-with-ai-teaching-assistant",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "contesta dudas sobre el contenido del curso con el tono que elija el creador, y se vende como complemento pago. Es el tipo de soporte que puede sostener un curso sin sumar personal."
+    },
+    {
+     "titulo": "Gumroad se queda con las ventas digitales del marketplace de ArtStation desde el 18 de diciembre",
+     "fuentes": [
+      {
+       "nombre": "Digital Production",
+       "url": "https://digitalproduction.com/2026/12/02/artstation-marketplace-gumroad-migration/",
+       "fecha": "2 de diciembre de 2026"
+      }
+     ],
+     "porque": "los vendedores de ArtStation pasan a cobrar con Gumroad, mientras los perfiles siguen en ArtStation. Gumroad suma un gran volumen de creadores y se consolida como opción para vender productos digitales."
+    }
+   ]
+  }
+ ]
+}

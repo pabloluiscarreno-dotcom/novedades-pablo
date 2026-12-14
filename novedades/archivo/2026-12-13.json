@@ -1,0 +1,368 @@
+{
+ "actualizado": "2026-12-13",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y sitios web, monotributo y dólar, y marketing digital e infoproductos en el mundo (Hotmart, Shopify, ClickBank, Gumroad, Kajabi, Thinkific y plataformas similares).",
+ "nota": "Selección hecha con búsqueda web el domingo 13 de diciembre de 2026. Como es fin de semana hubo pocas novedades nuevas, así que sumé notas de los últimos días que no habían salido antes. Hay 20 noticias de tus temas, pero solo 9 de marketing e infoproductos: no encontré más que fueran nuevas y confiables, y no rellené con notas viejas. En infoproductos, dos noticias de Teachable son del 27 de noviembre. Los mercados no operan el fin de semana, así que los datos son del cierre del viernes 11.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "Gemini suma plugins, con uno para pequeños negocios que compara tus precios y reseñas con los de la competencia",
+     "fuentes": [
+      {
+       "nombre": "ProPakistani",
+       "url": "https://propakistani.pk/2026/12/12/googles-gemini-can-now-check-visa-rules-book-trips-and-compare-your-prices-with-rivals/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "el plugin Business también repasa los resultados del mes, prepara reuniones con clientes y redacta posteos. Se activa a mano desde Personalizar en la app de Gemini y sirve para armar análisis de competencia rápidos para clientes de NIGOZ."
+    },
+    {
+     "titulo": "Gemini en Chrome elige solo la habilidad guardada que corresponde y acepta archivos de referencia",
+     "fuentes": [
+      {
+       "nombre": "ProPakistani",
+       "url": "https://propakistani.pk/2026/12/12/google-chrome-can-now-learn-how-you-like-things-done/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "podés adjuntar a cada habilidad tu guía de estilo o una plantilla, y Chrome importa y exporta en el formato SKILL.md, el mismo que usa Claude. Así una tarea repetida para un cliente queda armada una vez y sirve en las dos herramientas."
+    },
+    {
+     "titulo": "El detector SynthID de Google ahora muestra cómo se creó o editó una imagen, un video o un audio",
+     "fuentes": [
+      {
+       "nombre": "ProPakistani",
+       "url": "https://propakistani.pk/2026/12/12/google-just-made-ai-generated-photos-and-videos-harder-to-hide/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "lee las credenciales de contenido C2PA, que indican si hubo cámara, qué apps de edición se usaron y si intervino IA generativa. Las redes ya usan esos datos para etiquetar o frenar contenido, así que conviene saber qué dejan ver las piezas que entregás."
+    },
+    {
+     "titulo": "Tres modelos de IA recibieron 1.000 dólares cada uno para armar negocios reales y ninguno de los 15 dio ganancia",
+     "fuentes": [
+      {
+       "nombre": "The Decoder",
+       "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "Claude Fable 5.2 fue el que más vendió, pero ningún emprendimiento cerró en positivo. Es un buen recordatorio de que la IA acelera el trabajo y todavía necesita alguien con criterio comercial, que es lo que vendés vos."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Meta empezó a mostrar en Reels los carruseles con formato de colección, salvo que lo desactives",
+     "fuentes": [
+      {
+       "nombre": "Gupta Media",
+       "url": "https://thread.guptamedia.com/p/ctv-truecpm-youtube-co-views-pinterest-microsoft-advertising",
+       "fecha": "4 de diciembre de 2026"
+      }
+     ],
+     "porque": "el cambio corre desde el 11 de diciembre y es automático. Si una creatividad de carrusel no se ve bien en vertical, conviene revisar las Opciones de visualización del formato en las campañas de tus clientes."
+    },
+    {
+     "titulo": "Meta pide un solo evento calificado en 30 días para optimizar leads de clic a WhatsApp",
+     "fuentes": [
+      {
+       "nombre": "Gupta Media",
+       "url": "https://thread.guptamedia.com/p/ctv-truecpm-youtube-co-views-pinterest-microsoft-advertising",
+       "fecha": "4 de diciembre de 2026"
+      }
+     ],
+     "porque": "antes hacían falta 10 o más. Las cuentas chicas que venden por WhatsApp ahora pueden usar la optimización por calidad de lead casi de entrada."
+    },
+    {
+     "titulo": "Google Ads activa por defecto la extracción de imágenes de la landing en las campañas Performance Max nuevas",
+     "fuentes": [
+      {
+       "nombre": "Gupta Media",
+       "url": "https://thread.guptamedia.com/p/ctv-truecpm-youtube-co-views-pinterest-microsoft-advertising",
+       "fecha": "4 de diciembre de 2026"
+      }
+     ],
+     "porque": "pasa aunque tengas las imágenes dinámicas apagadas en la cuenta; las campañas que ya existen no cambian. Si la web del cliente tiene fotos flojas o viejas, revisalo antes de lanzar."
+    },
+    {
+     "titulo": "Google prueba anuncios en búsquedas de investigación temprana, cuando la persona todavía no decidió qué comprar",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+       "fecha": "8 de diciembre de 2026"
+      }
+     ],
+     "porque": "lo confirmó Nick Fox, de Google, sin dar formato ni anunciantes. Además, las campañas de Búsqueda, Shopping y PMax ya pueden salir en AI Overviews y AI Mode sin opción de excluirlas aparte."
+    },
+    {
+     "titulo": "Un estudio de Adalysis: los textos escritos por el anunciante convierten mejor que los que genera AI Max",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Land",
+       "url": "https://searchengineland.com/advertiser-created-ad-copy-outperforms-google-ai-max-assets-study-finds-504072",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "miró más de 15.000 grupos de anuncios. Los titulares de la IA a veces ganan en CTR, pero los tuyos ganan en conversiones, así que vale seguir escribiendo bien los anuncios aunque actives AI Max."
+    },
+    {
+     "titulo": "OpenAI ofrece créditos publicitarios para que las marcas inviertan en anuncios de ChatGPT antes de fin de año",
+     "fuentes": [
+      {
+       "nombre": "Digiday",
+       "url": "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "a los anunciantes chicos les dan 500 dólares en crédito si invierten la misma suma, hasta el 31 de diciembre. Es una forma barata de probar el canal con algún cliente."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Google prueba en AI Mode un carrusel «Where to learn more» con links a sitios, redes y artículos",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "aparece al final de la respuesta, debajo de un anuncio. Es otra vía para que los sitios de tus clientes reciban clics desde la búsqueda con IA, aunque está escondida."
+    },
+    {
+     "titulo": "La API de Search Console ya entrega los datos de clics e impresiones de AI Overviews y AI Mode",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Land",
+       "url": "https://searchengineland.com/google-search-console-api-gains-ai-performance-data-and-platform-properties-support-504035",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "hay datos desde el 18 de mayo y también de perfiles de YouTube, Instagram, TikTok y X. Te permite sumar el tráfico de IA a los reportes automáticos que mandás a clientes."
+    },
+    {
+     "titulo": "Estudio en 143 sitios: los clics desde AI Overviews y AI Mode suben 1% y los de búsqueda tradicional caen 14%",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Land",
+       "url": "https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770",
+       "fecha": "4 de diciembre de 2026"
+      }
+     ],
+     "porque": "la IA ya es el 13,6% de los clics de Google del sitio típico, y solo crecieron e-commerce y software B2B. Sirve para explicar a un cliente por qué baja el tráfico orgánico aunque mantenga posiciones."
+    },
+    {
+     "titulo": "El plugin de IA de WordPress llega a la 1.6 con AI Workspace, un chat que busca en tu sitio y propone borradores",
+     "fuentes": [
+      {
+       "nombre": "Gutenberg Times",
+       "url": "https://gutenbergtimes.com/release-week-7-2-wp-cli-3-0-gutenberg-24-6-weekend-edition-381/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "todo cambio espera tu aprobación y el administrador puede limitarlo por rol. Corrige dos fallas de seguridad, así que si lo tenés instalado en algún sitio conviene actualizarlo ya."
+    },
+    {
+     "titulo": "Sale WP-CLI 3.0, la primera versión mayor desde 2018, con comandos para IA, bloques y salud del sitio",
+     "fuentes": [
+      {
+       "nombre": "Gutenberg Times",
+       "url": "https://gutenbergtimes.com/release-week-7-2-wp-cli-3-0-gutenberg-24-6-weekend-edition-381/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "si manejás varios WordPress por línea de comandos, ahora exige PHP 7.2.24 o superior y después de actualizar hay que correr wp package update."
+    },
+    {
+     "titulo": "Gutenberg 24.6 suma un panel para rotar, escalar y mover bloques, y pies de foto en la vista ampliada",
+     "fuentes": [
+      {
+       "nombre": "Gutenberg Times",
+       "url": "https://gutenbergtimes.com/release-week-7-2-wp-cli-3-0-gutenberg-24-6-weekend-edition-381/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "son mejoras de diseño que vas a ver en los sitios con temas de bloques. También agrega bordes y sombras al logo y al bloque de video."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "El Tesoro renovó solo el 91,2% de la deuda en la última licitación en pesos del año",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/finanzas/471878-caputo-no-pudo-renovar-toda-la-deuda-en-la-ultima-licitacion-del-ano.amp",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "quedaron unos $1,29 billones en la calle, justo cuando sube la demanda de pesos por aguinaldos y fiestas. En enero el Tesoro tiene que comprar dólares para pagar más de 4.400 millones de vencimientos, algo a mirar si cobrás en dólares."
+    },
+    {
+     "titulo": "El riesgo país cerró la semana arriba de los 930 puntos y los bonos en dólares cayeron",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/finanzas/471819-como-cotizan-hoy-11-de-diciembre-el-merval-adrs-bonos-y-riesgo-pais.amp",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "el indicador de JP Morgan subió 1% el viernes. Un riesgo país alto suele anticipar más presión sobre el dólar en las próximas semanas."
+    },
+    {
+     "titulo": "El Presupuesto 2027 se vota en el Senado el 17 y en Diputados el 22 de diciembre",
+     "fuentes": [
+      {
+       "nombre": "Forbes Argentina",
+       "url": "https://www.forbesargentina.com/today/presupuesto-2027-gobierno-consiguio-dictamen-senado-buscara-aprobarlo-proxima-semana-n104383",
+       "fecha": "diciembre de 2026"
+      }
+     ],
+     "porque": "el Gobierno proyecta para 2027 una inflación de 18% y un dólar oficial de $1.847,60 en diciembre. Es una referencia útil para fijar en pesos o en dólares tus precios del año que viene."
+    },
+    {
+     "titulo": "Monotributo: la recategorización de febrero usa lo facturado de enero a diciembre de 2026 y vence el 5 de febrero",
+     "fuentes": [
+      {
+       "nombre": "El Liberal",
+       "url": "https://www.elliberal.com.ar/nota/100394/2026/12/monotributo-arca-en-diciembre-2026--cuanto-se-paga-cuando-vence-y-que-tener-en-cuenta",
+       "fecha": "8 de diciembre de 2026"
+      }
+     ],
+     "porque": "lo que factures en estas semanas define tu categoría de 2027. Antes de emitir las últimas facturas del año conviene mirar cuánto te queda hasta el tope de tu categoría."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "TikTok prueba un recuadro con los comentarios más votados dentro de los resultados de búsqueda",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "si se amplía, comentar bien en videos de tu nicho puede darte visibilidad en búsquedas. También cambia lo que la gente ve al buscar una marca o un producto de un cliente."
+    },
+    {
+     "titulo": "El CEO de YouTube pide que «creador» sea reconocido como profesión y que los estudios de creadores accedan a beneficios fiscales",
+     "fuentes": [
+      {
+       "nombre": "YouTube (blog oficial)",
+       "url": "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/",
+       "fecha": "8 de diciembre de 2026"
+      }
+     ],
+     "porque": "por ahora es una propuesta para Estados Unidos. Marca hacia dónde va la economía de creadores, que es el mismo mundo en el que vas a vender tu infoproducto."
+    },
+    {
+     "titulo": "Salesforce: la IA influyó en 77.500 millones de dólares de ventas online durante la Cyber Week",
+     "fuentes": [
+      {
+       "nombre": "Salesforce",
+       "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+       "fecha": "3 de diciembre de 2026"
+      }
+     ],
+     "porque": "uno de cada cinco compradores empezó la búsqueda en una herramienta de IA y gastó 27% más. Las redes trajeron el 22% del tráfico y los pedidos de TikTok Shop crecieron 500% el Black Friday."
+    },
+    {
+     "titulo": "WPP prevé que los anuncios dentro de respuestas de IA pasen de 9.800 a 22.900 millones de dólares en 2027",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Land",
+       "url": "https://searchengineland.com/ai-answer-ads-forecast-double-2027-503872",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "todavía son el 3,5% de la publicidad en buscadores, pero crecen rápido. Es un servicio nuevo que podés empezar a ofrecer a clientes en 2027."
+    },
+    {
+     "titulo": "Instagram deja que los creadores elegibles enlacen productos en posteos y Reels, con el doble de clics que el link de la bio",
+     "fuentes": [
+      {
+       "nombre": "Gupta Media",
+       "url": "https://thread.guptamedia.com/p/ctv-truecpm-youtube-co-views-pinterest-microsoft-advertising",
+       "fecha": "4 de diciembre de 2026"
+      }
+     ],
+     "porque": "el dato es de Meta. Si tu cuenta o la de un cliente es elegible, es una forma directa de llevar tráfico a una tienda o a la página de venta de un curso."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "Gumroad separa su comisión: 10% + 0,50 dólares por venta directa más el procesamiento del pago, y 30% en Discover",
+     "fuentes": [
+      {
+       "nombre": "Gumroad (centro de ayuda)",
+       "url": "https://gumroad.com/help/article/66-gumroads-fees",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "con tarjeta de EE. UU. el total queda cerca de 12,9% + 0,80 dólares. Si en un mes superás 20.000 dólares, las ventas siguientes bajan a 5% + 0,50. Conviene tenerlo en la cuenta al comparar dónde vender tu infoproducto."
+    },
+    {
+     "titulo": "Teachable lanza su propio sistema de cobros sobre Stripe, con un paquete Global que suma 2,8% por venta",
+     "fuentes": [
+      {
+       "nombre": "Teachable",
+       "url": "https://www.teachable.com/blog/teachable-payments",
+       "fecha": "27 de noviembre de 2026"
+      }
+     ],
+     "porque": "es el medio de pago por defecto en 41 países, como Estados Unidos, México y casi toda Europa. En los países que no están en la lista hay que usar una pasarela propia y manejar los impuestos por tu cuenta, así que conviene chequear si Argentina entra antes de elegir plataforma."
+    },
+    {
+     "titulo": "Teachable renueva su app móvil, suma certificados para LinkedIn y traduce toda la escuela, incluido el checkout, al español",
+     "fuentes": [
+      {
+       "nombre": "Teachable",
+       "url": "https://www.teachable.com/blog/whats-new-at-teachable",
+       "fecha": "27 de noviembre de 2026"
+      }
+     ],
+     "porque": "la app permite ver clases sin conexión y con notificaciones. Para un curso en español, que el checkout también esté traducido ayuda a no perder ventas."
+    },
+    {
+     "titulo": "LearnWorlds acepta pagos con OXXO en México y centraliza los pedidos de arrepentimiento de compra de la UE",
+     "fuentes": [
+      {
+       "nombre": "LearnWorlds",
+       "url": "https://www.learnworlds.com/whats-new/",
+       "fecha": "1 de diciembre de 2026"
+      }
+     ],
+     "porque": "OXXO es efectivo en tiendas, clave en México para quien no usa tarjeta. Muestra que las plataformas de cursos se están adaptando a medios de pago locales de Latinoamérica."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "actualizado": "2026-12-14",
+ "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
+ "nota": "Selección hecha con búsqueda web el 14 de diciembre de 2026, sin repetir notas de la edición anterior. Cada nota se leyó en su fuente. Hay pocas noticias argentinas nuevas desde el 12; por eso varias son de España, Chile, Uruguay y EE.UU. Las ideas de producto son sugerencias para tus infoproductos.",
+ "secciones": [
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "titulo": "Salud física y mental",
+   "noticias": [
+    {
+     "titulo": "El cuerpo no envejece parejo: hay dos saltos fuertes, cerca de los 44 y de los 60 años",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/salud/2026/12/09/a-que-edad-se-envejece-mas-rapido-un-estudio-revelo-dos-momentos-clave/", "fecha": "9 de diciembre de 2026"}],
+     "porque": "un estudio de Stanford en Nature Aging siguió a 108 personas y vio que a los 60 cambian el manejo del azúcar, los riñones y las defensas; los autores aclaran que es un mapa preliminar.",
+     "idea": "un chequeo guiado «Llegaste a los 60: qué revisar este año», con lista de estudios y hábitos para llevar al médico."
+    },
+    {
+     "titulo": "Sentirse bien con la propia vida se asocia con vivir más, según The Lancet",
+     "fuentes": [{"nombre": "iProfesional", "url": "https://www.iprofesional.com/estilo-de-vida/471965-la-clave-para-vivir-mas-que-no-depende-del-dinero-segun-un-estudio-de-the-lancet", "fecha": "14 de diciembre de 2026"}],
+     "porque": "el trabajo con 86.454 adultos de 25 países vincula el bienestar, los vínculos y tener un propósito con menos mortalidad, aun con ingresos moderados; es una asociación, no una receta.",
+     "idea": "un módulo de Nido vacío sobre «encontrar un propósito nuevo» cuando los hijos ya no ocupan el día."
+    },
+    {
+     "titulo": "Un programa de hábitos en 11 países de América Latina mejoró la memoria de personas en riesgo",
+     "fuentes": [{"nombre": "Northern Kentucky Tribune (Kentucky Health News)", "url": "https://nkytribune.com/2026/12/five-things-we-learned-about-alzheimers-disease-in-2026/", "fecha": "7 de diciembre de 2026"}],
+     "porque": "el estudio LatAm-FINGERS (1.065 adultos) combinó ejercicio, dieta, entrenamiento mental y control del corazón, y ese grupo mejoró un 55% más en las pruebas de memoria.",
+     "idea": "un reto de 8 semanas «Cuidá tu cabeza» con los cuatro pilares del estudio, adaptado a la vida argentina."
+    },
+    {
+     "titulo": "Subir escaleras no gasta más la rodilla con artrosis, aunque puede doler más",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/generacion-silver/2026/12/14/subir-escaleras-agrava-la-artrosis-de-las-rodillas/", "fecha": "14 de diciembre de 2026"}],
+     "porque": "la nota explica que dejar de moverse empeora la rigidez y que fortalecer el cuádriceps ayuda; es un miedo muy común en este público.",
+     "idea": "un video corto de mitos y verdades sobre las rodillas, con 3 ejercicios simples para hacer en casa."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo y dinero",
+   "titulo": "Trabajo, ingresos y jubilación",
+   "noticias": [
+    {
+     "titulo": "Diciembre para los jubilados: aumento del 2,17%, aguinaldo y un bono todavía sin confirmar",
+     "fuentes": [{"nombre": "Canal 26", "url": "https://www.canal26.com/economia/2026/12/05/anses-las-4-novedades-que-tendran-los-jubilados-en-diciembre-de-2026-y-por-que-podrian-cobrar-mas-de-750000-antes-de-navidad/", "fecha": "5 de diciembre de 2026"}],
+     "porque": "la mínima pasa a unos $453.800 y, con aguinaldo y el bono de $70.000 si se paga, quien cobra la mínima recibiría cerca de $750.000 antes de Navidad.",
+     "idea": "una planilla simple «cómo estirar el aguinaldo» para jubilados y para hijos que ayudan a sus padres."
+    },
+    {
+     "titulo": "Sin moratoria, las nuevas jubilaciones cayeron 43% y muchos mayores siguen trabajando en negro",
+     "fuentes": [{"nombre": "elDiarioAR", "url": "https://www.eldiarioar.com/economia/no-pais-viejos-jubilados-no-acceden-minima-remedios-deben-trabajar-sufren-violencia_1_13679864.html", "fecha": "23 de noviembre de 2026"}],
+     "porque": "solo 1 de cada 4 argentinos llega a la edad de retiro con 30 años de aportes, más de 600.000 jubilados trabajan sin registrar y la mínima con bono cubre un cuarto de la canasta del jubilado.",
+     "idea": "una guía para quienes tienen 55 a 64: cómo revisar tus aportes hoy y qué opciones hay si no llegás a los 30 años."
+    },
+    {
+     "titulo": "En España, el 78% de los mayores de 55 sintió que su edad le cerró puertas al buscar trabajo",
+     "fuentes": [{"nombre": "Hablando en Plata", "url": "https://www.hablandoenplata.es/experiencia/78-mayores-55-anos-sentido-discriminado-edad-buscar-trabajo_202611276b0970e350b7057c6d17ec18.html", "fecha": "27 de noviembre de 2026"}],
+     "porque": "la encuesta de la consultora ISPROX pone a la edad como la principal barrera para el 53%, por encima de la falta de ofertas o de contactos.",
+     "idea": "un taller de búsqueda laboral +50 centrado en la red de contactos, que es lo que más pesa cuando la edad juega en contra."
+    },
+    {
+     "titulo": "Nueva York arma jornadas para que los mayores aprendan IA y búsqueda de empleo",
+     "fuentes": [{"nombre": "El Diario NY", "url": "https://eldiariony.com/2026/12/13/la-ciudad-de-nueva-york-no-quiere-jubilar-a-sus-adultos-mayores-del-futuro-les-ensena-ia/", "fecha": "13 de diciembre de 2026"}],
+     "porque": "los talleres de la oficina de la ciudad para mayores incluyeron IA, CV y Excel; según AARP, el uso de IA entre mayores de 50 en EE.UU. pasó del 30% al 44% en un año.",
+     "idea": "un pack «Volver a postularte con IA»: CV, carta y preparación de entrevista, con prompts listos."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "titulo": "Tecnología, IA y seguridad",
+   "noticias": [
+    {
+     "titulo": "En Chile, solo el 17% de los mayores de 60 usó alguna vez inteligencia artificial",
+     "fuentes": [{"nombre": "Cooperativa", "url": "https://www.cooperativa.cl/noticias/pais/poblacion/encuesta-cep-la-brecha-generacional-en-el-uso-de-ia-llega-a-70-puntos/2026-12-01/104415.html", "fecha": "1 de diciembre de 2026"}],
+     "porque": "la encuesta del CEP (1.495 personas) muestra 70 puntos de diferencia con los jóvenes, y que entre los 45 y 59 años la usa apenas la mitad.",
+     "idea": "un curso de IA desde cero para la franja de 45 a 65, que es la que está en el medio y todavía trabaja."
+    },
+    {
+     "titulo": "Casi la mitad de los mayores de 55 en España ya le pide consejo a la IA antes de comprar",
+     "fuentes": [{"nombre": "65YMÁS", "url": "https://www.65ymas.com/economia/consumo/casi-mitad-senior-ya-piden-consejo-ia-antes-comprar_87103_102.html", "fecha": "10 de noviembre de 2026"}],
+     "porque": "el Observatorio Cetelem encontró que el 29% la usa a diario y la aprovecha sobre todo para viajes; a la vez, el 35% nunca la probó.",
+     "idea": "un contenido «Usá la IA para comprar y viajar mejor», como gancho de entrada a un curso de IA para mayores."
+    },
+    {
+     "titulo": "ANSES vuelve a alertar por estafas que vacían cuentas con falsos beneficios",
+     "fuentes": [{"nombre": "Conclusión", "url": "https://www.conclusion.com.ar/info-general/anses-alerta-a-jubilados-y-pensionados-por-estafas-y-vaciamiento-de-cuentas-que-hacer/12/2026/", "fecha": "11 de diciembre de 2026"}],
+     "porque": "los estafadores ofrecen aumentos o pagos extra por teléfono, mensaje o redes y piden claves; ANSES no pide datos por esas vías y sus trámites son gratis.",
+     "idea": "una tarjeta imprimible para la heladera: «ANSES nunca te pide claves», para regalar como lead magnet."
+    },
+    {
+     "titulo": "Diciembre trae estafas con voces clonadas por IA que imitan a familiares",
+     "fuentes": [{"nombre": "Publimetro México", "url": "https://www.publimetro.com.mx/noticias/2026/12/02/fraudes-diciembre-robo-aguinaldo-paquete-fantasma-ia/", "fecha": "2 de diciembre de 2026"}],
+     "porque": "con unos segundos de audio se imita la voz de un hijo o del banco para pedir transferencias urgentes; la defensa es cortar y llamar al número de siempre.",
+     "idea": "un módulo para Abuelos esclavos y para hijos: la «palabra secreta familiar» contra el cuento del familiar en apuros."
+    },
+    {
+     "titulo": "En México advierten por fraudes contra adultos mayores con el aguinaldo y las pensiones",
+     "fuentes": [{"nombre": "Expansión", "url": "https://expansion.mx/finanzas-personales/2026/12/06/aguinaldo-pensiones-fraudes-digitales-adultos-mayores", "fecha": "6 de diciembre de 2026"}],
+     "porque": "la policía cibernética mexicana enumera las trampas de fin de año: falsas ofertas, paquetes retenidos, falsos ejecutivos de banco y supuestos bonos de pensión, las mismas que circulan acá.",
+     "idea": "un checklist de fin de año «5 mensajes que nunca tenés que contestar», para difundir en redes antes de Navidad."
+    }
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": "Familia y vida",
+   "titulo": "Familia, pareja y vínculos",
+   "noticias": [
+    {
+     "titulo": "Los mayores que pasan tiempo a diario con chicos tienen 28% menos riesgo de morir",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/salud/ciencia/2026/12/13/los-adultos-mayores-que-interactuan-a-diario-con-ninos-tienen-un-28-menos-de-riesgo-de-muerte-segun-un-estudio/", "fecha": "13 de diciembre de 2026"}],
+     "porque": "el estudio de Stanford con 6.775 mayores de 50 seguidos 12 años vio la asociación con y sin nietos propios; no prueba causa, pero valora el tiempo con chicos.",
+     "idea": "un ángulo para Abuelos esclavos: cuidar a los nietos sí, pero eligiendo el cómo, para que sume y no agote."
+    },
+    {
+     "titulo": "Llegó a Buenos Aires Vermut, una red para que los mayores de 55 armen salidas entre ellos",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/generacion-silver/2026/12/13/vermut-la-plataforma-que-llego-a-argentina-despues-de-los-55-hay-muchisimas-ganas-de-conocer-gente-aprender-y-seguir-haciendo-cosas/", "fecha": "13 de diciembre de 2026"}],
+     "porque": "nació en Barcelona, tiene más de 100.000 inscriptos en España y ya superó los 600 usuarios en Buenos Aires; muestra que hay demanda de vida social después de los 55.",
+     "idea": "una comunidad propia de Nido vacío con encuentros mensuales, o una alianza con este tipo de plataformas."
+    },
+    {
+     "titulo": "En España, el 14,6% de los mayores de 65 vive una soledad que no eligió, y las fiestas la agravan",
+     "fuentes": [{"nombre": "El Plural", "url": "https://www.elplural.com/sociedad/navidad-vuelve-poner-evidencia-aislamiento-miles-personas-mayores_806967102", "fecha": "13 de diciembre de 2026"}],
+     "porque": "la soledad llega al 27,8% entre quienes viven solos y al 25,8% entre quienes no llegan a fin de mes; la mayoría la arrastra hace más de dos años.",
+     "idea": "un mini contenido «Fiestas con la casa vacía»: cómo armar un plan propio cuando los hijos pasan Navidad en otro lado."
+    },
+    {
+     "titulo": "Uno de cada cuatro mayores de 60 se siente solo aun estando acompañado",
+     "fuentes": [{"nombre": "EscudoDigital", "url": "https://www.escudodigital.com/sociedad/el-25-de-los-mayores-de-60-anos-se-siente-solo-incluso-estando-acompanado.html", "fecha": "21 de octubre de 2026"}],
+     "porque": "el informe Desoledad de la Fundación Verisure (386 personas) muestra que el 42% de quienes se dedicaron al hogar siente un vacío personal y el 61% quiere sentirse útil de otra forma.",
+     "idea": "un producto para mujeres que criaron y hoy sienten el vacío: «Y ahora, ¿para qué soy buena?», con ejercicios de proyecto de vida."
+    }
+   ]
+  }
+ ]
+}

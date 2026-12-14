@@ -1,0 +1,519 @@
+{
+ "actualizado": "2026-12-12",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y sitios web, monotributo y dólar, y marketing digital e infoproductos en el mundo (Hotmart, Shopify, ClickBank, Gumroad, Kajabi, Thinkific y plataformas similares).",
+ "nota": "Selección hecha con búsqueda web el 12 de diciembre de 2026, ampliada esa mañana a unas 20 noticias generales y 20 de marketing digital e infoproductos. Las cotizaciones son del cierre del viernes 11, porque el mercado no opera el fin de semana. Algunas noticias son de los primeros días de diciembre.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "OpenAI lanza GPT-6.3 Astra, con más uso incluido en los planes pagos de ChatGPT",
+     "fuentes": [
+      {
+       "nombre": "TLDR Daily News",
+       "url": "https://tldrdailynews.com/news/business/technology/openai-releases-gpt-63-astra-to-address-user-criticism-and-pre-ipo-scrutiny-p843vfjuw2",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "suma comprensión de audio y movimiento y mejora en código, y en Plus, Pro y Business el límite de uso se triplica sin costo extra. Si usás ChatGPT para redactar o programar para clientes, te rinde más el mismo plan."
+    },
+    {
+     "titulo": "Google lanza Nano Banana 3, su generador de imágenes con capas y fondos transparentes",
+     "fuentes": [
+      {
+       "nombre": "9to5Google",
+       "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+       "fecha": "8 de diciembre de 2026"
+      }
+     ],
+     "porque": "separa la imagen en capas, respeta colores por código hex y tipografías, exporta en SVG con texto editable y escala hasta 8K. Ya está en la app de Gemini y en Google Ads, útil para creatividades de clientes."
+    },
+    {
+     "titulo": "TIME elige a Dario Amodei, de Anthropic, como Persona del Año 2026",
+     "fuentes": [
+      {
+       "nombre": "The Next Web",
+       "url": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "es el CEO de la empresa detrás de Claude, la herramienta que usás a diario. Muestra el peso que ganó Anthropic en el mercado de IA, algo que tus clientes también van a notar."
+    },
+    {
+     "titulo": "Midjourney V9 ya es el modelo por defecto",
+     "fuentes": [
+      {
+       "nombre": "Midjourney (documentación oficial)",
+       "url": "https://docs.midjourney.com/docs/models",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "sigue mejor los pedidos, acepta textos hasta cuatro veces más largos, escribe texto dentro de la imagen con menos errores y trae un ampliador a 4K. Sirve para piezas de clientes con texto incluido."
+    },
+    {
+     "titulo": "Meta conecta Muse, su asistente para negocios, con HubSpot, Hootsuite, Adobe y otras apps",
+     "fuentes": [
+      {
+       "nombre": "Meta (sala de prensa Latinoamérica)",
+       "url": "https://about.fb.com/ltam/news/2026/12/haz-mas-y-haz-crecer-tu-negocio-con-muse-para-pequenas-y-medianas-empresas/amp/",
+       "fecha": "10 de diciembre de 2026"
+      },
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "se suma a Canva, Klaviyo, Shopify y las cuentas de Facebook, Instagram y anuncios. Se puede empezar gratis; Meta no nombra a Argentina, solo que ya llegó a México, así que vale probar si te aparece."
+    },
+    {
+     "titulo": "Black Forest Labs lanza FLUX 3.1 Video, que genera clips con audio a partir de imágenes de referencia",
+     "fuentes": [
+      {
+       "nombre": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "arma videos de hasta 20 segundos a partir de fotos, clips o grabaciones, con versiones de calidad y rápida. Otra opción para producir anuncios en video sin filmar."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Google habilita la compra directa dentro de los anuncios de YouTube en Estados Unidos",
+     "fuentes": [
+      {
+       "nombre": "The Next Web",
+       "url": "https://thenextweb.com/news/google-ucp-checkout-youtube-ads-us",
+       "fecha": "10 de diciembre de 2026"
+      },
+      {
+       "nombre": "Google (blog oficial)",
+       "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "el espectador paga con Google Pay sin salir del anuncio, en celulares y TV. Llega junto con las novedades de diciembre de Demand Gen, como el reporte de rendimiento por canal y la adaptación de piezas a varios formatos con IA."
+    },
+    {
+     "titulo": "Asset Studio de Google Ads ya genera videos con IA a partir de fotos con personas",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://seroundtable.com/google-ads-asset-studio-human-faces-42729.html",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "antes rechazaba cualquier imagen con una cara. Podés probar videos con personas para campañas de clientes sin pagar una producción."
+    },
+    {
+     "titulo": "Ads Manager permite promocionar historias orgánicas de Facebook",
+     "fuentes": [
+      {
+       "nombre": "Shareable TLDR",
+       "url": "https://shareabletldr.substack.com/p/december-10-the-latest-social-media",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "lo reportaron profesionales de Meta Ads, todavía sin anuncio oficial. Si una historia de un cliente funciona bien, podés pautarla desde el administrador de anuncios sin rehacer la pieza."
+    },
+    {
+     "titulo": "Las palabras clave de concordancia exacta y de frase ya pueden mostrar anuncios en AI Overviews y AI Mode",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
+       "fecha": "4 de diciembre de 2026"
+      }
+     ],
+     "porque": "antes hacía falta concordancia amplia, Performance Max o AI Max. Ahora alcanza con una búsqueda con intención de compra clara, así que las campañas de búsqueda de tus clientes pueden aparecer en las respuestas de IA sin cambiar de estrategia."
+    },
+    {
+     "titulo": "OpenAI prueba anuncios más visuales en ChatGPT, con varias imágenes y botón de acción",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://seroundtable.com/visual-chatgpt-ads-42697.html",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "es una prueba que detectó un especialista, sin anuncio oficial. Muestra que la publicidad dentro de ChatGPT se parece cada vez más a la de Google y Meta, un canal a seguir de cerca para clientes."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Google Analytics suma un reporte de visitas que llegan desde AI Overviews y AI Mode",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "con Search Console vinculado, muestra impresiones, clics y CTR por página desde el 18 de mayo. Te sirve para mostrarles a los clientes cuánto tráfico les trae la búsqueda con IA."
+    },
+    {
+     "titulo": "Google actualizó las pautas de sus evaluadores de calidad después de casi 15 meses",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "agrega guías para búsquedas con varios pedidos y para contenido viejo: una nota antigua puede calificar bien si aclara que es histórica. Vale revisar las notas viejas de los sitios WordPress que manejás."
+    },
+    {
+     "titulo": "Fuerte movimiento en los rankings antes de la actualización central de diciembre",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "Google preanunció la actualización pero todavía no la confirmó. Si un sitio cae estos días, conviene esperar el anuncio oficial antes de hacer cambios grandes."
+    },
+    {
+     "titulo": "Google terminó en un día la actualización de spam de diciembre",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://seroundtable.com/google-december-2026-spam-update-42709.html",
+       "fecha": "8 de diciembre de 2026"
+      },
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "empezó el 8 y quedó completa el 9, en todos los idiomas. Si algún sitio cayó esos días, es distinto de la actualización central que viene, y Google avisa que recuperarse puede llevar meses."
+    },
+    {
+     "titulo": "Sale WordPress 7.2, con nuevo tema por defecto y aviso por mail de nuevas contraseñas de aplicación",
+     "fuentes": [
+      {
+       "nombre": "WordPress.org",
+       "url": "https://wordpress.org/news/category/releases/",
+       "fecha": "8 de diciembre de 2026"
+      },
+      {
+       "nombre": "WingmanWP",
+       "url": "https://wingmanwp.com/wordpress-7-2-is-here/",
+       "fecha": "8 de diciembre de 2026"
+      }
+     ],
+     "porque": "también procesa imágenes en el navegador y activa por defecto la dirección /random/, que lleva a una entrada al azar. Conviene probarla en los sitios de clientes antes de actualizar y decidir si dejar /random/ activa."
+    },
+    {
+     "titulo": "Google confirma que el historial de spam de un dominio puede seguir pesando aunque cambie de dueño",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://seroundtable.com/google-spammy-domain-history-seo-42661.html",
+       "fecha": "3 de diciembre de 2026"
+      }
+     ],
+     "porque": "lo dijo John Mueller, de Google, y recomendó revisar el dominio en el Wayback Machine antes de comprarlo. Útil si un cliente quiere un dominio usado para un sitio nuevo."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "ARCA adelanta al 23 de diciembre algunos vencimientos de IVA por Nochebuena",
+     "fuentes": [
+      {
+       "nombre": "El Cronista",
+       "url": "https://www.cronista.com/economia-politica/atencion-contribuyentes-arca-cambio-el-calendario-de-diciembre-y-adelanta-el-pago-de-estos-impuestos/",
+       "fecha": "11 de diciembre de 2026"
+      },
+      {
+       "nombre": "Consejo Profesional de Ciencias Económicas de Córdoba",
+       "url": "https://cpcef.org.ar/rg-5934-2026-arca-adelanta-vencimientos-impositivos-de-diciembre-de-2026/",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "la RG 5934 mueve el IVA de noviembre de los CUIT terminados en 8 y 9 del 24 al 23. El monotributo no figura entre los cambios, así que tu cuota sigue con vencimiento el lunes 21."
+    },
+    {
+     "titulo": "El blue subió $20 en la semana y el MEP cerró el viernes casi igual al oficial",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/el-dolar-blue-trepo-20-la-semana-y-anoto-un-maximo-siete-ruedas-n6355019",
+       "fecha": "11 de diciembre de 2026"
+      },
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cerro-este-viernes-11-diciembre-n6354997",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "el MEP cerró en $1.660,82, el oficial del Banco Nación en $1.655 y el blue en $1.680 a la venta. Son los valores de referencia hasta el lunes para pasar a pesos lo que cobrás en dólares."
+    },
+    {
+     "titulo": "El INDEC publica el martes 15 la inflación de noviembre y los analistas esperan 1,8%",
+     "fuentes": [
+      {
+       "nombre": "Canal 26",
+       "url": "https://www.canal26.com/economia/2026/12/06/tras-el-22-de-octubre-el-indec-se-prepara-para-difundir-la-inflacion-de-noviembre-que-estiman-los-analistas/",
+       "fecha": "6 de diciembre de 2026"
+      }
+     ],
+     "porque": "la estimación es del relevamiento del Banco Central (REM) y bajaría desde el 2,2% de octubre; para todo 2026 esperan cerca de 31%. Es la referencia para ajustar tus tarifas de enero."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "Claude fue lo segundo más buscado en Google Argentina en 2026",
+     "fuentes": [
+      {
+       "nombre": "La Capital de Mar del Plata",
+       "url": "https://www.lacapitalmdp.com/lo-mas-buscado-en-google-argentina-2026-mundial-claude-y-mirtha-legrand/",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "quedó detrás del Mundial y Gemini fue quinto. Google mostró además que en el Modo IA las consultas son hasta tres veces más largas, una pista para escribir contenido que responda preguntas completas."
+    },
+    {
+     "titulo": "OpenAI abre el Business Hub de ChatGPT a más tipos de negocios",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "ya no se limita a tiendas online y servicios digitales, y suma formas de verificar el sitio, como un registro DNS o una etiqueta HTML. Podés reclamar el perfil de NIGOZ y de tus clientes para aparecer mejor en ChatGPT."
+    },
+    {
+     "titulo": "Los enlaces a sitios externos en AI Overviews bajaron del 71% al 15% según un rastreador",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "el dato es de Peec AI y puede ser un problema de medición, pero si se confirma, los resúmenes de IA de Google mandarían menos visitas. Conviene no depender solo del tráfico orgánico de Google."
+    },
+    {
+     "titulo": "Instagram recorta el alcance del contenido realista hecho con IA que no esté etiquetado",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+       "fecha": "2 de diciembre de 2026"
+      }
+     ],
+     "porque": "las publicaciones sin etiqueta dejan de recomendarse a gente nueva, y los perfiles que lo repiten pierden las recomendaciones. Si usás imágenes realistas con IA para clientes, conviene etiquetarlas siempre."
+    },
+    {
+     "titulo": "YouTube lanza las miniaturas dinámicas: hasta tres opciones por video y elige cuál mostrar a cada persona",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/youtube-launches-dynamic-thumbnails/877023/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "YouTube decide qué miniatura muestra según lo que mira cada espectador. Para canales de clientes, es una forma de probar miniaturas sin hacerlo a mano."
+    },
+    {
+     "titulo": "LinkedIn anuncia negrita en las publicaciones, vista previa y más datos de los artículos largos",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://socialmediatoday.com/news/linkedin-teases-new-posting-features/876516",
+       "fecha": "6 de diciembre de 2026"
+      }
+     ],
+     "porque": "lo adelantó su jefe de producto y llegaría en las próximas semanas. Ya no vas a necesitar herramientas externas para resaltar texto en las publicaciones de NIGOZ."
+    },
+    {
+     "titulo": "Meta lanza Edits Plus, el plan pago de su editor de videos, a US$4,99 por mes",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "da 200 GB de almacenamiento y más uso de las funciones de IA, como transiciones automáticas y un asistente que sugiere ideas con datos de Instagram. La versión gratis queda con 10 GB."
+    },
+    {
+     "titulo": "Una encuesta de IAS: el 55% de los consumidores de EE. UU. espera que las marcas avisen cuando usan IA en sus anuncios",
+     "fuentes": [
+      {
+       "nombre": "The Agile Brand Guide",
+       "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-11-2026/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "el mismo estudio dice que el 63% usa chatbots al menos una vez por semana y el 22% empieza sus búsquedas en uno. Es un argumento para transparentar el uso de IA en las campañas."
+    },
+    {
+     "titulo": "ZoomInfo compra Lavender, la herramienta de IA para mejorar mails de venta",
+     "fuentes": [
+      {
+       "nombre": "The Agile Brand Guide",
+       "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-11-2026/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "Lavender deja de existir como producto aparte. Si la usás para prospectar, conviene ir buscando una alternativa."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "Shopify abre el checkout dentro de Google a todas sus tiendas habilitadas en Estados Unidos, Canadá y Australia",
+     "fuentes": [
+      {
+       "nombre": "The Next Web",
+       "url": "https://thenextweb.com/news/google-ucp-checkout-youtube-ads-us",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "el comprador puede pagar sin salir de Google, y la tienda sigue siendo la vendedora. Todavía no llega a Latinoamérica, pero marca hacia dónde va la venta de productos, también digitales."
+    },
+    {
+     "titulo": "Hotmart suma Kueski Pay en México: los cursos se pueden pagar en hasta 12 quincenas sin tarjeta",
+     "fuentes": [
+      {
+       "nombre": "Geek and Life",
+       "url": "https://geekandlife.com.mx/2026/12/09/hotmart-kueski-pay-mexico-cursos-pago-quincenas/",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "cada compra se aprueba por separado y no todos los cursos califican. Si vendés infoproductos a México, es una forma de bajar la barrera de precio."
+    },
+    {
+     "titulo": "Según Hotmart, las ventas de cursos sobre IA en su plataforma crecieron casi ocho veces entre 2023 y 2025",
+     "fuentes": [
+      {
+       "nombre": "Ecosistema Startup",
+       "url": "https://ecosistemastartup.com/hotmart-ventas-de-cursos-de-ia-crecen-8x-hasta-us27m/",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "pasaron de US$3,5 millones a más de US$27 millones, con unos 4.000 productores enseñando IA. Confirma que es uno de los temas que más venden en infoproductos."
+    },
+    {
+     "titulo": "Las tiendas de Shopify vendieron US$18.100 millones entre el Black Friday y el Cyber Monday, 24% más que en 2025",
+     "fuentes": [
+      {
+       "nombre": "GuruFocus",
+       "url": "https://www.gurufocus.com/news/9242550/shopify-shop-shares-jump-10-on-181b-cyber-week-gmv-up-24",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "la acción subió cerca de 10% con el dato. Muestra que el comercio online sigue creciendo fuerte, un buen argumento para clientes que dudan en invertir en su tienda."
+    },
+    {
+     "titulo": "TikTok Shop movió más de US$1.000 millones en EE. UU. durante su campaña de Black Friday, con 84% de crecimiento",
+     "fuentes": [
+      {
+       "nombre": "Marketing Dive",
+       "url": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "las ventas por transmisiones en vivo subieron más de 255% y las de creadores 47%. Vender a través de creadores y en vivo ya es un canal grande."
+    },
+    {
+     "titulo": "BigCommerce también habilita el checkout dentro de Google, AI Mode y Gemini",
+     "fuentes": [
+      {
+       "nombre": "The Agile Brand Guide",
+       "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-11-2026/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "igual que Shopify, usa el protocolo UCP y los pedidos vuelven a la tienda. Pide tener al día los precios y el stock en Google Merchant Center."
+    },
+    {
+     "titulo": "Etsy cambia sus términos desde el 16 de diciembre para usar las publicaciones de los vendedores en el entrenamiento de IA",
+     "fuentes": [
+      {
+       "nombre": "GM Craft Tavern",
+       "url": "https://gmcrafttavern.com/news/etsy-december-2026-ai-terms-tabletop-sellers",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "no hay forma general de excluirse, aunque Etsy promete no entrenar modelos para copiar productos. Si vos o un cliente venden descargables en Etsy, es para tenerlo en cuenta."
+    },
+    {
+     "titulo": "beehiiv amplía Community, para que los lectores de un newsletter comenten y se armen comunidades pagas",
+     "fuentes": [
+      {
+       "nombre": "Fast Company",
+       "url": "https://www.fastcompany.com/91652298/newsletter-platform-beehiiv-rolls-out-new-community-features-to-give-users-more-audience-control",
+       "fecha": "3 de diciembre de 2026"
+      }
+     ],
+     "porque": "el creador decide quién entra, por membresía paga o invitación, y beehiiv no cobra comisión sobre las suscripciones. Una opción más para vender contenido por suscripción."
+    },
+    {
+     "titulo": "El auge de los newsletters se frena: beehiiv no llegó a su meta de ingresos y Substack crece más lento",
+     "fuentes": [
+      {
+       "nombre": "Digital Today",
+       "url": "https://www.digitaltoday.co.kr/en/view/132157/newsletter-boom-fades-substack-growth-slows-beehiiv-misses-third-quarter-revenue-target",
+       "fecha": "30 de noviembre de 2026"
+      }
+     ],
+     "porque": "según el Wall Street Journal, beehiiv perdió casi 22% de suscriptores y lo atribuye a búsquedas cambiadas por la IA; Substack pasó los 5 millones de suscripciones pagas. Conviene no depender de un solo canal."
+    },
+    {
+     "titulo": "Vyro, la plataforma de MrBeast, paga a creadores por vistas verificadas con pagos a través de Whop",
+     "fuentes": [
+      {
+       "nombre": "Memeburn",
+       "url": "https://memeburn.com/mrbeasts-vyro-could-reshape-the-creator-economy",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "las marcas fijan un pago cada mil vistas y los creadores publican clips en sus propias cuentas. Es otra vía para difundir un infoproducto pagando solo por resultados."
+    },
+    {
+     "titulo": "Comparativa de comisiones en Brasil: Hotmart cobra 9,9% + R$2,49 por venta, Kiwify 8,99% y Eduzz desde 4,9%",
+     "fuentes": [
+      {
+       "nombre": "OnProfit",
+       "url": "https://blog.onprofit.com.br/relatorio-de-taxas-plataformas-infoprodutos",
+       "fecha": "3 de diciembre de 2026"
+      }
+     ],
+     "porque": "es un relevamiento independiente, no un anuncio de las plataformas, y Monetizze bajó a 7,9%. Sirve para calcular cuánto te queda por venta antes de elegir plataforma."
+    }
+   ]
+  }
+ ]
+}

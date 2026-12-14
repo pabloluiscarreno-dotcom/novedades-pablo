@@ -1,0 +1,143 @@
+{
+ "actualizado": "2026-12-12",
+ "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
+ "nota": "Selección hecha con búsqueda web el 12 de diciembre de 2026. Cada nota se leyó en su fuente. Las ideas de producto son sugerencias para tus infoproductos.",
+ "secciones": [
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "titulo": "Salud física y mental",
+   "noticias": [
+    {
+     "titulo": "En España, más del 40% de los mayores de 50 tiene registrado un problema de salud mental",
+     "fuentes": [{"nombre": "Infobae (EFE)", "url": "https://www.infobae.com/espana/agencias/2026/12/10/crecen-los-problemas-de-salud-mental-que-ya-afectan-a-mas-del-40-de-los-mayores-de-50/", "fecha": "10 de diciembre de 2026"}],
+     "porque": "el informe anual del sistema de salud español muestra que ansiedad, problemas de sueño y depresión crecen con la edad, y llegan al 50% después de los 80.",
+     "idea": "un mini curso de 21 días sobre ansiedad y sueño después de los 50, como complemento de Nido vacío."
+    },
+    {
+     "titulo": "Casi la mitad de los mayores de 50 tiene riesgo cardiovascular, pero el 80% cree que está sano",
+     "fuentes": [{"nombre": "iSanidad", "url": "https://isanidad.com/395148/413-mayores-50-anos-reconoce-deberia-cuidar-mas-salud-cardiovascular-pero-no-actua/", "fecha": "17 de noviembre de 2026"}],
+     "porque": "la encuesta de Fenin y la Sociedad Española de Cardiología (más de 2.000 personas de 50 a 75) muestra que el 41% sabe que debería cuidarse y no hace nada.",
+     "idea": "una guía práctica de chequeos y hábitos para el corazón a partir de los 50, pensada para quien no sabe por dónde empezar."
+    },
+    {
+     "titulo": "La memoria de los mayores de hoy es mejor que la de sus padres a la misma edad",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/generacion-silver/2026/12/12/la-memoria-de-los-seniors-mejora-de-generacion-en-generacion-las-causas/", "fecha": "11 de diciembre de 2026"}],
+     "porque": "un estudio de la Universidad de Oslo con más de 219.000 personas de Europa y EE.UU. encontró que un sexagenario actual recuerda cerca de un 10% más de palabras que uno de hace 20 años.",
+     "idea": "un contenido con mensaje esperanzador: «tu cerebro está mejor de lo que creés», con ejercicios de memoria y movimiento."
+    },
+    {
+     "titulo": "Un estudio con 1.095 mujeres sugiere que la menopausia no acelera el envejecimiento del cerebro",
+     "fuentes": [{"nombre": "Identidad Latina", "url": "https://identidadlatina.com/2026/11/estudio-revela-que-la-menopausia-no-aceleraria-el-envejecimiento-cerebral/", "fecha": "24 de noviembre de 2026"}],
+     "porque": "el trabajo, publicado en Nature Communications por universidades de Países Bajos, desarma el miedo de que la menopausia «arruina la cabeza», aunque no niega los síntomas de concentración y memoria.",
+     "idea": "un producto para mujeres de 45 a 60 sobre menopausia sin mitos, cruzado con la etapa de los hijos que se van."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo y dinero",
+   "titulo": "Trabajo, ingresos y jubilación",
+   "noticias": [
+    {
+     "titulo": "En la Argentina, el 17,5% de los mayores de 65 sigue trabajando, el nivel más alto de la década",
+     "fuentes": [{"nombre": "EsChaco", "url": "https://www.eschaco.com/vernota.asp?id_noticia=134213", "fecha": "1 de diciembre de 2026"}],
+     "porque": "el informe del Instituto Gino Germani (UBA) vincula el dato con jubilaciones que no alcanzan, y muestra que la pobreza en ese grupo pasó del 8,7% al 17% en nueve meses.",
+     "idea": "un infoproducto sobre cómo generar un ingreso extra después de los 60 con lo que ya sabés hacer."
+    },
+    {
+     "titulo": "En Chile, el 64% de los mayores de 50 sintió que su edad le jugó en contra al buscar trabajo",
+     "fuentes": [{"nombre": "Pauta", "url": "https://www.pauta.cl/actualidad/2026/12/10/estudio-revela-desafios-laborales-de-los-mayores-de-50-anos-64-siente-que-su-edad-es-una-desventaja.html", "fecha": "10 de diciembre de 2026"}],
+     "porque": "el estudio de Trabajando.com y la UC con 1.884 personas muestra que el 93% aceptaría un puesto menor para seguir trabajando y el 83% teme por su futuro económico.",
+     "idea": "un taller para reinventarse laboralmente después de los 50: CV, LinkedIn y cómo contar la experiencia como ventaja."
+    },
+    {
+     "titulo": "Los desempleados chilenos de más de 50 tardan en promedio 12,7 meses en conseguir trabajo",
+     "fuentes": [{"nombre": "Puranoticia", "url": "https://puranoticia.pnt.cl/nacional/desempleo-golpea-a-mayores-de-50-anos-llevan-en-promedio-12-7-meses", "fecha": "4 de diciembre de 2026"}],
+     "porque": "según datos del INE, las mujeres de esa edad llevan 15,8 meses buscando, y solo el 9% de los empleadores cree que los mayores de 45 manejan bien la IA.",
+     "idea": "un curso corto de IA práctica para mayores de 50 que buscan trabajo, para responder justo a ese prejuicio."
+    },
+    {
+     "titulo": "En EE.UU., los candidatos mayores usan IA para buscar empleo pero la mayoría lo oculta",
+     "fuentes": [{"nombre": "TheStreet en Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/older-job-seekers-hiding-ai-151700702.html", "fecha": "10 de diciembre de 2026"}],
+     "porque": "una encuesta chica (500 personas) indica que el 66% de los mayores de 43 que usan IA no lo cuenta, mientras sigue el juicio colectivo contra Workday por filtrar a mayores de 40.",
+     "idea": "un video o guía: «cómo usar la IA para postularte sin vergüenza», con prompts listos para mayores de 50."
+    },
+    {
+     "titulo": "España da desde el 1 de diciembre una baja laboral especial por síntomas de la menopausia",
+     "fuentes": [{"nombre": "Noticias de Almería", "url": "https://www.noticiasdealmeria.com/noticia/242598/andalucia/una-norma-preve-bajas-especiales-por-menopausia-y-violencia-de-genero-desde-diciembre-de-2026.html", "fecha": "decreto del 20 de octubre, rige desde el 1 de diciembre de 2026"}],
+     "porque": "es una señal de que la menopausia en el trabajo pasa a ser tema de agenda pública, algo que puede llegar a la región.",
+     "idea": "contenido para mujeres que trabajan: cómo hablar de la menopausia con el jefe y organizar la jornada."
+    },
+    {
+     "titulo": "Vivir más será un problema económico solo para quien no lo planifique, dice un economista argentino",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/generacion-silver/2026/12/09/vivir-mas-no-tiene-por-que-ser-un-problema-economico-lo-sera-solo-si-llegamos-sin-haberlo-planificado/", "fecha": "9 de diciembre de 2026"}],
+     "porque": "Gustavo Reija proyecta que los mayores de 65 pasarán del 12,7% al 19% de la población argentina en 2050, con más presión sobre jubilaciones y PAMI.",
+     "idea": "un plan de finanzas personales para la segunda mitad de la vida, en lenguaje simple y con números argentinos."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "titulo": "Tecnología, IA y seguridad",
+   "noticias": [
+    {
+     "titulo": "Solo 2 de cada 10 mayores de 65 usan inteligencia artificial, contra 9 de cada 10 jóvenes",
+     "fuentes": [{"nombre": "El Español", "url": "https://www.elespanol.com/eventos/2026/silver-economy/20261210/fundacion-telefonica-alerta-brecha-inteligencia-artificial-solo-utiliza-mayores-anos/1003744489280_0.html", "fecha": "10 de diciembre de 2026"}],
+     "porque": "Fundación Telefónica dice que la barrera ya no es técnica sino de confianza: saber qué compartir y cómo usar la IA con criterio.",
+     "idea": "un curso «La IA para tu vida diaria» para mayores de 50: turnos médicos, recetas, trámites y mensajes a la familia."
+    },
+    {
+     "titulo": "Falsos llamados de ANSES les sacaron hasta US$15.000 a jubiladas",
+     "fuentes": [{"nombre": "La Nación", "url": "https://www.lanacion.com.ar/seguridad/alerta-por-estafas-telefonicas-con-falsos-llamados-de-anses-con-los-que-enganan-a-jubilados-nid03122026/", "fecha": "3 de diciembre de 2026"}],
+     "porque": "tres mujeres entregaron en total US$33.000 tras llamados por una supuesta «fe de vida»; ANSES no pide claves ni datos por teléfono.",
+     "idea": "una guía para hijos: cómo proteger a tus padres de estafas telefónicas y virtuales, con un plan familiar de palabras clave."
+    },
+    {
+     "titulo": "Los mayores de 60 manejarán un tercio del consumo mundial en 2036",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/generacion-silver/2026/12/06/mas-longevidad-menos-hijos-y-un-tercio-del-consumo-global-la-ecuacion-demografica-que-nadie-puede-ignorar-de-cara-a-2036/", "fecha": "6 de diciembre de 2026"}],
+     "porque": "según World Data Lab y NielsenIQ, lo que más crece es hogar inteligente (17% anual), protección contra fraudes (15%) y dispositivos de salud (14%).",
+     "idea": "es la mejor justificación para tu unidad de negocios: este público gasta y busca soluciones. Sirve para tu página de ventas."
+    }
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": "Familia y vida",
+   "titulo": "Familia, pareja y vínculos",
+   "noticias": [
+    {
+     "titulo": "Abuelos que crían a sus nietos pueden cobrar la AUH o la asignación familiar de ANSES",
+     "fuentes": [{"nombre": "MDZ", "url": "https://www.mdzol.com/sociedad/2026/12/9/anses-que-abuelos-pueden-cobrar-una-asignacion-por-sus-nietos-y-cuales-son-los-requisitos-2000936.html", "fecha": "9 de diciembre de 2026"}],
+     "porque": "hay que probar el cuidado del nieto con una información sumaria judicial o la Adenda 63, y tener el vínculo cargado en ANSES.",
+     "idea": "un bonus para Abuelos esclavos: derechos y trámites del abuelo que cría, paso a paso."
+    },
+    {
+     "titulo": "La generación sándwich: 4 de cada 10 cuidadores familiares viven una sobrecarga intensa",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/sociedad/2026/10/16/la-generacion-sandwich-entre-la-crianza-de-los-hijos-y-el-cuidado-de-los-padres-cuatro-de-cada-diez-cuidadores-sufren-una-sobrecarga-intensa/", "fecha": "16 de octubre de 2026"}],
+     "porque": "el estudio de la Universidad Austral muestra que el 44% de quienes cuidan a sus padres está sobrecargado, y que a las mujeres les cuesta mucho más sostener sus proyectos.",
+     "idea": "un infoproducto nuevo para quien cuida a padres mayores: límites, culpa y cómo repartir tareas entre hermanos."
+    },
+    {
+     "titulo": "Crece el «divorcio gris»: parejas que se separan después de los 50",
+     "fuentes": [{"nombre": "Canal 26", "url": "https://www.canal26.com/tendencias/2026/10/14/que-es-el-divorcio-gris-el-fenomeno-de-las-parejas-que-deciden-separarse-despues-de-los-50-anos/", "fecha": "14 de octubre de 2026"}],
+     "porque": "la nota nombra el nido vacío como uno de los momentos en que la pareja se replantea todo; los datos citados son de EE.UU. (Pew), no de la Argentina.",
+     "idea": "un módulo de Nido vacío sobre la pareja: «quedamos solos, ¿y ahora?»."
+    },
+    {
+     "titulo": "Un programa que junta mayores y estudiantes bajó la soledad no deseada en Murcia",
+     "fuentes": [{"nombre": "Infobae", "url": "https://www.infobae.com/generacion-silver/2026/12/02/vinculos-intergeneracionales-el-programa-que-redujo-la-soledad-no-deseada-y-se-convirtio-en-modelo-para-otros-territorios/", "fecha": "2 de diciembre de 2026"}],
+     "porque": "la Universidad de Murcia pasó de 66 a 110 participantes mayores entre ediciones y ganó un premio nacional; la nota no da cifras de cuánto bajó la soledad.",
+     "idea": "una comunidad paga o un reto mensual con encuentros entre pares para quienes se sienten solos después de que se van los hijos."
+    },
+    {
+     "titulo": "Citas por internet después de los 50: el 41% se cruzó con un perfil falso o un intento de estafa",
+     "fuentes": [{"nombre": "AARP", "url": "https://www.aarp.org/family-relationships/online-dating-survey/", "fecha": "encuesta de enero de 2026"}],
+     "porque": "la encuesta a 300 usuarios mayores de 50 muestra que el 65% está conforme con las apps, pero las estafas frenan a muchos.",
+     "idea": "una guía para volver a salir después de los 50 con seguridad: apps, primeras citas y señales de estafa."
+    }
+   ]
+  }
+ ]
+}

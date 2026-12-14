@@ -1,0 +1,367 @@
+{
+ "actualizado": "2026-12-14",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y sitios web, monotributo y dólar, y marketing digital e infoproductos en el mundo (Hotmart, Shopify, ClickBank, Gumroad, Kajabi, Thinkific y plataformas similares).",
+ "nota": "Selección hecha con búsqueda web el lunes 14 de diciembre de 2026, temprano. Después del fin de semana hubo pocas novedades nuevas, así que sumé notas de los últimos días que no habían salido antes en la página. Hay 15 noticias de tus temas y 13 de marketing e infoproductos: no encontré más que fueran nuevas y confiables, y no rellené con notas viejas. Esta vez no encontré novedades nuevas de Hotmart, ClickBank, Gumroad ni Skool. Los mercados todavía no abrieron, así que los datos de dólar y riesgo país son del cierre del viernes 11.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "Google lleva a todo el mundo su agente Gemini para empresas, que ya puede usar modelos de Claude",
+     "fuentes": [
+      {
+       "nombre": "Google (blog oficial)",
+       "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+       "fecha": "9 de diciembre de 2026"
+      },
+      {
+       "nombre": "Axios",
+       "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "hace tareas largas aunque cierres la compu, se conecta con Workspace, Slack y Salesforce, y suma los «minis», agentes chicos para tareas repetidas. Los modelos de OpenAI llegan en prueba esta semana. Google no dio precios ni lista de países."
+    },
+    {
+     "titulo": "Canva lanza Cora, un solo agente de IA que arma posteos, carruseles, presentaciones y webs editables",
+     "fuentes": [
+      {
+       "nombre": "Cut.pro",
+       "url": "https://cut.pro/en/blog/canva-cora-ai-design-agent-2026",
+       "fecha": "8 de diciembre de 2026"
+      }
+     ],
+     "porque": "entrega las piezas por capas, así podés cambiar un elemento sin rehacer todo, y está en los planes gratis y pagos con un cupo mensual. Arrancó en EE. UU., Reino Unido, Canadá y Oceanía; si ya te aparece en el menú de Canva, puede ahorrarte horas de diseño para clientes."
+    },
+    {
+     "titulo": "Google presenta Gemini Transcribe 1, que transcribe audios de hasta 8 horas en 93 idiomas",
+     "fuentes": [
+      {
+       "nombre": "Google (blog oficial)",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "separa hasta 8 personas que hablan y acepta un vocabulario propio, y ya está en la app de Gemini y en YouTube. Sirve para pasar a texto reuniones con clientes o las clases de tu infoproducto."
+    },
+    {
+     "titulo": "ChatGPT jubila sus voces anteriores y pasa a usar GPT-Live por defecto",
+     "fuentes": [
+      {
+       "nombre": "Releasebot (notas de versión de ChatGPT)",
+       "url": "https://releasebot.io/updates/openai/chatgpt",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "también permite preguntar por el sonido y la imagen de audios y videos que subas, en los espacios de trabajo habilitados. Si usás la voz de ChatGPT para ideas o guiones, vas a notar el cambio."
+    },
+    {
+     "titulo": "Anthropic posterga hasta enero el entrenamiento de su próximo gran modelo",
+     "fuentes": [
+      {
+       "nombre": "Anthropic",
+       "url": "https://www.anthropic.com/news/risk-report-updates",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "dice que puede demorarlo más si no avanza en seguridad, y sigue mejorando los modelos actuales. Para tu trabajo diario significa que Claude no va a cambiar de generación en las próximas semanas."
+    },
+    {
+     "titulo": "Anthropic lanza Claude Duet, su agente que revisa mail y calendario, en más de 150 países",
+     "fuentes": [
+      {
+       "nombre": "The Korea Times",
+       "url": "https://www.koreatimes.co.kr/business/20261211/anthropic-rolls-out-ai-agent-claude-duet-in-150-nations-including-s-korea",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "viene incluido en los planes Pro, Max, Ultra y Team. Es la misma herramienta que te arma esta página cada mañana."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Google Ads acorta la fase de aprendizaje de Performance Max: los cambios de presupuesto y de objetivo ya no la reinician",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-smart-bidding-continuously-learns-42733.html",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "Google dice que las Ofertas inteligentes aprenden todo el tiempo, que el aprendizaje dura hasta 7 días solo tras cambios grandes y que ya no hace falta subir el presupuesto de a poco. Sugiere evaluar recién a las dos semanas o dos ciclos de conversión."
+    },
+    {
+     "titulo": "Los anuncios de ChatGPT suman un botón para chatear con el agente de la marca, y Max CPC se retira en enero",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/chatgpt-ads-updates-42742.html",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "también se pueden cargar catálogos de productos desde ChatGPT y compartir un link al agente del negocio sin pagar anuncios. Max Bid y Max CPC dejan de existir la semana del 4 de enero, así que conviene revisar las pruebas que tengas en ese canal."
+    },
+    {
+     "titulo": "Meta confirma que las promociones detectadas no se pueden apagar en un solo anuncio",
+     "fuentes": [
+      {
+       "nombre": "AdMake AI (registro de cambios de Meta Ads)",
+       "url": "https://admakeai.com/blog/meta-ads-updates-december-2026",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "Meta detecta solo los códigos de descuento y los destaca en el anuncio. Para que no aparezcan hay que desactivar «Detected offers» en el Commerce Manager de toda la cuenta, y los anuncios duplicados también pueden tomarlos."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Un estudio de Google: el 81% de los sitios hechos con herramientas de IA no pasa las Core Web Vitals",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/fast-to-build-slow-to-load-81-of-ai-built-sites-fail-googles-speed-test/",
+       "fecha": "13 de diciembre de 2026"
+      }
+     ],
+     "porque": "miró casi 92.000 sitios de Lovable, Bolt, Replit, v0 y otras, y solo el 18,8% aprueba, contra el 52% de la web comparable. Si un cliente quiere una web armada con IA, conviene revisar velocidad, imágenes y JavaScript antes de publicarla."
+    },
+    {
+     "titulo": "El Business Hub de ChatGPT permite elegir fechas a medida en sus estadísticas",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "si reclamaste el perfil de NIGOZ o de un cliente, ahora podés armar reportes mensuales de cómo aparecen en ChatGPT, igual que con Search Console."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "El INDEC publica mañana martes a las 16 la inflación de noviembre y las consultoras esperan entre 1,6% y 1,9%",
+     "fuentes": [
+      {
+       "nombre": "El Liberal",
+       "url": "https://www.elliberal.com.ar/nota/100986/2026/12/-inflacion-de-noviembre--cuanto-esperan-las-consultoras-y-cuando-publica-el-dato-el-indec",
+       "fecha": "13 de diciembre de 2026"
+      },
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-lunes-14-de-diciembre-nid12122026/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "bajaron las verduras y siguieron subiendo luz, gas y transporte. El dato te sirve para decidir cuánto ajustar tus tarifas en pesos desde enero."
+    },
+    {
+     "titulo": "Esta semana se espera la tercera revisión del FMI, que liberaría 900 millones de dólares",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/11/el-riesgo-pais-anota-una-leve-suba-y-el-dolar-opera-calmo-a-la-espera-de-una-licitacion-clave/",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "los analistas esperan que se apruebe. Más dólares en las reservas suelen calmar la cotización, algo a mirar si cobrás en dólares por Upwork."
+    },
+    {
+     "titulo": "Córdoba adelantaría el aguinaldo de 150.000 estatales al 17 o 18 de diciembre",
+     "fuentes": [
+      {
+       "nombre": "Perfil Córdoba",
+       "url": "https://www.perfil.com/cordoba/llaryora-adelanta-el-aguinaldo-a-los-estatales-cordobeses-para-impulsar-las-ventas-de-navidad-ahwy83A1kDtQ",
+       "fecha": "13 de diciembre de 2026"
+      }
+     ],
+     "porque": "lo pidieron los comerciantes para mover las ventas de Navidad y el anuncio oficial se espera hoy. Si tenés clientes con comercio en Córdoba, es buen momento para empujar sus campañas de fin de año."
+    },
+    {
+     "titulo": "Córdoba lanza un programa para que 100 investigadores trabajen en empresas y abre esta semana un concurso en Ceprocor",
+     "fuentes": [
+      {
+       "nombre": "Puntal",
+       "url": "https://www.puntal.com.ar/cordoba/cordoba-financiara-100-investigadores-empresas-y-abrira-40-concursos-ceprocor-n269675",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "la provincia paga dos tercios del estipendio y la empresa el resto, durante un año. La inscripción al primer concurso de Ceprocor va del 14 al 18 de diciembre."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "Un informe nombra los 15 puestos de marketing más buscados para 2027 y casi todos giran alrededor de la IA",
+     "fuentes": [
+      {
+       "nombre": "GlobeNewswire (Optimove y Leadership Capital Group)",
+       "url": "https://globenewswire.com/news-release/2026/12/13/3420381/0/en/optimove-leadership-capital-group-name-the-15-hot-marketing-jobs-for-2027-as-ai-makes-content-nearly-free.html",
+       "fecha": "13 de diciembre de 2026"
+      }
+     ],
+     "porque": "dice que, con el contenido casi gratis, lo que se va a pagar es el criterio: dirigir agentes, decidir qué mandar y demostrar resultados. Es una buena pista para posicionar los servicios de NIGOZ y tu perfil en Upwork."
+    },
+    {
+     "titulo": "Comscore: los anunciantes pagaron 50.000 millones de dólares menos de lo que valía la publicidad con creadores",
+     "fuentes": [
+      {
+       "nombre": "Marketing Dive",
+       "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "el CPM de creadores promedió 7,50 dólares contra 30 de la TV, con más atención y público joven. Es un argumento con números para venderles campañas con creadores a tus clientes."
+    },
+    {
+     "titulo": "Bain: el 46% de quienes usan IA en EE. UU. la usa para buscar ofertas y comparar precios",
+     "fuentes": [
+      {
+       "nombre": "The Agile Brand Guide",
+       "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-12-2026/",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "las ventas de Black Friday a Cyber Monday rondaron los 85.000 millones. Bain recomienda mostrar el precio final claro, con envío y promociones, para que los asistentes de compra lo lean bien."
+    },
+    {
+     "titulo": "American Express suma un plugin en ChatGPT que muestra ofertas mientras la persona conversa",
+     "fuentes": [
+      {
+       "nombre": "Business Wire (vía FinancialContent)",
+       "url": "https://www.financialcontent.com/article/bizwire-2026-12-11-american-express-launches-amex-offers-plugin-in-chatgpt",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "por ahora es solo para EE. UU. Muestra que las grandes marcas ya están metiendo promociones dentro de las conversaciones con IA, un canal que va a llegar a más mercados."
+    },
+    {
+     "titulo": "YouTube prueba «niveles» de 5 minutos en los vivos, donde el chat desbloquea emojis permanentes",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/youtube-tests-5-minute-live-stream-levels-that-unlock-permanent-emojis/",
+       "fecha": "12 de diciembre de 2026"
+      }
+     ],
+     "porque": "los mensajes, el tiempo de visualización y los Super Chats suman puntos. Si hacés vivos para lanzar tu infoproducto, es una forma de mantener a la gente activa."
+    },
+    {
+     "titulo": "YouTube abre a cualquier cuenta su detector de videos falsos hechos con IA que usan tu cara",
+     "fuentes": [
+      {
+       "nombre": "Cut.pro",
+       "url": "https://cut.pro/en/blog/youtube-deepfake-detection-any-account-2026",
+       "fecha": "8 de diciembre de 2026"
+      }
+     ],
+     "porque": "ya no hace falta tener canal y se puede hacer desde el celular, con DNI y un video corto. Si vas a ser la cara de tu infoproducto, te ayuda a pedir que bajen copias falsas."
+    },
+    {
+     "titulo": "Instagram suma más de diez novedades a los vivos en Brasil, con links de afiliado y alcance en Reels",
+     "fuentes": [
+      {
+       "nombre": "Cut.pro",
+       "url": "https://cut.pro/en/blog/instagram-live-gifts-stars-brazil-2026",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "los vivos pueden aparecer a gente que no te sigue y llevar un link de afiliado. Brasil suele ser la primera parada en la región, así que puede llegar pronto a Argentina."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "Thinkific estrena un nuevo armador de cursos y un asistente de IA para alumnos; Kajabi suma automatizaciones visuales",
+     "fuentes": [
+      {
+       "nombre": "TheEduAssist",
+       "url": "https://www.theeduassist.com/news/thinkific-new-course-builder-thinker-ai-and-kajabi-seaside-2026/",
+       "fecha": "6 de diciembre de 2026"
+      }
+     ],
+     "porque": "el asistente Thinker responde solo con el material del curso, y Kajabi permite esperas y varios disparadores sin usar Zapier. Son dos cosas para comparar al elegir dónde montar tu infoproducto."
+    },
+    {
+     "titulo": "Shopify Flow suma una tarea con IA que clasifica o puntúa datos para disparar automatizaciones",
+     "fuentes": [
+      {
+       "nombre": "Shopify (registro de cambios)",
+       "url": "https://changelog.shopify.com/",
+       "fecha": "9 de diciembre de 2026"
+      }
+     ],
+     "porque": "puede, por ejemplo, decidir si un pedido o un cliente cumple una condición y actuar en consecuencia. Útil para automatizar tiendas de clientes sin programar."
+    },
+    {
+     "titulo": "Las estadísticas de Shopify ya pueden contar las visitas que los bloqueadores de anuncios esconden",
+     "fuentes": [
+      {
+       "nombre": "Shopify (registro de cambios)",
+       "url": "https://changelog.shopify.com/",
+       "fecha": "8 de diciembre de 2026"
+      }
+     ],
+     "porque": "es un filtro opcional y los números por defecto no cambian. Te da una tasa de conversión más real para mostrarle a un cliente."
+    },
+    {
+     "titulo": "ChatGPT permite convertir imágenes creadas en el chat en regalos impresos, con Fourthwall",
+     "fuentes": [
+      {
+       "nombre": "Releasebot (notas de versión de ChatGPT)",
+       "url": "https://releasebot.io/updates/openai/chatgpt",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "Fourthwall es una plataforma de productos para creadores y se encarga de imprimir y enviar. Por ahora es solo en EE. UU., pero muestra que la venta empieza a pasar dentro de ChatGPT."
+    },
+    {
+     "titulo": "La economía de creadores recaudó 3.300 millones de dólares en 2026, y Whop está entre las cuatro que se llevaron el 72%",
+     "fuentes": [
+      {
+       "nombre": "Influence Weekly",
+       "url": "https://influenceweekly.beehiiv.com/p/creator-economy-companies-raised-3-3-billion-in-2026",
+       "fecha": "6 de diciembre de 2026"
+      }
+     ],
+     "porque": "las otras son Duetti, Whatnot y OnlyFans. Que Whop reciba tanta inversión indica que va a seguir creciendo como competidor de Hotmart y Skool para vender cursos y comunidades."
+    },
+    {
+     "titulo": "Demio anuncia AI Signals, que lee el comportamiento en los webinars para detectar quién está por comprar",
+     "fuentes": [
+      {
+       "nombre": "The Agile Brand Guide",
+       "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-12-2026/",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "también redacta mensajes de seguimiento para revisar antes de mandar. Todavía no tiene fecha ni precio, pero el webinar es uno de los formatos clásicos para vender un infoproducto."
+    }
+   ]
+  }
+ ]
+}

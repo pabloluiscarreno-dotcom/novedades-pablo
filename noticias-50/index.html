@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticias +50</title>
+<meta name="claude:search" content="Página de noticias seleccionadas sobre la vida de las personas de más de 50 años: salud, trabajo y dinero, tecnología, y familia y vida. Las noticias se leen por solapas; cada una trae su fuente, su fecha, por qué importa a este público y una idea de contenido o de producto. Un selector de fecha guarda las ediciones anteriores. Fondo crema con títulos en serif y acentos terracota. Es un boletín o resumen de prensa con archivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;0,700;0,800;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Colores en un solo lugar: cambiá estas variables para usar otra paleta */
+:root{color-scheme:light;--bg:#f6efe3;--card:#fffaf3;--soft:#efe3d3;--line:#e0cdb9;--ink:#261910;--mute:#6b5646;--acc:#a95a39;--acc-ink:#ffffff;--gold:#724125;--link:#a95a39;--sand:#e7d4c4;
+--c-salud:#a95a39;--c-trabajo:#9a6b1f;--c-tecnologia:#3f6f6a;--c-familia:#a8556b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;min-height:64px;padding-block:10px}
+.date{font-size:15px;color:var(--mute)}
+.pick{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--mute)}
+.pick select{min-height:44px;font:600 16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:0 36px 0 12px;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--acc) 50%),linear-gradient(135deg,var(--acc) 50%,transparent 50%);background-position:calc(100% - 18px) 52%,calc(100% - 12px) 52%;background-size:6px 6px;background-repeat:no-repeat}
+.pick select:hover{border-color:var(--acc)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{background:linear-gradient(180deg,var(--bg),#f1e6d6)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px;align-items:center;padding-top:clamp(28px,5vw,56px);padding-bottom:clamp(24px,4vw,40px)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.pill{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:4px 14px;font-size:14px;font-weight:700;margin:0 0 16px}
+h1{font:700 clamp(40px,6.5vw,60px)/1.05 "EB Garamond",Georgia,serif;margin:0 0 14px}h1 em{font-weight:500;color:var(--acc)}
+.temas{color:var(--mute);margin:0;max-width:60ch}
+.temas strong{color:var(--ink);font-weight:600}
+.mix{display:grid;gap:12px;background:var(--sand);border:1px solid var(--line);border-radius:18px;padding:18px}
+.mix h2{font:italic 600 22px/1.2 "EB Garamond",Georgia,serif;color:var(--gold);margin:0 0 2px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2em;gap:10px;align-items:center;font-size:15px}
+.row i{display:block;height:14px;border-radius:7px;background:var(--c)}
+.row b{text-align:end}
+.old{display:none;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:18px 0 0;padding:12px 14px;border-radius:12px;background:var(--soft);border:1px solid var(--line)}
+.old.on{display:flex}
+button{font-family:inherit}
+.old button{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:15px;cursor:pointer}
+.tabs-bar{z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+@media(min-width:900px){.tabs-bar{position:sticky;top:0}}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;padding-block:12px}
+.tab{flex:none;min-height:46px;padding:0 18px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 16px/1 Inter,system-ui,sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px}
+.tab::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.tab span{font-size:13px;font-weight:700;color:var(--mute);background:var(--soft);border-radius:999px;padding:3px 8px}
+.tab:hover{border-color:var(--c)}
+.tab[aria-selected=true]{background:var(--c);border-color:var(--c);color:var(--acc-ink)}
+.tab[aria-selected=true]::before{background:var(--acc-ink)}
+.tab[aria-selected=true] span{background:rgba(255,255,255,.22);color:#fff}
+main .wrap{padding-top:24px;padding-bottom:40px}
+main h2{font:700 clamp(28px,3.8vw,36px)/1.15 "EB Garamond",Georgia,serif;margin:4px 0 18px}
+.list{display:grid;gap:14px}
+article{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:16px;padding:clamp(18px,3vw,24px)}
+article h3{font-size:clamp(18px,2.4vw,21px);line-height:1.3;margin:0 0 10px;font-weight:700}
+.src{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px;color:var(--mute);margin:0 0 14px}
+.src a{color:var(--link);font-weight:600;text-decoration:none;border-bottom:1px solid currentColor}
+.src a:hover{color:var(--ink)}
+.why,.idea{margin:0;border-radius:12px;padding:12px 14px}
+.why{background:var(--soft)}
+.idea{margin-top:10px;background:var(--sand)}
+.why b{color:var(--c)}
+.idea b{color:var(--gold)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+footer .wrap{padding-top:20px;padding-bottom:32px}
+.err{color:var(--mute)}
+@media(max-width:640px){.tabs{gap:8px}.tab{padding:0 14px;font-size:15px}.row{grid-template-columns:7em minmax(0,1fr) 2em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <div class="date" id="fecha">Edición</div>
+  <label class="pick" for="dia">Ver la edición <select id="dia"><option>Cargando…</option></select></label>
+ </div>
+</header>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="pill" id="conteo">Selección de la semana</p>
+   <h1>Noticias <em>+50</em></h1>
+   <p class="temas" id="temas"></p>
+   <div class="old" id="old"><span id="oldtxt"></span><button type="button" id="hoy">Volver a la última</button></div>
+  </div>
+  <div class="mix" id="mix" aria-label="Noticias por tema"></div>
+ </div>
+</section>
+<nav class="tabs-bar" aria-label="Temas">
+ <div class="wrap"><div class="tabs" id="tabs" role="tablist"></div></div>
+</nav>
+<main>
+ <div class="wrap" id="panel" role="tabpanel" aria-live="polite"><p class="err">Cargando noticias…</p></div>
+</main>
+<footer>
+ <div class="wrap"><span id="nota"></span></div>
+</footer>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(String(u||''))?esc(u):'#';
+const meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const dias=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+const ISO=/^(\d{4})-(\d{2})-(\d{2})$/;
+const fecha=s=>{const m=ISO.exec(s||'');if(!m)return '';const d=new Date(+m[1],+m[2]-1,+m[3]);return `${dias[d.getDay()]} ${d.getDate()} de ${meses[d.getMonth()]} de ${d.getFullYear()}`};
+const hoyLocal=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const color=id=>`var(--c-${id},var(--acc))`;
+const $=id=>document.getElementById(id);
+const tabsEl=$('tabs'),panel=$('panel'),sel=$('dia'),bar=document.querySelector('.tabs-bar');
+let secs=[],fechas=[],actual='';
+const card=(n,c)=>`<article style="--c:${c}"><h3>${esc(n.titulo)}</h3><p class="src">${(n.fuentes||[]).map(f=>`<span><a href="${safe(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a> · ${esc(f.fecha)}</span>`).join('')}</p><p class="why"><b>Por qué importa:</b> ${esc(n.porque)}</p>${n.idea?`<p class="idea"><b>Idea para tus productos:</b> ${esc(n.idea)}</p>`:''}</article>`;
+const show=(id,focus)=>{
+ const s=secs.find(x=>x.id===id)||secs[0];if(!s)return;
+ for(const b of tabsEl.querySelectorAll('.tab')){const on=b.dataset.id===s.id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()}
+ panel.setAttribute('aria-labelledby','t-'+s.id);
+ panel.innerHTML=`<h2>${esc(s.titulo)}</h2><div class="list">${(s.noticias||[]).map(n=>card(n,color(s.id))).join('')}</div>`;
+ try{if(location.hash.slice(1)!==s.id)history.replaceState(null,'','#'+s.id)}catch(e){}
+ try{localStorage.setItem('mas50-tab',s.id)}catch(e){}
+};
+const render=(d,dia)=>{
+ const prev=tabsEl.querySelector('[aria-selected=true]')?.dataset.id;
+ secs=(d.secciones||[]).filter(s=>s&&/^[a-z0-9-]+$/.test(s.id||''));
+ const total=secs.reduce((a,s)=>a+(s.noticias||[]).length,0);
+ const max=Math.max(1,...secs.map(s=>(s.noticias||[]).length));
+ const f=fecha(d.actualizado||dia);
+ $('fecha').textContent=f?'Edición del '+f:'Edición';
+ $('conteo').textContent=total+' noticias en '+secs.length+' temas';
+ $('temas').innerHTML=d.temas?'<strong>Temas:</strong> '+esc(d.temas):'';
+ $('mix').innerHTML='<h2>Esta edición por tema</h2>'+secs.map(s=>{const n=(s.noticias||[]).length;return `<div class="row" style="--c:${color(s.id)}"><span>${esc(s.nombre)}</span><i style="width:${Math.round(n/max*100)}%"></i><b>${n}</b></div>`}).join('');
+ $('nota').textContent=d.nota||'';
+ const viejo=fechas.length&&dia&&dia!==fechas[0];
+ $('old').classList.toggle('on',!!viejo);
+ $('oldtxt').textContent=viejo?'Estás viendo la edición del '+fecha(dia)+'.':'';
+ tabsEl.innerHTML=secs.map(s=>`<button class="tab" role="tab" id="t-${s.id}" data-id="${s.id}" style="--c:${color(s.id)}" aria-selected="false">${esc(s.nombre)}<span>${(s.noticias||[]).length}</span></button>`).join('');
+ let start=prev||location.hash.slice(1);
+ if(!secs.some(s=>s.id===start)){try{start=localStorage.getItem('mas50-tab')||''}catch(e){start=''}}
+ show(start);
+};
+const fail=()=>{panel.innerHTML='<p class="err">No se pudieron cargar las noticias de esa edición. Probá recargar la página.</p>'};
+const getJSON=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+const cargar=dia=>{
+ if(!ISO.test(dia))return fail();
+ actual=dia;sel.value=dia;
+ panel.innerHTML='<p class="err">Cargando noticias…</p>';
+ getJSON('archivo/'+dia+'.json').then(d=>{if(actual===dia)render(d,dia)}).catch(fail);
+};
+tabsEl.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;show(b.dataset.id);if(bar.getBoundingClientRect().top<=0)window.scrollTo({top:window.scrollY+document.querySelector('main').getBoundingClientRect().top-(getComputedStyle(bar).position==='sticky'?bar.offsetHeight:0)})});
+tabsEl.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const i=secs.findIndex(s=>s.id===tabsEl.querySelector('[aria-selected=true]')?.dataset.id);const n=(i+(e.key==='ArrowRight'?1:-1)+secs.length)%secs.length;show(secs[n].id,true);e.preventDefault()});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+sel.addEventListener('change',()=>cargar(sel.value));
+$('hoy').addEventListener('click',()=>{if(fechas[0])cargar(fechas[0])});
+getJSON('archivo/fechas.json').then(x=>{
+ fechas=[...new Set((x.fechas||[]).filter(s=>ISO.test(s)))].sort().reverse();
+ if(!fechas.length)throw 0;
+ const hoy=hoyLocal();
+ sel.innerHTML=fechas.map((s,i)=>`<option value="${s}">${s===hoy?'Hoy, ':''}${esc(fecha(s))}${i===0&&s!==hoy?' (la última)':''}</option>`).join('');
+ cargar(fechas[0]);
+}).catch(()=>{panel.innerHTML='<p class="err">Todavía no hay ediciones cargadas.</p>'});
+}
+</script>
+</body>
+</html>
