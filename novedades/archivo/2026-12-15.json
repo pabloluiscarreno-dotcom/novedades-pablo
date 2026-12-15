@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-15",
  "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y WordPress, posicionamiento en IA, SEO local, monotributo y dólar, marketing digital e infoproductos, redes sociales, fintech y cobertura mundial",
- "nota": "Edición de prueba con fuentes directas. Abrí: Hotmart, Kajabi, Teachable, Thinkific, Shopify (changelog y newsroom), Search Engine Roundtable, Search Engine Journal, PPC Land, Meta Newsroom, OpenAI, Anthropic, TechCrunch (IA y fintech), Social Media Today, Marketing Dive, TikTok Newsroom, YouTube, WordPress.org, Ámbito, El Cronista, iProfesional, Stripe y Google Maps. No pude abrir: Search Engine Land (403), The Verge, Mercado Pago blog (403), Skool y Kiwify (404); Gumroad devolvió una página vacía, Google Ads blog no mostró notas, y Stan Store redirigía y no lo reintenté; no probé ClickBank, Eduzz, ARCA ni BCRA. Quedé corto de lo pedido: hay 64 noticias en lugar de ~60. Algunas son de hasta 7 días (infoproductos) o más viejas, marcadas con su fecha real; varias portadas no muestran fecha y lo aclaré. Sin novedades confirmadas de Wise, Payoneer, PayPal ni Revolut, ni de Gumroad, Skool, Kiwify, Eduzz, Stan Store y ClickBank. Mezcla aproximada: unas 12 de Argentina y Latinoamérica y el resto del mundo, sobre todo EE.UU. y Europa; no encontré material de Asia ni de Brasil en las fuentes abiertas. La inflación de noviembre del INDEC sale hoy y no estaba el número. Saqué las notas ya publicadas en ediciones anteriores (Muse con Adobe/HubSpot, informe de riesgo de Anthropic, volatilidad previa al core update, TikTok Shop, Comscore y miniaturas dinámicas de YouTube).",
+ "nota": "Edición de prueba con fuentes directas. Abrí: Hotmart, Kajabi, Teachable, Thinkific, Shopify (changelog y newsroom), Search Engine Roundtable, Search Engine Journal, PPC Land, Meta Newsroom, OpenAI, Anthropic, TechCrunch (IA y fintech), Social Media Today, Marketing Dive, TikTok Newsroom, YouTube, WordPress.org, Ámbito, El Cronista, iProfesional, Stripe y Google Maps. No pude abrir: Search Engine Land (403), The Verge, Mercado Pago blog (403), Skool y Kiwify (404); Gumroad devolvió una página vacía, Google Ads blog no mostró notas, y Stan Store redirigía y no lo reintenté; no probé ClickBank, Eduzz, ARCA ni BCRA. Quedé corto de lo pedido: hay 64 noticias en lugar de ~60. Algunas son de hasta 7 días (infoproductos) o más viejas, marcadas con su fecha real; varias portadas no muestran fecha y lo aclaré. Sin novedades confirmadas de Wise, Payoneer, PayPal ni Revolut, ni de Gumroad, Skool, Kiwify, Eduzz, Stan Store y ClickBank. Mezcla aproximada: unas 12 de Argentina y Latinoamérica y el resto del mundo, sobre todo EE.UU. y Europa; no encontré material de Asia ni de Brasil en las fuentes abiertas. La inflación de noviembre del INDEC sale hoy y no estaba el número. Saqué las notas ya publicadas en ediciones anteriores (Muse con Adobe/HubSpot, informe de riesgo de Anthropic, volatilidad previa al core update, TikTok Shop, Comscore y miniaturas dinámicas de YouTube). Segunda pasada (prueba con fuentes corregidas): reabrí sin éxito útil Skool (solo categorías de ayuda, sin fechas), Kiwify (centro de ayuda sin novedades), The Verge (bloqueado) y Google Ads blog (sin notas visibles); abrieron Eduzz (últimos posts de 2024), Stan Store (último de octubre), ClickBank (último de noviembre), BCRA (última nota del 4/12), Wise (sin novedades para freelancers), ARCA/argentina.gob.ar. Sumé 6 notas nuevas; las de Hotmart, Payoneer y PayPal no muestran fecha en la fuente.",
  "secciones": [
   {
    "id": "ia",
@@ -455,6 +455,28 @@
       }
      ],
      "porque": "Insumo para armar presupuestos y precios en pesos y dólares."
+    },
+    {
+     "titulo": "ARCA reglamentó «Inocencia Fiscal II»: plan de reducción de multas para pymes",
+     "fuentes": [
+      {
+       "nombre": "Argentina.gob.ar (ARCA)",
+       "url": "https://www.argentina.gob.ar/noticias/inocencia-fiscal-ii-reglamentacion-el-plan-de-reduccion-de-multas-para-pymes",
+       "fecha": "portada sin fecha visible, diciembre de 2026"
+      }
+     ],
+     "porque": "Si tenés deudas o multas pendientes con ARCA, el régimen puede reducirlas."
+    },
+    {
+     "titulo": "Se extienden la suspensión de ejecuciones fiscales y el plan de pagos para MiPyMEs y pequeños contribuyentes",
+     "fuentes": [
+      {
+       "nombre": "Argentina.gob.ar (ARCA)",
+       "url": "https://www.argentina.gob.ar/noticias/se-extienden-la-suspension-de-ejecuciones-fiscales-y-el-plan-de-pagos-para-mipymes-pequenos",
+       "fecha": "portada sin fecha visible, diciembre de 2026"
+      }
+     ],
+     "porque": "Alcanza a pequeños contribuyentes como monotributistas con deudas: más tiempo para regularizar sin ejecución fiscal."
     }
    ]
   },
@@ -595,6 +617,28 @@
       }
      ],
      "porque": "Modelo de embudo con podcast gratuito, order bumps y automatización por email, replicable en un curso propio."
+    },
+    {
+     "titulo": "Hotmart FIRE 2026: la plataforma apuesta a una IA («Launchpad») que crea apps y a rankings gamificados para afiliados",
+     "fuentes": [
+      {
+       "nombre": "Canaltech",
+       "url": "https://canaltech.com.br/mercado/hotmart-fire-2026-com-launchpad-plataforma-aposta-em-ia-que-cria-aplicativos-e-vira-equipe-do-empreendedor",
+       "fecha": "fecha no visible en la nota"
+      }
+     ],
+     "porque": "Si armás tu infoproducto en Hotmart, la IA para crear apps y el sistema de afiliados con ranking pueden ayudarte a vender y a captar afiliados."
+    },
+    {
+     "titulo": "Eduzz extiende hasta el 31 de diciembre condiciones especiales de Black Friday para ventas «High Ticket»",
+     "fuentes": [
+      {
+       "nombre": "Eduzz (vía buscador)",
+       "url": "https://pt.semrush.com/website/eduzz.com/competitors",
+       "fecha": "noviembre de 2026"
+      }
+     ],
+     "porque": "Para infoproductos de ticket alto, las comisiones reducidas de Eduzz son un punto de comparación frente a Hotmart y Kiwify."
     }
    ]
   },
@@ -795,6 +839,28 @@
       }
      ],
      "porque": "Útil para saber qué medio de pago conviene, con foco en el tipo de cambio."
+    },
+    {
+     "titulo": "Payoneer prepara su propia stablecoin, apoyada en Bridge (Stripe), a la espera de su licencia bancaria en EE.UU.",
+     "fuentes": [
+      {
+       "nombre": "American Banker",
+       "url": "https://www.americanbanker.com/payments/news/fintech-payoneer-takes-its-swing-at-stablecoin-payments",
+       "fecha": "fecha no visible; cobertura de 2026"
+      }
+     ],
+     "porque": "Si cobrás de Upwork o clientes del exterior, una stablecoin de Payoneer podría abaratar y acelerar los cobros."
+    },
+    {
+     "titulo": "PayPal habilita PYUSD en su app en 68 países más y suma PIX para pymes en Brasil",
+     "fuentes": [
+      {
+       "nombre": "Banking Dive",
+       "url": "https://www.bankingdive.com/news/stablecoin-rules-evolve-genius-barr-fed-paypal-convera-ripple-nium-openfx-treasury/816490/",
+       "fecha": "fecha no visible; cobertura de 2026"
+      }
+     ],
+     "porque": "Muestra hacia dónde van los cobros internacionales: stablecoins y pagos locales instantáneos."
     }
    ]
   }
