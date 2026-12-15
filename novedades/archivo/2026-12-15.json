@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-15",
  "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y sitios web, posicionamiento en IA, SEO local (Google Mi Negocio), monotributo y dólar, marketing digital e infoproductos, redes sociales y fintech",
- "nota": "Edición floja del martes 15 de diciembre de 2026: solo hay 7 noticias, muy lejos de las 20 + 20 + 6-10 que pedías. La búsqueda web devolvió casi nada de las últimas 24 horas y no pude abrir las páginas de las fuentes (la sesión bloquea esos sitios), así que me quedé con lo que pude respaldar con un link; varias notas son de los últimos días (3 al 11 de diciembre) y las marqué con su fecha real. No rellené con notas viejas ni con cosas sin fuente. Sin novedades confirmadas hoy de: Argentina (monotributo, dólar, INDEC: la inflación sale hoy a las 16, ver edición de ayer), marketing e infoproductos (Hotmart, Shopify, Kajabi, etc.), Redes, posicionamiento en IA y SEO local de Google Mi Negocio. Para el dólar y el riesgo país no encontré datos de hoy.",
+ "nota": "Edición completa de prueba (reemplaza la edición floja de 7 noticias), pero igual más corta que lo pedido: la búsqueda web devolvió poco de las últimas 48 horas y varias secciones quedaron cortas. Pude abrir las páginas de varias fuentes (Search Engine Roundtable, 9to5Google, iProfesional, Ámbito, Social Media Today, PPC Land) para confirmar fechas y datos; otras, como ARCA o iProUP, las tomé de los titulares. Sin novedades confirmadas en este lapso de: infoproductos (Hotmart, Kajabi, Skool, etc.), marketing digital, SEO local de Google Mi Negocio, Instagram, X y WhatsApp, y cobros internacionales (Stripe, PayPal, Wise, Payoneer). La inflación de noviembre del INDEC sale hoy a las 16 y al armar la edición todavía no estaba el número oficial.",
  "secciones": [
   {
    "id": "ia",
@@ -28,6 +28,17 @@
       }
      ],
      "porque": "ya está en ChatGPT (Plus, Pro y Business), Codex y la API, con el triple de uso incluido que Astra 6.2. El modo de tareas largas sirve para delegar auditorías o informes de clientes de NIGOZ; OpenAI endureció las respuestas sobre ciberseguridad."
+    },
+    {
+     "titulo": "Google lanza el «agente de Gemini» para uso personal: un chat continuo que te avisa solo y puede navegar, usar Gmail o Calendar y hacer compras con tu aprobación",
+     "fuentes": [
+      {
+       "nombre": "9to5Google",
+       "url": "https://9to5google.com/2026/12/14/gemini-app-agent",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "por ahora solo en EE. UU., Canadá, Australia y Corea del Sur, gratis. Muestra hacia dónde van los asistentes que actúan por el usuario; sirve para pensar qué automatizaciones ofrecer desde NIGOZ cuando llegue a Argentina."
     }
    ]
   },
@@ -62,6 +73,61 @@
       }
      ],
      "porque": "es un hallazgo preliminar (multa posible de hasta el 6% de la facturación global). Puede traducirse en revisiones más duras de anuncios y cuentas publicitarias, algo a tener en cuenta si manejás cuentas de clientes."
+    },
+    {
+     "titulo": "Google Ads actualizará en enero de 2027 su política de salud y medicamentos para aclarar qué pasa con los de venta libre y las farmacias online",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-updates-healthcare-policy-42760.html",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "si tenés clientes de salud, farmacia o suplementos, conviene revisar certificaciones y anuncios antes de enero para no sufrir rechazos."
+    },
+    {
+     "titulo": "Google Ads aclaró su ayuda sobre informes de llamadas, tras los problemas con los números de reenvío de Google",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-manage-call-reporting-updated-42751.html",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "si medís llamadas como conversión para clientes locales, esta guía explica cómo se comportan esos números y cómo afectan la puja."
+    },
+    {
+     "titulo": "Google Merchant Center activará automáticamente mejoras de imagen en los productos",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-merchant-center-automatic-image-improvements-42761.html",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "afecta a tiendas con Shopping o Performance Max: conviene revisar cómo quedan las fotos y desactivarlo si alteran la marca del cliente."
+    },
+    {
+     "titulo": "Meta pagará el canon de noticias de Australia, mientras se informa que la mitad de los anunciantes de ChatGPT se fue",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "la segunda parte indica que los anuncios en ChatGPT todavía retienen poco a los anunciantes; es un dato para no apurarse a sumarlos al plan de medios."
+    },
+    {
+     "titulo": "Brasil aprueba un impuesto del 5% a la publicidad de las grandes tecnológicas",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/brazil-passes-5-levy-on-big-tech-ads-as-woolworths-hack-halts-retail-media/",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "si Pablo pauta en Meta o Google para clientes de Brasil, el costo de la publicidad puede subir cuando entre en vigencia."
     }
    ]
   },
@@ -85,6 +151,72 @@
       }
      ],
      "porque": "Google recomienda esperar al menos una semana de datos antes de sacar conclusiones en Search Console. Si algún sitio de un cliente se movió, recién ahora conviene medirlo (puede solaparse con un core update)."
+    },
+    {
+     "titulo": "Google prueba en AI Mode un ícono de parlante que lee en voz alta la respuesta de la IA",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ai-mode-speaker-icon-42737.html",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "otra señal de que AI Mode se usa como asistente de voz; el contenido claro y fácil de leer en voz alta tiene más chances de ser citado."
+    },
+    {
+     "titulo": "Un SEO encontró en una AI Overview parámetros de código normalmente ocultos, como «should_be_linked»",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ai-overview-link-parameters-42753.html",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "da pistas de cómo Google decide qué fuentes lleva con link en las respuestas de IA (posicionamiento en IA); todavía es un hallazgo sin confirmar por Google."
+    },
+    {
+     "titulo": "Un estudio en 10 países halló que la IA de Google menciona a Chick-fil-A en seis países donde la cadena no existe",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/googles-ai-names-chick-fil-a-in-six-countries-that-have-none/",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "muestra que las respuestas de IA pueden dar datos locales erróneos: para SEO local conviene mantener consistentes la ficha, la web y las citas de cada negocio."
+    },
+    {
+     "titulo": "John Mueller explica qué contenido programático no considera realmente útil",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-programmatic-content-42749.html",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "si generás páginas en masa con IA o bases de datos para clientes, Google dice que mezclar fuentes públicas y sumar un resumen de LLM no alcanza."
+    },
+    {
+     "titulo": "Google actualizó su programa de datos frescos para foros: los perfiles de creador pasan a ser opcionales y se suman preguntas y respuestas entre usuarios",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ugc-fresh-data-program-updated-42752.html",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "relevante si manejás sitios con comunidad o foros: cambia qué plataformas califican para aparecer con contenido generado por usuarios."
+    },
+    {
+     "titulo": "Google reconoce spam y fraude en su buscador de empleos",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-job-search-spam-42762.html",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "útil si publicás ofertas para clientes o buscás trabajo: Google podría endurecer filtros en esa función."
     }
    ]
   },
@@ -92,7 +224,52 @@
    "id": "argentina",
    "nombre": "Monotributo y dólar",
    "titulo": "Monotributo y dólar",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "El riesgo país volvió a superar los 970 puntos y los ADR subieron hasta 4% en Wall Street",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/finanzas/472035-el-riesgo-pais-vuelve-a-subir-y-se-acerca-nuevamente-a-los-1000-puntos-basicos",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "el riesgo país cerca de 1.000 puntos encarece el crédito y presiona al dólar, algo a tener en cuenta para fijar precios y cobros en moneda dura."
+    },
+    {
+     "titulo": "El dólar arrancó la semana con subas, tanto el blue como los financieros",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/finanzas/472053-el-dolar-arranca-la-semana-con-subas-que-pasa-con-el-blue-y-los-financieros",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "si cobrás a clientes en pesos, el movimiento del dólar cambia el valor real de tus facturas de fin de año."
+    },
+    {
+     "titulo": "Hoy a las 16 el INDEC publica la inflación de noviembre: los privados esperan entre 1,7% y 1,8%, frente al 2,2% de octubre",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/inflacion-noviembre-2026",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "el dato ordena los aumentos de tus abonos mensuales para 2027; en CABA fue 1,6%, el más bajo en 15 meses. Al cierre de esta edición no estaba publicado el número oficial."
+    },
+    {
+     "titulo": "Se agrava la falta de pesos y Caputo negocia con las empresas por la liquidez",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/economia/472089-caputo-ahora-puja-por-los-pesos-que-necesitan-las-empresas",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "la escasez de pesos suele traducirse en pagos más lentos de clientes; conviene reforzar la cobranza de diciembre."
+    }
+   ]
   },
   {
    "id": "marketing",
@@ -110,7 +287,41 @@
    "id": "redes",
    "nombre": "Redes",
    "titulo": "Redes sociales y contenido",
-   "noticias": []
+   "noticias": [
+    {
+     "titulo": "YouTube suma GIFs en los comentarios de la app móvil y prueba un nuevo sistema de incentivos para los vivos",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/youtube-adds-gifs-in-comments-on-mobile/877177/",
+       "fecha": "13 de diciembre de 2026"
+      }
+     ],
+     "porque": "más formas de interacción en comentarios y vivos ayudan a la comunidad de los canales que manejes."
+    },
+    {
+     "titulo": "Threads permite crear carpetas con nombre para organizar las publicaciones guardadas",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/threads-adds-folders-for-saved-posts/877320/",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "es chico, pero sirve para guardar referencias de contenido y clientes en un solo lugar."
+    },
+    {
+     "titulo": "TikTok amplía su alianza con Disney: los videos cortos tendrán un espacio propio dentro de la app de Disney+",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/tiktok-expands-its-partnership-with-disney/877319/",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "muestra que el video corto sigue ganando espacio fuera de las redes; es un argumento más para sostener los formatos verticales en las campañas."
+    }
+   ]
   },
   {
    "id": "fintech",
