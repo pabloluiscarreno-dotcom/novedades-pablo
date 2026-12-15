@@ -1,0 +1,215 @@
+{
+  "actualizado": "2026-12-15",
+  "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
+  "nota": "Selección del 15 de diciembre de 2026: 15 noticias (salud 7, trabajo 1, tecnología 3, familia 4), cada una abierta en su fuente, sin repetir la edición del 14. Mezcla aproximada: 5 notas de medios argentinos (Infobae, La Nación; algunas con temas generales) y 10 del resto del mundo (EE.UU. 6, España 2, Reino Unido 1, más un informe de la FTC). Se abrieron Infobae, La Nación, 65YMÁS, Age UK, Healthline, Medical News Today, KFF, WHO, Next Avenue, argentina.gob.ar/noticias, iProfesional y PAMI (sin noticias fechadas). No abrieron (403): AARP, OECD y el comunicado de la Universidad de Hertfordshire. La sección de trabajo es corta: no apareció nada nuevo y confiable sobre empleo o jubilación en Argentina desde el 14 (el aumento de 2,17% ya estaba en la edición anterior). Las ideas de producto son sugerencias para tus infoproductos.",
+  "secciones": [
+    {
+      "id": "salud",
+      "nombre": "Salud",
+      "titulo": "Salud física y mental",
+      "noticias": [
+        {
+          "titulo": "El rincón más peligroso de la casa para los mayores es el baño, advierten geriatras",
+          "fuentes": [
+            {
+              "nombre": "Infobae",
+              "url": "https://www.infobae.com/generacion-silver/2026/12/15/geriatras-advierten-sobre-el-rincon-mas-peligroso-del-hogar-para-las-personas-mayores/",
+              "fecha": "15 de diciembre de 2026"
+            }
+          ],
+          "porque": "las caídas en el baño suelen ser las más graves; recomiendan barras firmes, buena luz, alfombras fuera y revisar medicamentos que dan mareos. Según los CDC, más de uno de cada cuatro mayores de 65 se cae cada año en EE.UU.",
+          "idea": "una lista ilustrada «El baño seguro en 10 pasos» para que hijos y nietos revisen la casa de sus padres."
+        },
+        {
+          "titulo": "Entumecimiento en los pies: se asocia con mayor riesgo de muerte en adultos mayores",
+          "fuentes": [
+            {
+              "nombre": "Infobae",
+              "url": "https://www.infobae.com/salud/2026/12/14/el-entumecimiento-de-los-pies-anticipa-un-mayor-riesgo-de-muerte-en-adultos-mayores/",
+              "fecha": "14 de diciembre de 2026"
+            }
+          ],
+          "porque": "un estudio en Neurology siguió unos 10 años a cerca de 2.200 mayores (edad media 77); tener 3 o más alteraciones nerviosas se asoció a 89% más riesgo de muerte. Es una asociación, no causalidad, y también aparece sin diabetes.",
+          "idea": "un «autochequeo de pies» de 5 minutos con señales para consultar al médico, sin alarmismo."
+        },
+        {
+          "titulo": "Pequeñas ráfagas de actividad intensa (subir escaleras, caminar rápido) se asocian con menos riesgo de demencia",
+          "fuentes": [
+            {
+              "nombre": "Medical News Today",
+              "url": "https://www.medicalnewstoday.com/articles/how-1-2-minute-bursts-vigorous-daily-activity-help-cut-dementia-risk",
+              "fecha": "14 de diciembre de 2026"
+            }
+          ],
+          "porque": "con datos de pulseras de unos 31.700 británicos de 63 años de promedio que no hacían ejercicio, menos de 2 minutos diarios de ráfagas se asoció a 28% menos riesgo. Es observacional y no reemplaza al ejercicio estructurado.",
+          "idea": "un reto de 21 días «Dos minutos que cuentan» con micro-movimientos para quienes no quieren ir al gimnasio."
+        },
+        {
+          "titulo": "El sedentarismo pesa más en la longevidad que la calidad de la dieta, según una revisión",
+          "fuentes": [
+            {
+              "nombre": "Medical News Today",
+              "url": "https://www.medicalnewstoday.com/articles/sedentary-lifestyle-impacts-longevity-more-than-diet-quality-review-finds",
+              "fecha": "12 de diciembre de 2026"
+            }
+          ],
+          "porque": "una revisión en Mayo Clinic Proceedings vinculó el sedentarismo con 46% a 163% más riesgo de muerte, contra 3% a 20% de la mala dieta; la actividad moderada a intensa compensaría gran parte. Revisa estudios observacionales.",
+          "idea": "una guía «Mover el cuerpo después de los 50» que combine caminatas, fuerza y rutinas de sillón."
+        },
+        {
+          "titulo": "Nuevas guías de EE.UU. para prevenir enfermedad cardíaca incluyen por primera vez marcadores propios de las mujeres, como la menopausia",
+          "fuentes": [
+            {
+              "nombre": "Healthline",
+              "url": "https://www.healthline.com/health-news/research-reveals-key-differences-heart-disease-risk",
+              "fecha": "10 de diciembre de 2026"
+            }
+          ],
+          "porque": "la American Heart Association y el American College of Cardiology reemplazaron sus guías de 2019 y piden reevaluar el riesgo cardíaco durante la perimenopausia y después de la menopausia.",
+          "idea": "un contenido para mujeres de 50+ «Menopausia y corazón: qué preguntarle a tu cardiólogo»."
+        },
+        {
+          "titulo": "El mercado de suplementos «para la memoria» ya mueve unos 11.000 millones de dólares, pero sin evidencia sólida",
+          "fuentes": [
+            {
+              "nombre": "KFF Health News",
+              "url": "https://kffhealthnews.org/aging/dementia-supplements-brain-memory-unproven-older-people-rfk-oz-fda-neuroscience/",
+              "fecha": "15 de diciembre de 2026"
+            }
+          ],
+          "porque": "1 de cada 5 adultos de 50+ tomaba suplementos para el cerebro en una encuesta de AARP de 2021; una revisión de 2024 de nueve productos populares halló «poca o ninguna evidencia».",
+          "idea": "un checklist «Antes de comprar un suplemento para la memoria» y una guía de hábitos con respaldo real."
+        },
+        {
+          "titulo": "Arthur Brooks propone pasar de «innovador» a «instructor» para disfrutar la segunda mitad de la vida",
+          "fuentes": [
+            {
+              "nombre": "La Nación",
+              "url": "https://www.lanacion.com.ar/sociedad/la-propuesta-de-arthur-brooks-experto-de-harvard-para-disfrutar-la-segunda-mitad-de-la-vida-nid14122026/",
+              "fecha": "14 de diciembre de 2026"
+            }
+          ],
+          "porque": "el profesor de Harvard sostiene que la felicidad (disfrute, satisfacción y propósito) se cultiva, que conviene soltar lo que ya no nos representa y convertir relaciones de interés en amistades cercanas.",
+          "idea": "un taller «Mi segunda mitad: de hacer a enseñar» para jubilados y nido vacío."
+        }
+      ]
+    },
+    {
+      "id": "trabajo",
+      "nombre": "Trabajo y dinero",
+      "titulo": "Trabajo, ingresos y jubilación",
+      "noticias": [
+        {
+          "titulo": "España: las pensiones suben 3,5% en 2027 y la jubilación media recibirá unos 55 euros más por mes",
+          "fuentes": [
+            {
+              "nombre": "65YMÁS",
+              "url": "https://www.65ymas.com/economia/pensiones/pension-jubilacion-media-subira-55-euros-mes-2027_88516_102.html",
+              "fecha": "15 de diciembre de 2026"
+            }
+          ],
+          "porque": "las mínimas y no contributivas crecen entre 8,8% y 14,2%, y la pensión máxima pasa de 3.359,6 a 3.481 euros mensuales.",
+          "idea": "una comparación «Cómo se ajustan las jubilaciones en Argentina, España y EE.UU.» para quienes planifican su retiro."
+        }
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "nombre": "Tecnología",
+      "titulo": "Tecnología, IA y seguridad",
+      "noticias": [
+        {
+          "titulo": "Mayores de 60 en EE.UU. perdieron más de 3.000 millones de dólares por fraudes en 2025, cinco veces más que en 2020",
+          "fuentes": [
+            {
+              "nombre": "Live 5 News (informe de la FTC)",
+              "url": "https://www.live5news.com/2026/12/09/older-adults-reported-losing-more-than-3-billion-fraud-2025-ftc-says/",
+              "fecha": "9 de diciembre de 2026"
+            }
+          ],
+          "porque": "las redes sociales fueron la puerta de entrada más usada (750 millones perdidos) y las estafas de inversión causaron las mayores pérdidas.",
+          "idea": "un protocolo familiar «Pausa de 10 minutos» antes de mandar plata, con un mensaje listo para compartir por WhatsApp."
+        },
+        {
+          "titulo": "WhatsApp suma una «Alerta de estafas» que pausa chats de desconocidos sospechosos",
+          "fuentes": [
+            {
+              "nombre": "65YMÁS",
+              "url": "https://www.65ymas.com/ciberseguridad/meta-introduce-alerta-estafas-en-whatsapp-avisar-posibles-mensajes-fraudulentos_88358_102.html",
+              "fecha": "15 de diciembre de 2026"
+            }
+          ],
+          "porque": "la función es opcional, se procesa en el celular con cifrado intacto y por ahora está en algunos países; puede dar falsas alarmas.",
+          "idea": "un paso a paso con capturas para activar la alerta en el celular de padres y abuelos."
+        },
+        {
+          "titulo": "Dos tercios de los videos de TikTok sobre demencia contienen información engañosa",
+          "fuentes": [
+            {
+              "nombre": "Healthline",
+              "url": "https://www.healthline.com/health-news/dementia-content-tiktok-often-misleading",
+              "fecha": "20 de noviembre de 2026"
+            }
+          ],
+          "porque": "una encuesta no publicada de Homewatch CareGivers revisó 500 videos: 66,4% tenía datos engañosos y 44% de esos creadores no tenía formación relevante.",
+          "idea": "una guía «Cómo reconocer un video de salud confiable» para mayores y cuidadores."
+        }
+      ]
+    },
+    {
+      "id": "familia",
+      "nombre": "Familia y vida",
+      "titulo": "Familia, pareja y vínculos",
+      "noticias": [
+        {
+          "titulo": "Argentina envejece: en 2040, 1 de cada 6 habitantes tendrá 65 años o más",
+          "fuentes": [
+            {
+              "nombre": "Infobae",
+              "url": "https://www.infobae.com/salud/2026/12/14/argentina-envejece-uno-de-cada-6-habitantes-tendra-mas-de-65-anos-en-2040/",
+              "fecha": "14 de diciembre de 2026"
+            }
+          ],
+          "porque": "según proyecciones del INDEC, será el 16,4% (unos 8 millones); la fecundidad bajó de 2,1 a 1,4 hijos por mujer entre 2017 y 2022 y la esperanza de vida proyectada es 83 años (mujeres) y 78,7 (varones).",
+          "idea": "un informe breve «Un país de más grandes: qué significa para tu familia», sobre cuidado y vivienda."
+        },
+        {
+          "titulo": "A los 93 años, una residente de Málaga se graduó en la Senior University",
+          "fuentes": [
+            {
+              "nombre": "65YMÁS",
+              "url": "https://www.65ymas.com/sociedad/aurelia-moreno-cumple-su-sueno-estudiar-en-universidad-93-anos_88503_102.html",
+              "fecha": "15 de diciembre de 2026"
+            }
+          ],
+          "porque": "Aurelia Moreno, con estudios básicos, completó el programa de Humanidades y se graduó el 9 de diciembre junto a otras 81 personas.",
+          "idea": "una serie de historias «Lo que dejé pendiente» para animar a estudiar o retomar un sueño."
+        },
+        {
+          "titulo": "Dónde viven las personas más longevas del mundo: vida social y propósito entre las claves",
+          "fuentes": [
+            {
+              "nombre": "La Nación",
+              "url": "https://www.lanacion.com.ar/sociedad/donde-viven-las-personas-mas-longevas-del-mundo-cinco-lugares-y-sus-secretos-nid14122026/",
+              "fecha": "14 de diciembre de 2026"
+            }
+          ],
+          "porque": "el médico Jorge Tartaglione dice que la genética explica cerca del 25% de la longevidad; entre las claves cita alimentación, movimiento, vida social activa y propósito (es la opinión de un entrevistado).",
+          "idea": "un mini-curso «Hábitos de las zonas azules, versión argentina»."
+        },
+        {
+          "titulo": "Tras cuidar 17 años a su esposa con demencia, un hombre de 89 rehízo su vida con baile, talleres y amigos",
+          "fuentes": [
+            {
+              "nombre": "Age UK",
+              "url": "https://www.ageuk.org.uk/discover/2026/december/healing-hobbies/",
+              "fecha": "3 de diciembre de 2026"
+            }
+          ],
+          "porque": "George escribió una lista de salidas tras enviudar en 2019 y hoy baila, camina en grupo y va a «Men in Sheds»; dice que así volvió a ver gente cada semana.",
+          "idea": "una guía para cuidadores «Después del cuidado: reconstruir tu vida social»."
+        }
+      ]
+    }
+  ]
+}
