@@ -1,0 +1,150 @@
+{
+ "actualizado": "2026-12-15",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y sitios web, posicionamiento en IA, SEO local (Google Mi Negocio), monotributo y dólar, marketing digital e infoproductos, redes sociales y fintech",
+ "nota": "Edición floja del martes 15 de diciembre de 2026: solo hay 7 noticias, muy lejos de las 20 + 20 + 6-10 que pedías. La búsqueda web devolvió casi nada de las últimas 24 horas y no pude abrir las páginas de las fuentes (la sesión bloquea esos sitios), así que me quedé con lo que pude respaldar con un link; varias notas son de los últimos días (3 al 11 de diciembre) y las marqué con su fecha real. No rellené con notas viejas ni con cosas sin fuente. Sin novedades confirmadas hoy de: Argentina (monotributo, dólar, INDEC: la inflación sale hoy a las 16, ver edición de ayer), marketing e infoproductos (Hotmart, Shopify, Kajabi, etc.), Redes, posicionamiento en IA y SEO local de Google Mi Negocio. Para el dólar y el riesgo país no encontré datos de hoy.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "OpenAI lanza GPT-6.3 Astra: entiende audio y video y puede trabajar solo durante horas en una misma tarea",
+     "fuentes": [
+      {
+       "nombre": "OpenAI",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+       "fecha": "11 de diciembre de 2026"
+      },
+      {
+       "nombre": "The New Stack",
+       "url": "https://thenewstack.io/openai-gpt-6-3-astra",
+       "fecha": "11 de diciembre de 2026"
+      },
+      {
+       "nombre": "SD Times",
+       "url": "https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/",
+       "fecha": "11 de diciembre de 2026"
+      }
+     ],
+     "porque": "ya está en ChatGPT (Plus, Pro y Business), Codex y la API, con el triple de uso incluido que Astra 6.2. El modo de tareas largas sirve para delegar auditorías o informes de clientes de NIGOZ; OpenAI endureció las respuestas sobre ciberseguridad."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Google sacaría temporalmente los anuncios de Shopping en Italia desde el 16 de diciembre",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/",
+       "fecha": "3 de diciembre de 2026"
+      }
+     ],
+     "porque": "es un aviso a anunciantes que todavía no confirmó Google públicamente. Si algún cliente de NIGOZ vende e-commerce a Italia, conviene revisar campañas antes del miércoles."
+    },
+    {
+     "titulo": "La Comisión Europea acusa a Meta de no frenar los avisos estafa en Facebook e Instagram",
+     "fuentes": [
+      {
+       "nombre": "Help Net Security",
+       "url": "https://helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa",
+       "fecha": "4 de diciembre de 2026"
+      },
+      {
+       "nombre": "The Next Web",
+       "url": "https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings",
+       "fecha": "diciembre de 2026"
+      }
+     ],
+     "porque": "es un hallazgo preliminar (multa posible de hasta el 6% de la facturación global). Puede traducirse en revisiones más duras de anuncios y cuentas publicitarias, algo a tener en cuenta si manejás cuentas de clientes."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Terminó el spam update de diciembre de Google: tardó unas 28 horas",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+       "fecha": "9 de diciembre de 2026"
+      },
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/up-to-a-week-up-to-two-googles-december-spam-update-took-28-hours/",
+       "fecha": "diciembre de 2026"
+      }
+     ],
+     "porque": "Google recomienda esperar al menos una semana de datos antes de sacar conclusiones en Search Console. Si algún sitio de un cliente se movió, recién ahora conviene medirlo (puede solaparse con un core update)."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": []
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": []
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": []
+  },
+  {
+   "id": "redes",
+   "nombre": "Redes",
+   "titulo": "Redes sociales y contenido",
+   "noticias": []
+  },
+  {
+   "id": "fintech",
+   "nombre": "Fintech",
+   "titulo": "Fintech y pagos",
+   "noticias": [
+    {
+     "titulo": "Mercado Pago confirmó que el BCRA le dio la licencia para operar como banco",
+     "fuentes": [
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/economia/mercado-libre-sera-banco-en-la-argentina-nid01122026/",
+       "fecha": "1 de diciembre de 2026"
+      },
+      {
+       "nombre": "Bloomberg Línea",
+       "url": "https://www.bloomberglinea.com/latinoamerica/argentina/mercado-pago-obtuvo-la-licencia-del-bcra-y-podra-operar-como-banco-en-argentina/",
+       "fecha": "diciembre de 2026"
+      }
+     ],
+     "porque": "podrá captar plazos fijos y pagar sueldos y jubilaciones, pero la operatoria bancaria arrancaría en 9 a 12 meses y no hay cambios inmediatos. Para cobrar como freelancer, por ahora no cambia nada."
+    },
+    {
+     "titulo": "Mercado Pago habilitó pagos con cripto en Brasil, pero Argentina quedó afuera por las normas del BCRA",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/finanzas/471395-mercado-pago-habilito-pagos-con-criptomonedas-en-brasil-y-argentina-quedo-afuera",
+       "fecha": "diciembre de 2026 (día no confirmado)"
+      }
+     ],
+     "porque": "las reglas del BCRA impiden que las billeteras ofrezcan cripto sin autorización. No vas a poder cobrar ni pagar con cripto desde Mercado Pago acá en el corto plazo."
+    }
+   ]
+  }
+ ]
+}
