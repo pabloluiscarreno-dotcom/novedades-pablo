@@ -1,7 +1,7 @@
 {
   "actualizado": "2026-12-15",
   "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
-  "nota": "Selección del 15 de diciembre de 2026: 15 noticias (salud 7, trabajo 1, tecnología 3, familia 4), cada una abierta en su fuente, sin repetir la edición del 14. Mezcla aproximada: 5 notas de medios argentinos (Infobae, La Nación; algunas con temas generales) y 10 del resto del mundo (EE.UU. 6, España 2, Reino Unido 1, más un informe de la FTC). Se abrieron Infobae, La Nación, 65YMÁS, Age UK, Healthline, Medical News Today, KFF, WHO, Next Avenue, argentina.gob.ar/noticias, iProfesional y PAMI (sin noticias fechadas). No abrieron (403): AARP, OECD y el comunicado de la Universidad de Hertfordshire. La sección de trabajo es corta: no apareció nada nuevo y confiable sobre empleo o jubilación en Argentina desde el 14 (el aumento de 2,17% ya estaba en la edición anterior). Las ideas de producto son sugerencias para tus infoproductos.",
+  "nota": "Selección del 15 de diciembre de 2026 (edición de prueba reescrita): 19 noticias (salud 7, trabajo 5, tecnología 3, familia 4). Mezcla aproximada: 6 notas de medios argentinos (Infobae, La Nación) y 13 del resto del mundo (EE.UU., España, Reino Unido). Se abrieron: Infobae, La Nación, 65YMÁS, Age UK, Healthline, Medical News Today, KFF, WHO, Next Avenue, argentina.gob.ar/noticias, iProfesional, PAMI (sin noticias fechadas), MoneySavingExpert, Pensions Age y Fortune. Kiplinger abrió vacío; no abrió AARP (403). No se pudo abrir el comunicado de la Universidad de Hertfordshire ni OECD (403 en la corrida anterior). Las notas de trabajo salen de MoneySavingExpert, Pensions Age, Fortune e Infobae; no se encontró nada fechado y confiable de ANSES para enero de 2027 (solo proyecciones). La sección de trabajo tiene 5 notas. Las ideas de producto son sugerencias.",
   "secciones": [
     {
       "id": "salud",
@@ -110,6 +110,54 @@
           ],
           "porque": "las mínimas y no contributivas crecen entre 8,8% y 14,2%, y la pensión máxima pasa de 3.359,6 a 3.481 euros mensuales.",
           "idea": "una comparación «Cómo se ajustan las jubilaciones en Argentina, España y EE.UU.» para quienes planifican su retiro."
+        },
+        {
+          "titulo": "Reino Unido: un año después del traspaso a Capita, unos 150.000 trámites de pensiones de empleados públicos siguen abiertos",
+          "fuentes": [
+            {
+              "nombre": "MoneySavingExpert",
+              "url": "https://www.moneysavingexpert.com/news/2026/12/capita-civil-service-pensions-update/",
+              "fecha": "8 de diciembre de 2026"
+            }
+          ],
+          "porque": "hay jubilados que, un año después de retirarse, todavía no cobraron la primera cuota; el gobierno ofrece préstamos sin interés de hasta 20.000 libras mientras tanto.",
+          "idea": "una guía «Qué hacer si tu jubilación se demora: reclamos, adelantos y plan B de ingresos»."
+        },
+        {
+          "titulo": "EE.UU.: cerca de 4 de cada 10 personas de 55 a 65 años que trabajan no tiene ninguna cuenta de retiro",
+          "fuentes": [
+            {
+              "nombre": "Fortune",
+              "url": "https://fortune.com/article/nearly-4-in-10-americans-heading-toward-end-of-careers-dont-have-retirement-account/",
+              "fecha": "6 de diciembre de 2026"
+            }
+          ],
+          "porque": "según un análisis de AARP citado en la nota, el 40% de los trabajadores de 55 a 65 años no tiene plan, y la gente sigue trabajando más allá de los 65.",
+          "idea": "un checklist «Me faltan pocos años: cómo armar el retiro desde tarde» para el infoproducto de planificación."
+        },
+        {
+          "titulo": "Reino Unido: los empleadores creen que solo el 54% de su personal ahorra lo suficiente para jubilarse",
+          "fuentes": [
+            {
+              "nombre": "Pensions Age",
+              "url": "https://www.pensionsage.com/pa/Employers-believe-only-54pc-of-workers-are-saving-enough-for-retirement.php",
+              "fecha": "14 de diciembre de 2026"
+            }
+          ],
+          "porque": "la encuesta de Scottish Widows a 1.000 empresas muestra que el 42% dice que las pensiones cuestan entender y el 41% que el retiro «queda lejos».",
+          "idea": "un módulo de «Pensiones en lenguaje simple»: cuánto necesito y cómo lo averiguo."
+        },
+        {
+          "titulo": "Argentina: despidos por IA y «FOBO», el miedo a quedar obsoleto en el trabajo",
+          "fuentes": [
+            {
+              "nombre": "Infobae",
+              "url": "https://www.infobae.com/opinion/2026/12/15/despidos-y-fobo-el-miedo-de-quedar-obsoletos-en-la-era-de-la-inteligencia-artificial/",
+              "fecha": "15 de diciembre de 2026"
+            }
+          ],
+          "porque": "según el AI Layoffs Tracker citado, 46 tecnológicas recortaron más de 102.000 puestos en anuncios con la IA como factor; la nota no habla específicamente de mayores, pero el miedo a quedar afuera pega fuerte a quienes se reinventan después de los 50.",
+          "idea": "un taller «Reinventarme con IA después de los 50» para el curso de reinserción laboral."
         }
       ]
     },
