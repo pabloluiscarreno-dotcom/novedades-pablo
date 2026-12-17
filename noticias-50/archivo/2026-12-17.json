@@ -1,0 +1,215 @@
+{
+ "actualizado": "2026-12-17",
+ "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
+ "nota": "Selección del 17 de diciembre de 2026: 15 noticias (salud 4, trabajo 6, tecnología 2, familia 3). Mezcla aproximada: 5 notas de medios argentinos (Infobae, La Nación) y 10 del resto del mundo (España, Chile, EE.UU., Reino Unido). Se abrieron: Infobae (salud y economía), La Nación (salud y sociedad), 65YMÁS, Pensions Age, MoneySavingExpert, Medical News Today, Age UK, Healthline, Next Avenue (sin notas de diciembre), elDiario.es, La Tercera, Cronista, iProfesional y argentina.gob.ar/noticias (sin notas de PAMI/ANSES de estos días). No abrieron: AARP (403), Clarín y la BBC (bloqueados), Kiplinger (vacío). No se encontró una nota fechada y confiable de PAMI/ANSES/estafas locales posterior al 15/12; las alertas halladas eran de fechas anteriores. Quedaron por debajo de lo ideal tecnología (2), familia (3) y salud (4) por falta de material verificable. Dos notas (Stanford y perimenopausia de La Nación) se resumen a partir del titular y la bajada. Las ideas de producto son sugerencias.",
+ "secciones": [
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "titulo": "Salud física y mental",
+   "noticias": [
+    {
+     "titulo": "Después de los 50, el desayuno ideal lleva proteína, fibra y nada de azúcar agregada",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/salud/2026/12/16/como-recomiendan-que-sea-el-desayuno-despues-de-los-50-anos/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "recomiendan huevo con pan integral y café sin azúcar; citan 21 g de fibra diaria para mujeres mayores de 50 y 30 g para hombres. Ojo: el ensayo que mencionan es chico (30 mujeres) y de corto plazo.",
+     "idea": "una guía de «7 desayunos después de los 50» con cantidades de fibra y proteína."
+    },
+    {
+     "titulo": "Stanford investiga si el intestino acelera el envejecimiento del cerebro",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/salud/ciencia/2026/12/17/puede-el-intestino-acelerar-el-envejecimiento-del-cerebro-un-estudio-de-stanford-busca-respuestas-en-el-microbioma/",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "el estudio explora si el microbioma influye en el envejecimiento cerebral y podría dar pistas sobre Alzheimer y Parkinson; es investigación en curso, no hay recomendaciones firmes todavía.",
+     "idea": "un contenido explicativo «intestino y memoria: qué se sabe y qué no» para evitar promesas falsas de probióticos."
+    },
+    {
+     "titulo": "Aun el consumo moderado de alcohol se asocia con envejecimiento cerebral y muerte temprana",
+     "fuentes": [
+      {
+       "nombre": "Medical News Today",
+       "url": "https://www.medicalnewstoday.com/articles/even-moderate-alcohol-use-associated-with-brain-aging-early-death",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "reúne estudios: el consumo crónico y excesivo podría acelerar el envejecimiento cerebral (dato de un estudio animal sin revisión de pares) y cantidades bajas se asociaron a menor flujo sanguíneo cerebral en un estudio pequeño.",
+     "idea": "un check-list «brindis de fin de año sin pasarse» con alternativas sin alcohol para las fiestas."
+    },
+    {
+     "titulo": "«La perimenopausia me arruina el sueño»: qué puede hacer una mujer mayor de 45",
+     "fuentes": [
+      {
+       "nombre": "La Nación (The New York Times)",
+       "url": "https://www.lanacion.com.ar/salud/descanso/para-mayores-de-45-anos-la-perimenopausia-me-esta-arruinando-el-sueno-que-puedo-hacer-nid15122026/",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "el insomnio en la perimenopausia es una consulta muy frecuente y poco hablada en la mediana edad (resumen a partir del titular; no se leyó la nota completa).",
+     "idea": "un mini curso o PDF de higiene del sueño para mujeres de 45 a 60 años."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo y dinero",
+   "titulo": "Trabajo, ingresos y jubilación",
+   "noticias": [
+    {
+     "titulo": "España: se aprueba la suba de pensiones de 3,5% para 2027, con mínimas hasta 8,8% y no contributivas 14,1%",
+     "fuentes": [
+      {
+       "nombre": "elDiario.es",
+       "url": "https://www.eldiario.es/economia/aumentan-pensiones-minimas-no-contributivas-maxima-complemento-brecha-genero_1_13739784.html",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "el BOE publicó el real decreto-ley; muestra cómo otros países ajustan jubilaciones y refuerzan las más bajas, útil para comparar con Argentina.",
+     "idea": "un comparativo «Cómo se actualiza una jubilación: Argentina vs. España» en lenguaje simple."
+    },
+    {
+     "titulo": "España: transportistas irán a huelga indefinida desde el 15 de enero por la jubilación anticipada",
+     "fuentes": [
+      {
+       "nombre": "elDiario.es",
+       "url": "https://www.eldiario.es/economia/transportistas-anuncian-huelga-15-enero-retraso-dictamen-jubilacion-anticipada_1_13740789.html",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "CCOO y UGT reclaman coeficientes reductores para que choferes de carga y buses puedan retirarse antes; la comisión aún no fijó fecha de informes. Tema de trabajos desgastantes y retiro.",
+     "idea": "una nota «Retirarse antes: quién puede y por qué» sobre trabajos de desgaste."
+    },
+    {
+     "titulo": "Chile: arranca el primer proyecto de AFP autorizado tras la reforma previsional",
+     "fuentes": [
+      {
+       "nombre": "La Tercera",
+       "url": "https://www.latercera.com/pulso/noticia/multiplica-se-convierte-en-el-primer-proyecto-de-afp-en-obtener-autorizacion-provisoria-tras-la-reforma-previsional/",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "la reforma chilena abre competencia entre administradoras de fondos de pensión; mirada de Latinoamérica sobre el sistema de capitalización (resumen del titular; no se leyó el detalle).",
+     "idea": "un video corto «Qué es una AFP y cómo se diferencia del sistema argentino»."
+    },
+    {
+     "titulo": "Chile: críticas a los nuevos fondos generacionales que reemplazarán a los multifondos en abril de 2027",
+     "fuentes": [
+      {
+       "nombre": "La Tercera",
+       "url": "https://www.latercera.com/opinion/noticia/ni-felices-ni-forrados-el-incierto-panorama-de-los-futuros-jubilados/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "nota de opinión de Arturo Cifuentes: los fondos de fecha objetivo fallaron antes (−25% en 2008 para quienes estaban cerca del retiro, −15% en 2022). Es una opinión, no un hecho consensuado.",
+     "idea": "una guía «Cómo proteger tus ahorros cuando faltan 5 años para retirarte»."
+    },
+    {
+     "titulo": "EE.UU.: 57% de los de 60 a 75 años duda de que alguien los contrate a su edad",
+     "fuentes": [
+      {
+       "nombre": "CPA Practice Advisor (informe de ResumeBuilder.com)",
+       "url": "https://www.cpapracticeadvisor.com/2026/12/14/older-adults-face-an-uphill-battle-in-the-job-market-as-57-doubt-employers-would-hire-someone-their-age/196066/",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "encuesta a 701 adultos: 43% teme que la edad limite sus chances, 24% aceptaría menos paga y 47% no piensa aprender IA o tecnologías nuevas. Es una encuesta de un sitio de currículums, no un estudio oficial.",
+     "idea": "un taller «Currículum +50: cómo mostrar tu experiencia sin que te achiquen por la edad»."
+    },
+    {
+     "titulo": "Reino Unido: el Gobierno abre consulta sobre cambios de patrocinador en planes de pensión de beneficio definido",
+     "fuentes": [
+      {
+       "nombre": "Pensions Age",
+       "url": "https://www.pensionsage.com/pa/DWP-consults-on-DB-pension-scheme-sponsor-swaps.php",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "el Departamento de Trabajo y Pensiones propone que el regulador apruebe antes estos cambios y vigile conflictos de interés, para proteger a los jubilados de esos planes. Nota técnica del sector.",
+     "idea": "un explicador «Qué pasa con tu pensión de empresa si la empresa cambia de dueño»."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "titulo": "Tecnología, IA y seguridad",
+   "noticias": [
+    {
+     "titulo": "España: oleada de correos falsos de la Agencia Tributaria para robar datos bancarios",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/ciberseguridad/alertan-oleada-fraudes-relacionados-con-agencia-tributaria_88495_102.html",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "la Asociación Española de Consumidores avisa que el organismo nunca contacta por iniciativa propia y recomienda no tocar enlaces y cambiar claves si ya se dieron datos. Mismo patrón que las estafas con ANSES o PAMI.",
+     "idea": "una infografía «Cómo reconocer un mail o mensaje falso del Estado» válida para Argentina."
+    },
+    {
+     "titulo": "Ciberataque a Redsys: bancos españoles bloquean tarjetas por movimientos sospechosos",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/ciberseguridad/algunos-bancos-comienzan-bloquear-tarjetas-ciberataque-redsys_88572_102.html",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "BBVA y Santander bloquearon tarjetas; se habla de unas 397.000 afectadas y de exposición del código CVV. Muestra qué hacer si el banco bloquea una tarjeta en plena época de compras.",
+     "idea": "un paso a paso «Mi banco me bloqueó la tarjeta: qué hago y qué no»."
+    }
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": "Familia y vida",
+   "titulo": "Familia, pareja y vínculos",
+   "noticias": [
+    {
+     "titulo": "Las cinco claves del cambio demográfico de 2027: en Argentina 1 de cada 6 tendrá 65 o más en 2040",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/tendencias/2026/12/16/las-cinco-claves-del-cambio-demografico-que-marcaran-el-2027/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "los nacimientos en Argentina fueron 413.135 en 2024 (46% menos que en 2015) y los mayores de 65 serían 16,4% en 2040; cambia el cuidado, el trabajo y la vida de las familias.",
+     "idea": "un informe corto «Un país más viejo: qué cambia para tu familia»."
+    },
+    {
+     "titulo": "Mendoza: aprueban vender el predio del geriátrico estatal Hogar Santa Marta, con más de 60 residentes",
+     "fuentes": [
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/sociedad/polemica-en-mendoza-un-geriatrico-de-113-anos-un-terreno-millonario-y-la-sospecha-de-un-negocio-nid16122026/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "la Legislatura permitió trasladar a los internos y vender un terreno valuado en unos US$5 millones; todavía no hay nueva sede definida y hay sospechas de interés inmobiliario. Muestra la fragilidad del cuidado institucional.",
+     "idea": "una guía «Cómo elegir y controlar una residencia para mayores» para hijos que cuidan."
+    },
+    {
+     "titulo": "España: la dependencia recorta la esperanza de vida a los 65 en unos 10 años en hombres y 8 en mujeres",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/sociedad/dependencia-acorta-esperanza-vida-casi-10-anos-menos-en-hombres-ocho-en-mujeres_88571_102.html",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "informe del Imserso: con dependencia reconocida, la esperanza de vida a los 65 es de 9,58 años en hombres y 15,28 en mujeres, contra 19,87 y 23,64 en la población general.",
+     "idea": "una nota para hijos de 50 a 60 años: «Planificar el cuidado de papá y mamá antes de la dependencia»."
+    }
+   ]
+  }
+ ]
+}
