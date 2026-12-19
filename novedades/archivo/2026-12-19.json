@@ -1,0 +1,1006 @@
+{
+ "actualizado": "2026-12-19",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y WordPress, posicionamiento en IA, SEO local, monotributo y dólar, marketing digital e infoproductos, redes sociales, fintech y cobertura mundial",
+ "nota": "Edición del sábado 19 de diciembre de 2026, con 83 noticias en 8 secciones (ia 9, publicidad 8, seo 11, argentina 13, marketing 10, infoproductos 15, redes 9, fintech 8). Mezcla aproximada: 13 notas de Argentina (toda la sección «argentina», con una de Córdoba) y unas 70 del resto del mundo, sobre todo EE.UU. y Europa, con Brasil (Hotmart PT, Pix), Corea, Noruega y Reino Unido; sin material nuevo de Asia más allá de Corea, y fintech sin novedades propias de Argentina esta vez. Ventana: 48 horas en general; ampliada a 5 días en publicidad, SEO y fintech, y a 7 días en infoproductos. Varias notas de fintech (Pix, Payoneer) son de noviembre o principios de diciembre y están marcadas como fuera de ventana porque no había material más nuevo; la nota de Córdoba (Ingresos Brutos 2027) es del 2 de diciembre y también está marcada. Mínimos: ia, publicidad, seo, argentina, marketing, infoproductos, redes y fintech llegan al mínimo en cantidad, pero fintech queda justa (8) y buena parte de infoproductos son guías de bajo impacto: las plataformas de cursos (Kajabi, Teachable, Thinkific, ClickBank, Stan Store, Skool, Kiwify, Eduzz, Gumroad) casi no publicaron novedades de producto con fecha reciente. En varias notas leí solo el titular y la portada, no el artículo completo, y el «por qué» es una lectura general. Muchas notas de Ámbito, Social Media Today, Marketing Dive e Instagram no muestran fecha y lo indico. En Argentina no hay cambios nuevos de monotributo (recategorización hasta el 5 de febrero de 2027). Fuentes que abrieron con contenido: Hotmart (ES y PT), Kajabi, Teachable, Thinkific, ClickBank (último post de noviembre), Stan Store (último de octubre), Shopify Changelog, Shopify News, Shopify Blog, Smart Passive Income (último de septiembre), Tubefilter, Beehiiv, Circle, Podia, GoHighLevel, eLearning Industry, Learning Revolution, HubSpot, Content Marketing Institute, Practical Ecommerce, Meta Newsroom, Meta for Business (tras redirección a business.meta.com), Search Engine Roundtable, Search Engine Journal, PPC Land, WordPress.org, OpenAI, Anthropic, Meta AI (último post de julio), TechCrunch (IA y fintech), Social Media Today, Instagram, YouTube, TikTok, Marketing Dive, argentina.gob.ar/arca, BCRA, Ámbito, iProfesional, Cronista (solo EE.UU.), Infobae, Stripe, Wise (sin novedades útiles), Blog de Google Maps (sin fechas), CoinDesk Policy y PYMNTS (extras). Abrieron pero sin novedades útiles: Gumroad (vacía), ayuda de Skool y Skool Discovery, ayuda de Kiwify (solo categorías), Eduzz (sin fechas), Creator Economy (solo portada de Substack), Systeme.io (sin lista de posts), Ecommerce Fuel (foro cerrado), creators.instagram.com, Comunidad de Google Mi Negocio, Blog de Google Ads y Google Search Central (sin lista de posts; usé la cobertura de Search Engine Roundtable y Search Engine Journal), Google AI (sin artículos). No abrieron: arca.gob.ar (vacía; usé argentina.gob.ar/arca), Mercado Pago newsroom (403), The Verge (las tres URL bloqueadas por la herramienta), Finextra y FinTech Futures (403, extras), iProUP finanzas (sin notas visibles); Search Engine Land, Payoneer, PayPal y Revolut bloquean la lectura. No probé URL alternativas (/feed, /rss) en cada fuente caída. Búsquedas web (una por tema): Mercado Pago, Payoneer/PayPal/Revolut, Mi Negocio y reseñas locales, Hotmart/Kiwify/Eduzz en portugués, monotributo, Meta/Google Ads, stablecoins, economía de creadores, Pix, billeteras argentinas, normativa BCRA/CNV, Upwork, dólar tarjeta, Córdoba y redes; casi todas devolvieron material viejo o sin fecha. No hice consultas separadas para ClickBank, Thinkific, Shopify, Stan Store, Beehiiv, Circle ni Asia/China/Japón.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "OpenAI lanza GPT-Live-1.2: voz con video en tiempo real, para que ChatGPT escuche, hable y vea a la vez",
+     "fuentes": [
+      {
+       "nombre": "OpenAI",
+       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+       "fecha": "18 de diciembre de 2026"
+      },
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "El modelo llega a la API con un parámetro de velocidad de respuesta: sirve para armar asistentes de voz y atención al cliente con cámara o pantalla compartida para clientes de la agencia."
+    },
+    {
+     "titulo": "OpenAI presenta el plugin de marketing de ChatGPT, que conecta tus apps, guías de marca y campañas anteriores para planificar, crear y medir",
+     "fuentes": [
+      {
+       "nombre": "OpenAI",
+       "url": "https://openai.com/index/market-beyond-your-means/",
+       "fecha": "18 de diciembre de 2026"
+      },
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es competencia directa de lo que hoy hace una agencia chica: conviene probarlo para acelerar entregables, aunque depende del plan, la región y el espacio de trabajo."
+    },
+    {
+     "titulo": "OpenAI cuenta cómo construyó la «Intelligent UI» de ChatGPT",
+     "fuentes": [
+      {
+       "nombre": "OpenAI",
+       "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra hacia dónde van las interfaces generadas por IA dentro del chat; sirve para pensar productos y entregables que los clientes van a usar desde un asistente."
+    },
+    {
+     "titulo": "Anthropic amplía sus salvaguardas para el uso de IA en investigación",
+     "fuentes": [
+      {
+       "nombre": "Anthropic",
+       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Anthropic ajusta controles sobre el uso de Claude en investigación; sirve para anticipar límites y políticas de uso al armar flujos con agentes."
+    },
+    {
+     "titulo": "Anthropic quiere marcar el ritmo del desarrollo de la IA, pero Wall Street apuesta a acelerar",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Da contexto sobre la tensión entre seguridad y velocidad que condiciona qué herramientas y modelos van a salir en 2027."
+    },
+    {
+     "titulo": "Anthropic desarticula una operación que usaba Claude para reclutar de forma engañosa para la guerra de Rusia en Ucrania",
+     "fuentes": [
+      {
+       "nombre": "Anthropic",
+       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es un caso de uso indebido de IA generativa en avisos de empleo; refuerza por qué las plataformas endurecen controles sobre contenido y anuncios hechos con IA."
+    },
+    {
+     "titulo": "Google suma Gemini Helium a AI Mode para suscriptores de AI Pro y Ultra: iguala a Hydrogen con más de 40% menos de tokens de salida",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Un modelo más rápido y barato dentro de AI Mode puede cambiar cómo se arman y se citan las respuestas donde quiere aparecer tu marca."
+    },
+    {
+     "titulo": "La EFF pide a Google que todos puedan desactivar la IA en la búsqueda y lanza una extensión que la quita",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Hay presión para tener un modo sin IA en Google; si prospera, podría reducir la exposición de las respuestas generadas."
+    },
+    {
+     "titulo": "HubSpot explica cómo construir, probar y desplegar agentes de IA personalizados",
+     "fuentes": [
+      {
+       "nombre": "HubSpot",
+       "url": "https://blog.hubspot.com/marketing/custom-ai-agents",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "Guía práctica para que una agencia o freelancer arme agentes para tareas repetitivas de clientes."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Amazon Ads abre en beta una API para entrenar tus propios modelos con datos de Amazon Marketing Cloud (solo Norteamérica); los modelos vencen a los 30 días",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/amazon-lets-advertisers-train-their-own-ai-on-its-ad-data-30-days-at-a-time/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra la tendencia de que el anunciante entrene su propia IA con datos de la plataforma, útil si manejás cuentas de e-commerce en Amazon."
+    },
+    {
+     "titulo": "La API de anuncios de Amazon ahora detecta productos que el vendedor todavía no anunció",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/amazons-ad-api-now-finds-the-products-sellers-havent-advertised-yet/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ayuda a encontrar catálogo sin pauta; sirve para auditorías de cuentas de vendedores."
+    },
+    {
+     "titulo": "Google Marketing Platform repasa sus novedades 2026: Commerce Media Suite con medición por SKU, flujos agénticos con Gemini y video vertical programático",
+     "fuentes": [
+      {
+       "nombre": "Google",
+       "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "Resume qué herramientas de DV360 y CTV traen novedades para planificar 2027 si trabajás con medios programáticos."
+    },
+    {
+     "titulo": "El modelo de presupuesto publicitario de Google ahora distingue la TV de este año de la del año pasado",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/googles-ad-budget-model-can-now-tell-last-years-tv-from-this-years/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Mejora la medición cuando se mezcla TV y digital; relevante si tus clientes reparten presupuesto entre canales."
+    },
+    {
+     "titulo": "Un fundador de Beardbrand abandona Meta Ads porque cada dólar le devuelve unos 75 centavos, aunque Meta aún trae la mitad de sus clientes nuevos",
+     "fuentes": [
+      {
+       "nombre": "Practical Ecommerce",
+       "url": "https://www.practicalecommerce.com/im-finally-quitting-meta-ads",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es un caso real de rentabilidad en Meta Ads en 2026 y del giro a contenido en YouTube; buen insumo para conversar con clientes de e-commerce."
+    },
+    {
+     "titulo": "Search Engine Journal alerta que las cuentas de Google Ads pueden estar sobreoptimizadas: 4 señales de que la eficiencia le cuesta crecimiento",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/google-ads-accounts-can-be-over-optimized-4-signs-efficiency-is-costing-you-growth/598151/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve para revisar cuentas que optimizan solo costo por conversión y frenan el volumen."
+    },
+    {
+     "titulo": "Amazon Ads publica una guía de anuncios de Alexa que fija en 15 segundos el límite de video en el Echo Show",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/amazons-alexa-ad-guide-draws-the-echo-show-video-line-at-15-seconds/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Define formatos para pauta en dispositivos con pantalla del hogar."
+    },
+    {
+     "titulo": "Amazon quita Australia de su política de anuncios de apuestas, 14 días antes de que entren nuevos límites",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/amazon-drops-australia-from-its-gambling-ad-policy-14-days-before-new-limits/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra cómo cambian las reglas por país en rubros regulados, un riesgo para cuentas internacionales."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Terminó el core update de diciembre de Google: empezó el 2 de diciembre, terminó el 18 y ya hay otro anunciado para enero de 2027 sin fecha",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html",
+       "fecha": "18 de diciembre de 2026"
+      },
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si los rankings de tus clientes se movieron este mes, recién ahora se puede medir el efecto; y conviene esperar otra sacudida en enero."
+    },
+    {
+     "titulo": "Martin Splitt, el «Googlebot Whisperer», se va de Google después de ocho años",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/martin-splitt-leaves-google-42794.html",
+       "fecha": "18 de diciembre de 2026"
+      },
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/martin-splitt-leaves-google/602159/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Splitt era una voz clave para entender cómo Google rastrea y renderiza sitios; su salida deja un hueco en la comunicación técnica con la comunidad SEO."
+    },
+    {
+     "titulo": "Google prueba en AI Mode consultas con sello de tiempo",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Señala que AI Mode da más peso a la frescura y a la fecha de las respuestas; clave para contenido que quiere ser citado."
+    },
+    {
+     "titulo": "Google muestra una sección «cómo combinarlo» en los detalles de producto de la búsqueda",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Nueva superficie en fichas de producto: sirve para tiendas Shopify y WordPress que dependen de resultados de compra."
+    },
+    {
+     "titulo": "HubSpot: por qué tu marca es invisible en las respuestas generadas por IA",
+     "fuentes": [
+      {
+       "nombre": "HubSpot",
+       "url": "https://blog.hubspot.com/marketing/why-is-my-brand-invisible-in-ai-generated-answers",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "Guía para diagnosticar falta de visibilidad en ChatGPT, Gemini y AI Overviews."
+    },
+    {
+     "titulo": "HubSpot: el papel de los datos propios y la investigación original en AEO",
+     "fuentes": [
+      {
+       "nombre": "HubSpot",
+       "url": "https://blog.hubspot.com/marketing/original-research-for-aeo",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Tener datos propios aumenta la chance de ser citado por las IA; sirve para armar estudios e informes de clientes."
+    },
+    {
+     "titulo": "HubSpot analiza la volatilidad de las citas de los LLM y qué significa para el marketing",
+     "fuentes": [
+      {
+       "nombre": "HubSpot",
+       "url": "https://blog.hubspot.com/marketing/llm-citation-volatility",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las citas de IA cambian de una consulta a otra: conviene medir con series y no con capturas puntuales."
+    },
+    {
+     "titulo": "Google lanza en alfa una nueva API de reseñas para Perfil de Empresa, separada de la API heredada de My Business",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es un cambio de arquitectura para quien automatiza respuestas o reportes de reseñas; todavía no es para producción."
+    },
+    {
+     "titulo": "Los restaurantes pueden mostrar su logo junto al enlace «Pedir online» del Perfil de Empresa de Google",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-local-order-online-logo-links-42788.html",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Mejora la visibilidad en la ficha local; se asigna solo si el enlace usa el dominio del sitio con favicon cuadrado."
+    },
+    {
+     "titulo": "Google Ads actualiza su documentación sobre grupos de ubicaciones y el filtrado de enlaces al Perfil de Empresa",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-updates-location-groups-gbp-link-filtering-42700.html",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Afecta cómo se vinculan fichas locales a campañas con extensiones de ubicación."
+    },
+    {
+     "titulo": "Google abandona de golpe su demanda contra SerpApi tras varios reveses en tribunales",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-drops-lawsuit-against-serpapi-42792.html",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Define el futuro del scraping de resultados, de lo que dependen muchas herramientas de seguimiento de rankings."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "La desocupación saltó a 8,3% en el tercer trimestre y tocó un nuevo máximo desde la pandemia",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      },
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/economia/472684-la-desocupacion-salto-al-8-3-por-ciento-en-el-tercer-trimestre-y-toco-nuevo-maximo-desde-la-pandemia",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Más desocupación suele empujar a más gente al trabajo independiente y al monotributo, y enfría la demanda de servicios."
+    },
+    {
+     "titulo": "Ganancias y Monotributo: cómo quedarían las escalas en 2027 si la inflación de diciembre fuera de 1,5%",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/economia/ganancias-y-monotributo-como-quedarian-las-escalas-2027-si-la-inflacion-diciembre-fuera-del-15-n6357501",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Anticipa cuánto subirían las cuotas y los topes en enero; sirve para planificar la categoría."
+    },
+    {
+     "titulo": "El dólar minorista registró su primera baja semanal en más de dos meses y el mayorista se aleja del techo de la banda",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/el-dolar-mayorista-se-encamina-su-primera-baja-semanal-un-mes-y-se-aleja-del-techo-la-banda-n6357355",
+       "fecha": "sin fecha visible; viernes 18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Influye en el valor al que convertís lo que cobrás del exterior."
+    },
+    {
+     "titulo": "El dólar blue cayó por tercera rueda consecutiva, pero subió en la semana a contramano del oficial",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/el-dolar-blue-cayo-tercera-rueda-consecutiva-pero-subio-la-semana-contramano-del-oficial-n6357551",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra que la brecha entre paralelo y oficial sigue moviéndose."
+    },
+    {
+     "titulo": "Las compras del BCRA superaron los u$s17.000 millones en el año y las reservas marcaron otro récord desde 2019",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/las-compras-del-bcra-superaron-los-us17000-millones-el-ano-y-las-reservas-marcaron-otro-record-2019-n6357572",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Más reservas dan margen al plan cambiario, clave para el dólar que usás para cobrar y ahorrar."
+    },
+    {
+     "titulo": "Estiman que cada u$s1.000 millones de deuda recomprada ahorrarían hasta u$s90 millones por año",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/recompra-deuda-estiman-que-cada-us1000-millones-se-ahorrarian-us90-millones-anuales-n6357059",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Contexto sobre riesgo país y financiamiento, que afecta el dólar y la economía de 2027."
+    },
+    {
+     "titulo": "El superávit comercial superó los u$s3.000 millones en noviembre y acumula u$s27.800 millones en el año, 145% más que en 2025",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      },
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/economia/472687-el-superavit-comercial-alcanzo-los-us27800-m-en-el-ano-un-salto-del-145-frente-a-2025",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Más dólares comerciales sostienen el tipo de cambio y el humor de los mercados."
+    },
+    {
+     "titulo": "Cuál es el colchón de pesos que le queda a Caputo para pasar diciembre sin incumplir la meta fiscal",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/economia/cual-es-el-colchon-pesos-que-le-queda-luis-caputo-afrontar-diciembre-incumplir-la-meta-fiscal-n6357532",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra la presión fiscal de fin de año, que puede traducirse en impuestos y tasas."
+    },
+    {
+     "titulo": "El petróleo le deja a Caputo más de u$s3.200 millones para la «bazuca» de dólares",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/economia/472685-el-petroleo-le-deja-a-caputo-mas-de-us3200-millones-para-la-bazuca-de-dolares",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Más dólares disponibles para el Gobierno sostienen la estabilidad cambiaria."
+    },
+    {
+     "titulo": "El año electoral amenaza con recalentar la demanda de dólares: qué hacen los argentinos con los billetes que compran",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/19/el-ano-electoral-amenaza-con-recalentar-la-demanda-de-dolares-que-hacen-los-argentinos-con-los-billetes-que-compran/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Anticipa presión sobre el dólar en 2027, un dato para decidir cuándo convertir tus cobros."
+    },
+    {
+     "titulo": "Semana financiera: el riesgo país cayó 140 puntos y las acciones argentinas subieron hasta 15% tras el respaldo de EE.UU.",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/19/semana-financiera-el-riesgo-pais-cayo-140-puntos-y-las-acciones-argentinas-escalaron-hasta-15-tras-el-respaldo-de-eeuu/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Resume la semana de mercados, que marca el humor frente al dólar y la inversión."
+    },
+    {
+     "titulo": "Córdoba propone para 2027 bajar la alícuota general de Ingresos Brutos de 4,75% a 3,50% y eximir al agro; el proyecto aún está en debate legislativo",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/impuestos/470847-reforma-impositiva-cordoba-reduce-ingresos-brutos-y-exime-agro.amp",
+       "fecha": "2 de diciembre de 2026 (fuera de la ventana; incluida por ser el dato local más fuerte)"
+      }
+     ],
+     "porque": "Si sos de Córdoba y facturás como actividad gravada, puede cambiar tu carga provincial desde enero (todavía propuesta)."
+    },
+    {
+     "titulo": "ARCA incorpora el Certificado Digital de Ingresos Laborales para Casas Particulares",
+     "fuentes": [
+      {
+       "nombre": "argentina.gob.ar",
+       "url": "https://www.argentina.gob.ar/noticias/casas-particulares-arca-incorpora-el-certificado-digital-de-ingresos-laborales",
+       "fecha": "sin fecha visible; primera noticia de la sección ARCA al 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra la línea de digitalización de trámites de ARCA."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "Shopify explica cómo armar campañas PPC para pequeños negocios",
+     "fuentes": [
+      {
+       "nombre": "Shopify Blog",
+       "url": "https://www.shopify.com/blog/ppc-for-small-business",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Material base para ofrecer pauta a clientes chicos."
+    },
+    {
+     "titulo": "Shopify permite ver las comisiones de Shopify Tax por pedido",
+     "fuentes": [
+      {
+       "nombre": "Shopify Changelog",
+       "url": "https://changelog.shopify.com/posts/see-shopify-tax-transaction-fees-by-order",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Mejora el control de costos fiscales de tiendas."
+    },
+    {
+     "titulo": "Shopify conserva las traducciones al duplicar una plantilla de tema",
+     "fuentes": [
+      {
+       "nombre": "Shopify Changelog",
+       "url": "https://changelog.shopify.com/posts/keep-translations-when-duplicating-a-theme-template",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ahorra trabajo al clonar plantillas en tiendas multi-idioma."
+    },
+    {
+     "titulo": "TikTok estrena un microdrama original navideño de terror, «The Knock»",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/18/tiktok-made-by-us-the-knock-christmas-horror-movie/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ejemplo de contenido de marca en formato serial corto."
+    },
+    {
+     "titulo": "El «Creator Universe» de Air Media-Tech muestra los canales más grandes de YouTube de 2026 en cada país",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/18/air-media-tech-creator-universe-2026-recap/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve para detectar creadores por mercado al planificar influencers."
+    },
+    {
+     "titulo": "Meta repasa 2026: Muse, lentes con IA, centros de datos y bienestar de los jóvenes",
+     "fuentes": [
+      {
+       "nombre": "Meta",
+       "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Resumen de la estrategia de Meta que marca las herramientas de 2027."
+    },
+    {
+     "titulo": "Marketing Dive cuenta cómo la marca Blueland compite contra Unilever y Clorox",
+     "fuentes": [
+      {
+       "nombre": "Marketing Dive",
+       "url": "https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Caso de marca desafiante con pocos recursos."
+    },
+    {
+     "titulo": "Amazon Ads: la API de anuncios revisa los anuncios antes de que existan",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/amazons-ad-api-now-reviews-ads-before-they-exist-then-forgets-in-an-hour/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Anticipa flujos de revisión creativa automatizada."
+    },
+    {
+     "titulo": "Shopify: etapas del proceso emprendedor en 2027",
+     "fuentes": [
+      {
+       "nombre": "Shopify Blog",
+       "url": "https://www.shopify.com/blog/stages-of-entrepreneurial-process",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Guía para clientes que recién empiezan."
+    },
+    {
+     "titulo": "Instagram presenta «Instants», para compartir en el momento",
+     "fuentes": [
+      {
+       "nombre": "Instagram",
+       "url": "https://about.instagram.com/blog/announcements/introducing-instants-for-sharing-in-the-moment",
+       "fecha": "sin fecha visible; primera página del blog el 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Nuevo formato de publicación en Instagram; conviene probarlo con las cuentas que manejás."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "GoHighLevel publica su Release Radar de la semana del 14 de diciembre",
+     "fuentes": [
+      {
+       "nombre": "GoHighLevel",
+       "url": "https://www.gohighlevel.com/post/release-radar-blog-for-the-week-of-december-14th",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si usás GHL para tu agencia, es el listado de novedades de producto."
+    },
+    {
+     "titulo": "Hotmart explica qué es el merchandising, con tipos y ejemplos para tu negocio",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (ES)",
+       "url": "https://hotmart.com/es/blog/merchandising",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Idea de ingresos extra para creadores con marca."
+    },
+    {
+     "titulo": "Hotmart Brasil publica 12 herramientas de gestión para planificar, ejecutar y medir un negocio",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (PT-BR)",
+       "url": "https://hotmart.com/pt-br/blog/ferramentas-de-gestao",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ayuda a ordenar la operación de tu infoproducto."
+    },
+    {
+     "titulo": "Hotmart Brasil enseña a armar un pitch de ventas en 7 pasos",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (PT-BR)",
+       "url": "https://hotmart.com/pt-br/blog/pitch-de-vendas",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve para mejorar la oferta."
+    },
+    {
+     "titulo": "Hotmart Brasil publica un modelo de propuesta comercial para copiar",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (PT-BR)",
+       "url": "https://hotmart.com/pt-br/blog/proposta-comercial",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Plantilla útil para vender servicios y mentorías."
+    },
+    {
+     "titulo": "eLearning Industry advierte: la IA puede escribir tus cursos, pero ¿quién verifica los datos?",
+     "fuentes": [
+      {
+       "nombre": "eLearning Industry",
+       "url": "https://elearningindustry.com/ai-can-write-your-training-courses-who-checks-the-facts",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Riesgo de calidad al producir cursos con IA."
+    },
+    {
+     "titulo": "Eduzz publica guías sobre high ticket: esteira de productos, call de ventas y cobros de alto valor",
+     "fuentes": [
+      {
+       "nombre": "Eduzz",
+       "url": "https://blog.eduzz.com/artigo/esteira-de-produtos-do-low-ao-high-ticket",
+       "fecha": "sin fecha visible; vista el 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Útil para subir el precio de la oferta."
+    },
+    {
+     "titulo": "Teachable publica guías de lanzamiento: fórmula de producto, checklist y secuencias de goteo",
+     "fuentes": [
+      {
+       "nombre": "Teachable",
+       "url": "https://www.teachable.com/blog/product-launch-checklist",
+       "fecha": "sin fecha visible; vista el 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ayuda a organizar un lanzamiento."
+    },
+    {
+     "titulo": "Thinkific presenta «Thinker», un asistente de enseñanza con IA",
+     "fuentes": [
+      {
+       "nombre": "Thinkific",
+       "url": "https://www.thinkific.com/blog/thinker-ai/",
+       "fecha": "sin fecha visible; vista el 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "IA para crear y mantener cursos."
+    },
+    {
+     "titulo": "Thinkific explica qué hacer si YouTube marca tu canal por contenido reutilizado",
+     "fuentes": [
+      {
+       "nombre": "Thinkific",
+       "url": "https://www.thinkific.com/blog/youtube-reused-content/",
+       "fecha": "sin fecha visible; vista el 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Riesgo para creadores que reciclan contenido en YouTube."
+    },
+    {
+     "titulo": "HubSpot: cómo priorizar recomendaciones AEO sin adivinar",
+     "fuentes": [
+      {
+       "nombre": "HubSpot",
+       "url": "https://blog.hubspot.com/marketing/prioritize-aeo-recommendations",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ayuda a orientar tu estrategia."
+    },
+    {
+     "titulo": "HubSpot: por qué el AEO exige un enfoque de marketing integral",
+     "fuentes": [
+      {
+       "nombre": "HubSpot",
+       "url": "https://blog.hubspot.com/marketing/who-owns-aeo",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "Quién debería encargarse en la empresa."
+    },
+    {
+     "titulo": "Podia permite aprobar los posts de los miembros antes de que se publiquen",
+     "fuentes": [
+      {
+       "nombre": "Podia",
+       "url": "https://www.podia.com/articles/approve-member-posts-before-they-go-live",
+       "fecha": "sin fecha visible; vista el 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Mejora la moderación de comunidades pagas."
+    },
+    {
+     "titulo": "Learning Revolution reseña Camtasia, la herramienta de grabación y edición de pantalla para cursos, con precios y pros y contras",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/camtasia-review/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "Útil para elegir con qué grabar tu curso."
+    },
+    {
+     "titulo": "Tubefilter: BeReal tiene nuevo CEO, el chat de Twitch se engancha con GTA VI y repasa lo que pasó con iShowSpeed",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/18/have-you-heard-ishowspeed-balun-twitch-chat-gta-vi-bereal/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Pulso de la economía de creadores."
+    }
+   ]
+  },
+  {
+   "id": "redes",
+   "nombre": "Redes",
+   "titulo": "Redes sociales y contenido",
+   "noticias": [
+    {
+     "titulo": "TikTok suma funciones navideñas y promociona los mensajes directos para las fiestas, con herramientas como AutoCut",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/18/tiktok-holiday-guide-dms-autocut/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra que TikTok empuja los DMs como canal de interacción; sirve para planificar contenido de fin de año."
+    },
+    {
+     "titulo": "TikTok anuncia la tercera temporada de «TikTok In The Mix» con T-Mobile",
+     "fuentes": [
+      {
+       "nombre": "TikTok Newsroom",
+       "url": "https://newsroom.tiktok.com/tiktok-announces-season-three-of-tiktok-in-the-mix-presented-by-t-mobile-featuring-shenseea-loud-luxury-dasha-and-eric-nam?lang=en",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ejemplo de patrocinio de formato musical."
+    },
+    {
+     "titulo": "Snapchat quiere escanear dispositivos para obtener información de usuarios",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/snapchat-wants-to-scan-devices-for-user-information/886272/",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Otra plataforma con cambios de datos y privacidad, que afecta la segmentación."
+    },
+    {
+     "titulo": "Un ejecutivo de Snap dice que en 2027 las experiencias importarán más que las impresiones publicitarias",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/snap-inc-executive-says-ad-impressions-will-matter-less-than-experiences-i/885974/",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Anticipa un cambio en cómo se mide la pauta social."
+    },
+    {
+     "titulo": "Meta enfrenta más multas y demandas por anuncios e IA",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/meta-faces-more-fines-and-lawsuits-over-ads-and-ai/886125/",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Riesgo regulatorio que puede traducirse en cambios de políticas publicitarias."
+    },
+    {
+     "titulo": "Meta pierde en el Reino Unido su pedido de ligar multas y tasas de seguridad a los ingresos locales",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/meta-loses-bid-to-tie-uk-safety-fines-and-fees-to-uk-revenue/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sigue la presión regulatoria sobre Meta en Europa."
+    },
+    {
+     "titulo": "El proyecto de ley noruego para mayores de 16 años en redes pone la obligación legal en los chicos y no en las apps",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/norways-16-social-media-bill-puts-the-legal-duty-on-children-not-apps/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Otra señal de la ola de restricciones de edad en redes, tras Italia y la UE."
+    },
+    {
+     "titulo": "Un proyecto en Corea prohibiría los chatbots diseñados para generar dependencia emocional en adolescentes",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/korean-bill-would-ban-chatbots-designed-to-make-teens-emotionally-dependent/",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Regulación que afectaría a las apps de IA social y a quienes hacen campañas con ellas."
+    },
+    {
+     "titulo": "Meta abre una operación contra la infraestructura de conectividad de centros de estafa en Myanmar",
+     "fuentes": [
+      {
+       "nombre": "Meta",
+       "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra su postura contra estafas, que impacta en la confianza de los anunciantes."
+    }
+   ]
+  },
+  {
+   "id": "fintech",
+   "nombre": "Fintech",
+   "titulo": "Fintech y pagos",
+   "noticias": [
+    {
+     "titulo": "Stripe lanza Vault para guardar y proteger credenciales de pago, incluidos tokens de red, y dárselas a agentes de IA que compren",
+     "fuentes": [
+      {
+       "nombre": "Stripe",
+       "url": "https://stripe.com/blog/introducing-stripe-vault",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "Reduce la carga de cumplimiento PCI y permite migrar los datos a otro procesador certificado; sirve para infoproductos con suscripciones."
+    },
+    {
+     "titulo": "Block pagará mil millones de dólares para cerrar acusaciones por violaciones a la ley de secreto bancario en Cash App",
+     "fuentes": [
+      {
+       "nombre": "CoinDesk",
+       "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Señala el rigor antilavado sobre billeteras y apps de pago en EE.UU."
+    },
+    {
+     "titulo": "La UE corta todo el sector cripto de Kirguistán en su último paquete de sanciones a Rusia",
+     "fuentes": [
+      {
+       "nombre": "CoinDesk",
+       "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra que las sanciones europeas alcanzan a plataformas cripto de terceros países."
+    },
+    {
+     "titulo": "Stripe permite que los agentes de IA de compras se queden con una parte de las ventas",
+     "fuentes": [
+      {
+       "nombre": "PYMNTS",
+       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Abre un modelo de comisión por agente en el comercio online."
+    },
+    {
+     "titulo": "Tap to Phone de Visa supera los 1.000 millones de pagos",
+     "fuentes": [
+      {
+       "nombre": "PYMNTS",
+       "url": "https://www.pymnts.com/mobile/2026/visa-tap-to-phone-tops-1-billion-payments-checkout-goes-mobile/",
+       "fecha": "sin fecha visible; portada del 19 de diciembre de 2026"
+      }
+     ],
+     "porque": "Cobrar con el celular sin terminal se consolida para negocios chicos."
+    },
+    {
+     "titulo": "Pix marcó un récord de 330,5 millones de transacciones en un solo día, el 4 de diciembre",
+     "fuentes": [
+      {
+       "nombre": "IstoÉ",
+       "url": "https://istoe.com.br/pix-recorde-330-milhoes-transacoes-dezembro-2026",
+       "fecha": "publicado a principios de diciembre de 2026 (fuera de la ventana de 5 días)"
+      }
+     ],
+     "porque": "Muestra la escala de Pix en Brasil, mercado clave para cobrar infoproductos."
+    },
+    {
+     "titulo": "Pix tendrá nuevas reglas de seguridad y mejoras en 2027, con un indicador de probabilidad de fraude",
+     "fuentes": [
+      {
+       "nombre": "O Povo",
+       "url": "https://www.opovo.com.br/noticias/economia/2026/11/26/pix-tera-novas-regras-de-seguranca-e-melhorias-em-2027.html",
+       "fecha": "26 de noviembre de 2026 (fuera de la ventana)"
+      }
+     ],
+     "porque": "Define cómo se cobrará en Brasil el año próximo."
+    },
+    {
+     "titulo": "Payoneer recibe aprobación condicional de la OCC para formar un banco fiduciario nacional de stablecoins",
+     "fuentes": [
+      {
+       "nombre": "Payoneer",
+       "url": "https://www.payoneer.com/press/payoneer-receives-occ-conditional-approval-to-form-stablecoin-national-trust-bank/",
+       "fecha": "20 de noviembre de 2026 (fuera de la ventana)"
+      }
+     ],
+     "porque": "Payoneer es canal de cobro de Upwork; el paso apunta a stablecoins en su red."
+    }
+   ]
+  }
+ ]
+}
