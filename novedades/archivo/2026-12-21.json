@@ -1,0 +1,442 @@
+{
+ "actualizado": "2026-12-21",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y WordPress, posicionamiento en IA, SEO local, monotributo y dólar, marketing digital e infoproductos, redes sociales, fintech y cobertura mundial",
+ "nota": "Edición del lunes 21 de diciembre de 2026, con 34 noticias en 8 secciones (ia 4, publicidad 3, seo 2, argentina 12, marketing 2, infoproductos 3, redes 4, fintech 4). Es una edición corta y quedan por debajo del mínimo ia, publicidad, seo, marketing, infoproductos, redes y fintech (y solo argentina llega al suyo): después del fin de semana casi todo lo publicado entre el 14 y el 20 ya estaba en ediciones anteriores y lo descarté comparando por link, y no quise rellenar con material viejo. Ventana: 48 horas como base, ampliada a 5 días (7 en infoproductos) en todas las secciones; aun así quedó poco material nuevo. Mezcla aproximada: unas 13 noticias de Argentina (la sección «argentina» y la de Binance en fintech) y unas 21 del resto del mundo (EE.UU., India, Europa); sin material nuevo de Brasil ni de Asia salvo India. Monotributo: no hay cambios nuevos; la «feria fiscal» de ARCA se pide entre el 27/12 y el 15/01. Córdoba: sin novedades. Muchas notas no muestran fecha o las leí solo por el titular, y lo indico. Fuentes directas que abrieron con contenido: Hotmart (ES y PT), Kajabi, Teachable, Thinkific, ClickBank, Stan Store, Eduzz, Shopify Changelog, Shopify News, Shopify Blog, Smart Passive Income, Tubefilter, Beehiiv, Circle, Podia, eLearning Industry, Learning Revolution, HubSpot, Content Marketing Institute, Practical Ecommerce, Creator Economy (vía /archive), Meta Newsroom, Meta for Business (tras redirección), Search Engine Roundtable, Search Engine Journal, PPC Land, WordPress.org, OpenAI, Anthropic, Meta AI (último post de julio), TechCrunch (IA y fintech), Social Media Today, Instagram, YouTube, TikTok, Marketing Dive, argentina.gob.ar/arca, BCRA, Ámbito, iProfesional, Cronista (solo la sección de EE.UU.), Infobae, Stripe y Wise. Abrieron pero sin novedades útiles: Gumroad (vacía), ayuda de Skool y Skool Discovery, ayuda de Kiwify, Systeme.io (sin lista de posts), Ecommerce Fuel (foro), creators.instagram.com, blog de Google Ads, Google Search Central, Blog de Google Maps y Comunidad de Mi Negocio (sin fechas), Google AI (sin artículos), arca.gob.ar (vacía). No abrieron: The Verge (las tres URL, bloqueadas por la herramienta), GoHighLevel (403, también /blog/feed) y Mercado Pago newsroom (403, también /newsroom); Search Engine Land, Payoneer, PayPal y Revolut bloquean la lectura. No intenté URL alternativas para The Verge. Búsquedas web: Hotmart/Kiwify/Eduzz en portugués, Hotmart Brasil, Meta Ads, Google Ads, Mercado Pago, Payoneer/PayPal/Revolut/Wise, stablecoins y regulación, Gumroad/Skool/Kajabi/Teachable/Stan, Skool, Kajabi/Thinkific/Teachable con IA, newsletters (Beehiiv/Substack/Kit), economía de creadores, Upwork, WhatsApp y canales, y Perfil de Empresa de Google/SEO local. No hice consultas separadas sobre ClickBank, Thinkific, Shopify, Eduzz, AI Overviews, monotributo, Córdoba ni Asia. Las búsquedas de Meta Ads, Mercado Pago, Payoneer, WhatsApp y SEO local no trajeron nada nuevo y fechado y quedaron fuera. La nota de Upwork viene de un agregador sin confirmar en fuente primaria, la de Beehiiv de un resumen de terceros.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "El Senado de EE.UU. aprueba nuevos controles a la exportación de chips de IA",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Puede encarecer o limitar el acceso a poder de cómputo, con efecto en precios y disponibilidad de las herramientas de IA."
+    },
+    {
+     "titulo": "Un Nobel de economía y un execonomista jefe del FMI dicen que la IA todavía no se ve en la productividad y podría provocar una recesión global",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/20/segun-un-nobel-de-economia-y-un-execonomista-jefe-del-fmi-la-ia-aun-no-se-ve-en-la-productividad-y-puede-provocar-una-recesion-global/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Contexto macro de la IA: si la inversión no rinde, puede haber ajustes que afecten precios y ofertas de herramientas."
+    },
+    {
+     "titulo": "En India, las apps de astrología ya superaron a las de citas, impulsadas por IA",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Caso de Asia que muestra qué nichos monetizan con IA fuera de EE.UU. y Europa. Leí solo el titular."
+    },
+    {
+     "titulo": "La EFF pide un interruptor para apagar la IA de Google Search para todos, tras el acuerdo de US$ 1.000 millones con la FTC",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/after-a-1bn-ftc-deal-eff-wants-googles-ai-off-switch-for-everyone/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Pide no exigir inicio de sesión ni instalaciones; Google no anunció cambios para adultos. Si prospera, bajaría la exposición de los AI Overviews."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "El senador Wyden revive la propuesta de prohibir los anuncios segmentados, con 17 días de sesión por delante",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/wyden-revives-a-ban-on-targeted-ads-with-17-days-left-in-congress/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es poco probable que avance tan rápido, pero marca el riesgo regulatorio sobre la segmentación en EE.UU."
+    },
+    {
+     "titulo": "UMG demanda a Ryze y Jovani por usar música en cientos de posts sociales de marcas",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/umg-sues-ryze-and-jovani-over-music-in-hundreds-of-brand-social-posts/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Recordatorio de que usar música sin licencia en contenido de marcas puede salir caro: revisá el audio de los posts que armás para clientes."
+    },
+    {
+     "titulo": "Perion queda con una única oferta, la de Affle por US$ 11,70 por acción",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/perions-only-rival-bidder-exits-leaving-affles-11-70-offer-alone/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Consolidación en publicidad digital: puede cambiar quiénes ofrecen tecnología publicitaria a agencias."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Google admite en un blog de Cloud que «muchas menos personas hacen clic en la fuente» y después borra la nota",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+       "fecha": "20 de diciembre de 2026"
+      },
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Contradice lo que Google venía diciendo sobre el tráfico con IA: sirve para explicarles a tus clientes por qué bajan los clics aunque el SEO esté bien."
+    },
+    {
+     "titulo": "Google Cloud recomendaba publicar versiones en Markdown y un llms.txt para rastreadores de IA (nota retirada el 20 de diciembre)",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+       "fecha": "15 de diciembre de 2026 (retirada el 20)"
+      }
+     ],
+     "porque": "Es un tema de posicionamiento en IA (GEO): la propia nota admite que no hay evidencia pública de que el Markdown aumente las citas. No lo vendas como garantía."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "ARCA habilita la «feria fiscal» 2027: IVA e Ganancias pasan a febrero para pymes y pequeños contribuyentes",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/impuestos/472798-feria-fiscal-arca-2027-como-solicitarla-quienes-pueden-acceder-y-que-vencimientos-abarca",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Se pide con el Formulario 1239 entre el 27/12/2026 y el 15/01/2027 (pago a cuenta el 18/01); puede aplicar si tenés categorías 272, 274 o 547 y las DDJJ presentadas. Revisá si tu caso entra."
+    },
+    {
+     "titulo": "Caputo dice que el Gobierno recomprará deuda si puede hacerlo a 65: «lo vamos a hacer»",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/21/caputo-confirmo-la-intencion-del-gobierno-de-hacer-operaciones-de-deuda-si-podemos-recomprar-a-65-lo-vamos-a-hacer/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Mueve el riesgo país y, con él, las expectativas sobre el dólar en 2027."
+    },
+    {
+     "titulo": "Caputo: «el Banco Central se va a defender si lo atacan» y detalla el blindaje financiero para 2027",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/21/caputo-advirtio-que-el-banco-central-se-va-a-defender-si-lo-atacan-y-detallo-el-blindaje-financiero-para-2027/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Da señales sobre la estabilidad cambiaria para planificar precios y cobros en dólares el año próximo."
+    },
+    {
+     "titulo": "Dólar hoy: oficial a $1.650, blue a $1.690, CCL a $1.751,96 y riesgo país en 805",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Foto de las cotizaciones para fijar precios y convertir lo que cobrás de afuera. Cifras de la portada de Infobae."
+    },
+    {
+     "titulo": "La inflación de diciembre podría marcar el menor registro para ese mes en una década",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/20/fin-de-la-estacionalidad-de-diciembre-la-inflacion-podria-marcar-su-menor-registro-para-ese-mes-en-una-decada/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Afecta la actualización de escalas de Monotributo y Ganancias en 2027."
+    },
+    {
+     "titulo": "Deuda 2027: los dólares que deberá pagar Argentina y cuándo vencen",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/economia/472384-cuanto-debe-pagar-argentina-por-la-deuda-en-2027",
+       "fecha": "sin fecha visible (portada del 21 de diciembre)"
+      }
+     ],
+     "porque": "El calendario de vencimientos es clave para la presión sobre el dólar. Leí solo el titular."
+    },
+    {
+     "titulo": "La provincia de Buenos Aires redujo Ingresos Brutos para cinco sectores industriales",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/economia/la-provincia-buenos-aires-redujo-ingresos-brutos-cinco-sectores-industriales-quienes-aplica-n6357896",
+       "fecha": "sin fecha visible (portada del 21 de diciembre)"
+      }
+     ],
+     "porque": "Una señal de alivio provincial; mirá si Córdoba hace algo parecido. Leí solo el titular."
+    },
+    {
+     "titulo": "Luz, gas, agua y transporte en el AMBA cuestan casi $310.000 por mes y duplican la inflación del año",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/21/luz-gas-agua-y-transporte-una-familia-del-amba-gasta-casi-310000-por-mes-y-el-costo-mas-que-duplico-la-inflacion-del-ano/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los costos fijos subieron más que la inflación: pesa en tu estructura de costos y en lo que podés cobrar a clientes locales."
+    },
+    {
+     "titulo": "El Gobierno quiere terminar de vender Enarsa antes del invierno y el primer trimestre de 2027 sería clave",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/21/el-gobierno-quiere-terminar-de-vender-enarsa-antes-de-que-llegue-el-invierno-que-activos-le-quedan-y-por-que-corre-el-tiempo/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Contexto de privatizaciones y gasto público que influye en la política fiscal. Leí solo el titular."
+    },
+    {
+     "titulo": "Para 2027, el superávit comercial y el swap con EE.UU. serían las dos barreras contra la presión cambiaria",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/20/que-va-a-pasar-con-el-dolar-en-2027-el-superavit-comercial-y-el-swap-con-eeuu-dos-barreras-contra-la-presion-cambiaria/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Escenario para decidir en qué moneda cotizar tus servicios en 2027. Leí solo el titular."
+    },
+    {
+     "titulo": "Empresas y provincias reducen la emisión de deuda en el exterior por riesgo político: habría menos dólares para el Gobierno en 2027",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/20/menos-dolares-para-el-gobierno-en-2027-empresas-y-provincias-reducen-la-emision-de-deuda-por-el-riesgo-politico/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Menos oferta de dólares puede presionar el tipo de cambio. Leí solo el titular."
+    },
+    {
+     "titulo": "Las novedades de la semana pasada habrían reducido el pesimismo electoral de los inversores",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/21/las-novedades-de-la-semana-pasada-alejaron-el-pesimismo-electoral-de-inversores/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "El humor electoral mueve el riesgo país y el dólar. Leí solo el titular."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "Practical Ecommerce: cómo recuperar ingresos de las devoluciones de Navidad",
+     "fuentes": [
+      {
+       "nombre": "Practical Ecommerce",
+       "url": "https://www.practicalecommerce.com/recover-revenue-from-christmas-returns",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Tácticas para tiendas de clientes justo después de las fiestas. Leí solo el titular."
+    },
+    {
+     "titulo": "Upwork ampliaría su plan de recorte de costos y cambia al responsable de negocio, según un agregador",
+     "fuentes": [
+      {
+       "nombre": "SnipeWork",
+       "url": "https://snipework.com/news/upwork-leadership-shakeup-cost-cuts",
+       "fecha": "14 de diciembre de 2026"
+      }
+     ],
+     "porque": "Pablo trabaja por Upwork. Es un resumen de un agregador, no verificado en fuente primaria, y sin confirmación de cambios para freelancers."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "Peter Yang entrevista a un creador que logró más de 9 millones de vistas haciendo juegos y cortos con IA",
+     "fuentes": [
+      {
+       "nombre": "Creator Economy",
+       "url": "https://creatoreconomy.so/p/9m-views-making-ai-games-and-films-kevin-ngo",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ejemplo de cómo la IA abarata producir contenido que atrae audiencia para vender después. Leí solo el titular."
+    },
+    {
+     "titulo": "eLearning Industry: qué funciona con IA en e-learning según la evidencia",
+     "fuentes": [
+      {
+       "nombre": "eLearning Industry",
+       "url": "https://elearningindustry.com/ai-in-elearning-what-works-what-the-evidence-shows-and-how-ld-teams-should-implement-it",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Guía para usar IA al crear cursos sin perder calidad. Leí solo el titular."
+    },
+    {
+     "titulo": "Beehiiv lanza publicación de podcasts en video: subís un episodio y se distribuye a YouTube y Spotify",
+     "fuentes": [
+      {
+       "nombre": "Inbox Reads (resumen de newsletters)",
+       "url": "https://inboxreads.co/blog/beehiiv-adds-video-podcast-publishing",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Una forma de reutilizar contenido de un infoproducto o comunidad en más canales. Es un resumen de terceros, no lo confirmé en Beehiiv."
+    }
+   ]
+  },
+  {
+   "id": "redes",
+   "nombre": "Redes",
+   "titulo": "Redes sociales y contenido",
+   "noticias": [
+    {
+     "titulo": "Mosseri: poner «link en la bio» o «sale» no reduce el alcance en Instagram, pero el contenido muy promocional sí",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/instagram-chief-says-adding-link-in-bio-wont-impact-reach/886394/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Desmiente un mito que circula entre creadores y agencias: lo que cuenta es la relevancia, no la palabra."
+    },
+    {
+     "titulo": "YouTube agrega creación de efectos con IA para Shorts dentro de Effect Maker",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Herramienta de creación con IA para Shorts; no está disponible en la UE ni en el Reino Unido."
+    },
+    {
+     "titulo": "Threads quiere mejorar el alcance de los posts con enlaces",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/threads-wants-to-improve-the-reach-of-link-posts/886390/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "Mejor detección de links de baja calidad y más peso a la probabilidad de clic: una opción para derivar tráfico."
+    },
+    {
+     "titulo": "LinkedIn comparte nuevas estadísticas de sus anuncios en TV conectada",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/",
+       "fecha": "sin fecha visible (diciembre de 2026)"
+      }
+     ],
+     "porque": "Muestra la apuesta publicitaria de LinkedIn más allá del feed. Leí solo el titular."
+    }
+   ]
+  },
+  {
+   "id": "fintech",
+   "nombre": "Fintech",
+   "titulo": "Fintech y pagos",
+   "noticias": [
+    {
+     "titulo": "Binance habilita comprar y vender USDC directamente con pesos argentinos",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/dolar-digital-binance-habilito-la-compra-y-venta-usdc-directamente-pesos-argentinos-n6356771",
+       "fecha": "sin fecha visible (diciembre de 2026)"
+      }
+     ],
+     "porque": "Una vía más para dolarizar lo que cobrás en pesos; revisá comisiones y riesgo antes de usarla."
+    },
+    {
+     "titulo": "La ley GENIUS de stablecoins entra en vigor el 18 de enero de 2027 y la OCC ya recibe solicitudes",
+     "fuentes": [
+      {
+       "nombre": "Troutman Pepper Locke",
+       "url": "https://www.troutman.com/insights/digital-assets-blockchain-newsletter-december-17-2026/",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "Marco de EE.UU. para los stablecoins en que cobran muchos freelancers. Resumen de un estudio jurídico; no abrí la norma."
+    },
+    {
+     "titulo": "El mercado de stablecoins se «fragmenta», según PYMNTS",
+     "fuentes": [
+      {
+       "nombre": "PYMNTS",
+       "url": "https://pymnts.com/blockchain/2026/this-week-in-stablecoins-the-market-starts-to-splinter",
+       "fecha": "sin fecha visible (diciembre de 2026)"
+      }
+     ],
+     "porque": "Si el mercado se divide, elegir qué stablecoin usar para cobrar importa más. Leí solo el titular."
+    },
+    {
+     "titulo": "Estados Unidos aplica 1% de impuesto a ciertas remesas en efectivo y el Cronista explica cuándo",
+     "fuentes": [
+      {
+       "nombre": "El Cronista",
+       "url": "https://www.cronista.com/usa/economia-y-finanzas/mandar-dinero-a-mexico-guatemala-o-el-salvador-en-diciembre-cuando-se-cobra-el-impuesto-del-1-y-cuanto-suma-a-un-envio-de-us300/",
+       "fecha": "sin fecha visible (portada del 21 de diciembre)"
+      }
+     ],
+     "porque": "Afecta envíos desde EE.UU. (México, Guatemala, El Salvador), no cobros a Argentina; lo anoto por si tus clientes mandan dinero. Leí solo el titular."
+    }
+   ]
+  }
+ ]
+}
