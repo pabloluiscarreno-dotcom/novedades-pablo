@@ -1,0 +1,215 @@
+{
+ "actualizado": "2026-12-21",
+ "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
+ "nota": "Selección del 21 de diciembre de 2026: 15 noticias (salud 4, trabajo 5, tecnología 3, familia 3). Mezcla aproximada: 6 de medios argentinos (Infobae, La Nación, iProfesional, A24, Canal26) y 9 del resto del mundo (España, Reino Unido, Chile, EE.UU.). Se abrieron: Infobae (salud y economía), La Nación (salud y sociedad), 65YMÁS, Pensions Age, MoneySavingExpert, Medical News Today, Age UK, elDiario.es, La Tercera, Cronista, iProfesional, Fool (sin notas fechadas del período). No abrieron o no sirvieron: AARP (403) y Kiplinger (vacío); Clarín, BBC, Guardian y similares no se intentaron. Pocas notas posteriores al 17/12 sobre PAMI/ANSES o estafas locales: dos notas (ANSES 2,17% y estafa de falsos empleados de ANSES) son del 3/12 y se incluyen por no haber aparecido antes. La nota sobre perimenopausia se resume del titular y la de Hacienda/Redsys del resultado del buscador; la de iProfesional no muestra fecha exacta. Tecnología y familia quedaron en 3 por falta de material verificable. Las ideas de producto son sugerencias.",
+ "secciones": [
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "titulo": "Salud física y mental",
+   "noticias": [
+    {
+     "titulo": "Cómo reconocer las primeras señales de demencia según la década, de los 40 a los 70",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/salud/2026/12/21/como-reconocer-las-primeras-senales-de-demencia-en-cada-decada-de-la-vida-desde-los-40-hasta-los-70-anos/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "a los 50 destacan la ansiedad desproporcionada y la dificultad para encontrar palabras; la acumulación de proteínas amiloide y tau puede empezar una década antes de los síntomas. La nota se apoya en una neurorradióloga citada por The Telegraph y en un estudio de Brandeis: es orientativa, no diagnóstica.",
+     "idea": "una guía descargable «Señales de alerta por década y cuándo consultar», con un checklist para hacer en familia."
+    },
+    {
+     "titulo": "Perimenopausia: por qué los cambios hormonales pueden dar dolor en las articulaciones",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/salud/2026/12/20/perimenopausia-por-que-los-cambios-hormonales-pueden-provocar-dolor-en-las-articulaciones/",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "un síntoma que muchas mujeres de 45 a 55 atribuyen a la edad y no consultan. Se resume solo a partir del titular y la bajada de la nota.",
+     "idea": "un mini-capítulo sobre menopausia y cuerpo para el público femenino de «Nido vacío»."
+    },
+    {
+     "titulo": "Comer frutos secos todos los días se asocia con menos riesgo de diabetes tipo 2",
+     "fuentes": [
+      {
+       "nombre": "Medical News Today",
+       "url": "https://www.medicalnewstoday.com/articles/eating-tree-nuts-like-hazelnuts-every-day-linked-to-lower-diabetes-risk",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "estudio observacional en BMJ Gut con 286 hombres: nueces, almendras y avellanas se vincularon con menos aumento de peso y 39% menos riesgo de diabetes a través de una bacteria intestinal. Solo hombres y solo asociación, no causa; se sugiere un puñado diario sin sal.",
+     "idea": "contenido corto «El puñado diario: qué dice y qué no dice la ciencia», útil para desarmar mitos."
+    },
+    {
+     "titulo": "Conrado Estol: siete pilares para envejecer bien, desde el estrés hasta el ejercicio",
+     "fuentes": [
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/sociedad/envejecimiento-activo-segun-conrado-estol-por-donde-empezar-a-moverse-y-que-beneficios-tiene-en-la-nid18122026/",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "el neurólogo propone controlar el estrés, sostener los vínculos, dormir bien, no fumar, moderar el alcohol, comer sano y moverse; advierte contra la pasividad tras jubilarse y pide consultar rápido ante fallas de memoria.",
+     "idea": "una infografía «Los 7 pilares» como regalo para captar suscriptores de la lista de mayores de 50."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo y dinero",
+   "titulo": "Trabajo, ingresos y jubilación",
+   "noticias": [
+    {
+     "titulo": "Jubilaciones de enero de 2027: la mínima subiría cerca de 1,5% y el bono de $70.000 sigue sin confirmación formal",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/impuestos/472275-aumento-a-jubilados-en-enero-2027-montos-de-la-minima-y-la-maxima",
+       "fecha": "diciembre de 2026 (fecha exacta no visible)"
+      }
+     ],
+     "porque": "según el cálculo con la inflación de noviembre, la mínima pasaría de unos $453.797 a unos $460.600 brutos; otras notas dan cifras apenas distintas y falta la resolución oficial de ANSES.",
+     "idea": "una pieza mensual «Cuánto cobro en enero» con calculadora simple y aviso de que las cifras son estimadas."
+    },
+    {
+     "titulo": "ANSES aplica 2,17% de movilidad en diciembre; la mínima sube a $453.797 antes de aguinaldo y bono",
+     "fuentes": [
+      {
+       "nombre": "A24",
+       "url": "https://www.a24.com/previsional/anses-actualizo-las-escalas-jubilados-y-pensionados-diciembre-n1621872",
+       "fecha": "3 de diciembre de 2026"
+      }
+     ],
+     "porque": "nota algo anterior a la edición previa, pero aporta la base del ajuste de diciembre (inflación de octubre del INDEC). El bono de $70.000 se esperaba sin cambios, pendiente de ratificación del Ejecutivo.",
+     "idea": "un explicador «Cómo se calcula tu aumento» para jubilados y para hijos que los ayudan con los trámites."
+    },
+    {
+     "titulo": "España: ¿conviene jubilarse a fines de 2026 o a principios de 2027?",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/economia/pensiones/conviene-mas-jubilarse-fin-2026-o-principios-2027_88480_102.html",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "con una pensión de unos 1.500 € no hay ventaja clara en adelantarse; con pensiones sobre el tope, esperar a 2027 rinde más (hasta unos 166 € al mes de diferencia). La edad legal sube a 67 años con menos de 38 años y 6 meses cotizados.",
+     "idea": "una nota «Cuándo jubilarse: 3 preguntas antes de decidir», adaptable a la realidad argentina."
+    },
+    {
+     "titulo": "Reino Unido: la caída de Nvidia habría borrado unos £10.000 millones de fondos de pensión de aportes definidos",
+     "fuentes": [
+      {
+       "nombre": "Pensions Age",
+       "url": "https://www.pensionsage.com/pa/Nvidia-crash-may-have-wiped-10bn-off-UK-DC-pension-investments.php",
+       "fecha": "18 de diciembre de 2026"
+      }
+     ],
+     "porque": "estimación de la consultora Blick Rothenberg: las tenencias en Nvidia habrían bajado de unos £20.000 millones a £10.000 millones; los fondos por defecto reducen riesgo cerca del retiro. Es una estimación, no un dato oficial; el consejo es revisar el riesgo sin vender por pánico.",
+     "idea": "un contenido «Qué pasa con tus ahorros cuando cae una acción estrella» sobre diversificar cerca de la jubilación."
+    },
+    {
+     "titulo": "Chile: críticas a los fondos generacionales que reemplazarán a los multifondos desde abril de 2027",
+     "fuentes": [
+      {
+       "nombre": "La Tercera",
+       "url": "https://www.latercera.com/opinion/noticia/ni-felices-ni-forrados-el-incierto-panorama-de-los-futuros-jubilados/",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "columna de opinión (Arturo Cifuentes, Clapes UC) que advierte que los fondos por fecha de nacimiento, replicados de EE.UU., perdieron cerca de 25% en 2008 y 15% en 2022 cerca del retiro. Es una opinión, no un hecho consensuado.",
+     "idea": "una comparación «Fondos por edad: ventajas y riesgos» para quienes ahorran para el retiro en Latinoamérica."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "titulo": "Tecnología, IA y seguridad",
+   "noticias": [
+    {
+     "titulo": "España: oleada de ciberataques y Hacienda avisa de un acceso no autorizado a nombres vinculados a NIF",
+     "fuentes": [
+      {
+       "nombre": "Ara",
+       "url": "https://es.ara.cat/economia/hacienda-investiga-ciberataque-habria-expuesto-datos-47-millones-ciudadanos_1_5636066.html",
+       "fecha": "diciembre de 2026 (resumen del buscador; aviso de Hacienda del 17 de diciembre)"
+      }
+     ],
+     "porque": "Hacienda dice que solo quedó expuesta la identidad asociada a cada NIF; Redsys habla de unas 500.000 tarjetas afectadas (las entidades estiman hasta 3 millones). El riesgo para mayores son mails y SMS falsos más creíbles. Se resume a partir del resultado de búsqueda, no de la nota completa.",
+     "idea": "una alerta tipo «Si te llega un mensaje de tu banco o del fisco» con 4 reglas para no hacer clic."
+    },
+    {
+     "titulo": "Reino Unido: ciberataque a Hargreaves Lansdown, la plataforma de inversión; qué hacer si tus datos se filtraron",
+     "fuentes": [
+      {
+       "nombre": "MoneySavingExpert",
+       "url": "https://www.moneysavingexpert.com/news/2026/12/hargreaves-lansdown-cyber-attack/",
+       "fecha": "17 de diciembre de 2026 (última edición)"
+      }
+     ],
+     "porque": "pudieron filtrarse nombre, fecha de nacimiento, número de seguro y saldos, no claves ni datos bancarios. El riesgo es que estafadores usen esos datos para mensajes creíbles; la firma dice que nunca pide instalar software ni mover dinero.",
+     "idea": "un checklist «Me filtraron los datos: 6 pasos» pensado para jubilados con inversiones."
+    },
+    {
+     "titulo": "Argentina: tres jubiladas entregaron unos US$33.000 a falsos empleados de ANSES",
+     "fuentes": [
+      {
+       "nombre": "Canal26",
+       "url": "https://www.canal26.com/policiales/2026/12/03/alerta-por-una-nueva-estafa-telefonica-se-hicieron-pasar-por-empleados-de-anses-y-les-robaron-33000-dolares-a-tres-mujeres/",
+       "fecha": "3 de diciembre de 2026"
+      }
+     ],
+     "porque": "nota algo anterior a la edición previa, pero es el caso local más reciente que encontré: llamado al teléfono fijo, pedido de datos sobre dólares en casa y un falso «contador» que retiró una bolsa. ANSES no visita domicilios; se denuncia en el 911 o la comisaría.",
+     "idea": "un video corto «ANSES nunca te llama ni va a tu casa» para compartir en la familia."
+    }
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": "Familia y vida",
+   "titulo": "Familia, pareja y vínculos",
+   "noticias": [
+    {
+     "titulo": "España: la Navidad pesa más a quienes viven con soledad no deseada",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/sociedad/amarga-navidad-mayores-se-sienten-solos-dias-se-hacen-mas-largos-silenciosos_88268_102.html",
+       "fecha": "19 de diciembre de 2026 (actualizada el 21)"
+      }
+     ],
+     "porque": "37,5% de quienes sufren soledad no deseada dice sentirse peor en las fiestas (Observatorio SoledadES); afecta a uno de cada cinco adultos y más de 2 millones de mayores de 65 viven solos (INE).",
+     "idea": "una serie de mensajes «Cómo acompañar a un padre o abuelo solo estas fiestas» para hijos y nietos."
+    },
+    {
+     "titulo": "España: se disparan 200% los poderes notariales preventivos en cinco años",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/economia/poderes-notariales-preventivos-se-disparan-200-en-5-anos-cada-vez-mas-mayores-se-anticipan_88183_102.html",
+       "fecha": "20 de diciembre de 2026"
+      }
+     ],
+     "porque": "pasaron de 9.976 en 2020 a 30.200 en 2025 (Consejo General del Notariado): cada vez más personas dejan resuelto quién decide por ellas si pierden capacidad. Es dato español; en Argentina existen figuras distintas.",
+     "idea": "una guía «Papeles que conviene dejar en orden» para quien cuida de padres mayores."
+    },
+    {
+     "titulo": "Reino Unido: Age UK cierra el año con foco en soledad, estafas y exclusión digital",
+     "fuentes": [
+      {
+       "nombre": "Age UK",
+       "url": "https://www.ageuk.org.uk/discover/2026/december/a-year-of-changing-how-we-age/",
+       "fecha": "17 de diciembre de 2026"
+      }
+     ],
+     "porque": "balance de la organización: casi un millón de mayores se siente solo a menudo o siempre, 1 de cada 7 jubilados vive en pobreza y la línea de ayuda Silver Line atendió más de 130.000 llamadas en 2026. Es un balance institucional.",
+     "idea": "una columna «Qué hace Reino Unido por sus mayores y qué podríamos copiar» con ideas para programas barriales."
+    }
+   ]
+  }
+ ]
+}
