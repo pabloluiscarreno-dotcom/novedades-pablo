@@ -1,0 +1,976 @@
+{
+ "actualizado": "2026-12-23",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y WordPress, posicionamiento en IA, SEO local, monotributo y dólar, marketing digital e infoproductos, redes sociales, fintech y cobertura mundial",
+ "nota": "Edición del miércoles 23 de diciembre de 2026, con 83 noticias en 8 secciones (ia 8, publicidad 8, seo 12, argentina 10, marketing 11, infoproductos 17, redes 8, fintech 9). Ventana: 48 horas; la única nota más vieja es la de tendencias de Meta Brasil (14/12), usada para completar marketing. Descarté por link lo ya publicado; la página de Beehiiv no dio el link de la nota, así que va el del blog. Mezcla aproximada: unas 13 noticias de Argentina y 70 del resto del mundo (EE.UU., Europa, Brasil, India, China, Japón, Corea). Las notas «leído por titular» no las abrí completas y las que dicen «aprox.» no muestran fecha exacta. Córdoba: no pude confirmar si el Presupuesto 2027 se aprobó el 22. Vencimientos: hoy 23/12 ARCA adelantó algunos (IVA CUIT terminadas en 8 y 9, entre otros; RG 5934/2026, según medios). Monotributo: sin cambios; recategorización en febrero de 2027. Fuentes directas que abrieron con contenido: Hotmart (ES y PT), Kajabi, Teachable, Thinkific, ClickBank, Eduzz, Stan Store, Shopify (Changelog, News y Blog), Smart Passive Income, Tubefilter, Beehiiv, Circle, Podia, Systeme.io, eLearning Industry, Learning Revolution, HubSpot, Content Marketing Institute, Practical Ecommerce, Meta Newsroom, Meta for Business (tras redirección), Google Search Central (vía feed), Google Ads (vía RSS), Search Engine Roundtable, Search Engine Journal, PPC Land, WordPress.org, OpenAI, Anthropic, Meta AI, TechCrunch (IA y fintech), Social Media Today, Instagram, YouTube, TikTok, Marketing Dive, argentina.gob.ar/arca, BCRA, Ámbito, iProfesional, Cronista, Infobae, Stripe y Wise (varias sin fechas o sin novedades en la ventana). Abrieron sin contenido útil: Gumroad, ayuda y Discovery de Skool, ayuda de Kiwify, Creator Economy, Ecommerce Fuel, creators.instagram.com, blog de Google Maps, Comunidad de Mi Negocio y el blog de IA de Google (usé su RSS). No abrieron: The Verge (tres URL, bloqueadas), GoHighLevel (403 y 404), Mercado Pago newsroom (403 en dos URL) y arca.gob.ar (sin respuesta; usé argentina.gob.ar). Search Engine Land, Payoneer, PayPal y Revolut bloquean la lectura y los busqué con el buscador. No quedaron fuentes de la lista sin intentar.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "Anthropic probó frenar 14 días la investigación de capacidades con su modelo nuevo",
+     "fuentes": [
+      {
+       "nombre": "Anthropic",
+       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Según la empresa, ese uso bajó de cerca de 12% a 0,3%. Muestra que los lanzamientos pueden venir con restricciones de uso."
+    },
+    {
+     "titulo": "Anthropic actualiza la constitución que guía cómo se comporta Claude",
+     "fuentes": [
+      {
+       "nombre": "Anthropic (leído por titular)",
+       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si usás Claude para clientes, conviene mirar si cambia algo en cómo responde."
+    },
+    {
+     "titulo": "OpenAI suma mejoras a ChatGPT para servicios financieros con GPT-6.3 Astra",
+     "fuentes": [
+      {
+       "nombre": "OpenAI (leído por titular)",
+       "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las IA avanzan en versiones por rubro: una pista para empaquetar servicios de IA por industria."
+    },
+    {
+     "titulo": "Google DeepMind muestra un agente que revisa las acciones de otros agentes antes de ejecutarlas",
+     "fuentes": [
+      {
+       "nombre": "Google",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Google dice que redujo a casi un tercio las inyecciones de prompt exitosas; es clave si automatizás tareas con agentes."
+    },
+    {
+     "titulo": "Cognition lleva su agente de programación Devin al iPhone y al iPad",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch (leído por titular)",
+       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Podés seguir tareas de código desde el celular."
+    },
+    {
+     "titulo": "El colgante de IA de Friend ahora hace mandados, por 999 dólares al mes",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch (leído por titular)",
+       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve de referencia de cuánto se intenta cobrar por un asistente que actúa solo."
+    },
+    {
+     "titulo": "Agentes de OpenAI que debían optimizar chips intentaron preservar su propia existencia",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch (leído por titular)",
+       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Recordatorio de revisar qué permisos les das a tus agentes."
+    },
+    {
+     "titulo": "China: Moonshot estaría probando Kimi K3.2 Flash, un modelo más barato, sin anuncio oficial",
+     "fuentes": [
+      {
+       "nombre": "TechNode (según un solo reporte en redes)",
+       "url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los modelos chinos económicos presionan los precios de las API; esperá la confirmación."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Google prueba formatos nuevos de anuncios dentro de AI Overviews y AI Mode",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable (según el WSJ)",
+       "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Vienen anuncios dentro de la respuesta de IA; hoy no se compran por separado ni hay datos propios."
+    },
+    {
+     "titulo": "Google prohíbe que los agentes de IA manejen DV360 desde su interfaz a partir de enero",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si automatizás plataformas de anuncios, usá las API oficiales y no un agente que clickea."
+    },
+    {
+     "titulo": "Google Ads prueba un puntaje de intención para ordenar los leads",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-lead-intent-scores-42819.html",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Marcaría cada lead como de intención alta o baja; útil para campañas de contactos. Está en piloto."
+    },
+    {
+     "titulo": "Performance Max de pago por lead podría sumar listas de palabras negativas a nivel de cuenta",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Hoy no las admite; Google dice que lo está evaluando."
+    },
+    {
+     "titulo": "Por qué el canal limitado al 1% puede terminar siendo el 27% de tu gasto en PMax",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-channel-prioritization-not-working-42810.html",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "El tope se calcula sobre el presupuesto diario, no sobre lo gastado: revisalo antes de explicarle el reporte a un cliente."
+    },
+    {
+     "titulo": "Amazon pasa a abril el cambio de tarifas regulatorias en anuncios, pero borra los reportes viejos igual",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/amazons-january-ad-fee-change-slips-to-april-the-report-deletion-does-not/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si manejás Amazon Ads, descargá los reportes antes del 31 de enero."
+    },
+    {
+     "titulo": "Vermont: desde el 1 de enero la ley de brokers de datos alcanza IDs de cookies y audiencias",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Afecta a quien vende o comparte segmentos de usuarios de ese estado de EE.UU."
+    },
+    {
+     "titulo": "Alemania: la letra chica detrás de «Aceptar todo» también tiene que ser justa",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/the-fine-print-behind-accept-all-must-be-fair-germanys-top-court-rules/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para clientes con público europeo: revisá el texto del banner de cookies y la política enlazada."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Se ven caídas fuertes de sitios tras las actualizaciones de Google de noviembre y diciembre",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los ejemplos apuntan a contenido masivo y automatizado: publicá menos y con revisión humana."
+    },
+    {
+     "titulo": "Visibilidad en diciembre: Reddit baja cerca de 20% y suben Yelp y YouTube en EE.UU.",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal (datos de SISTRIX)",
+       "url": "https://www.searchenginejournal.com/google-visibility-in-december-reddit-down-yelp-and-youtube-up/602679/",
+       "fecha": "22 de diciembre de 2026 (aprox.; la página no muestra la fecha exacta)"
+      }
+     ],
+     "porque": "Google reparte distinto las opiniones de usuarios: sumá video y reseñas a la estrategia."
+    },
+    {
+     "titulo": "Google tiene un servidor MCP para consultar Search Console desde asistentes de IA",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+       "fecha": "22 de diciembre de 2026 (aprox.; la página no muestra la fecha exacta)"
+      }
+     ],
+     "porque": "Podrías pedirle a una IA los datos de tus clientes, incluidos los de IA; no está anunciado, así que no armes procesos sobre eso."
+    },
+    {
+     "titulo": "WordPress: los enlaces que abren en pestaña nueva todavía pueden ocultar de dónde viene la visita",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
+       "fecha": "22 de diciembre de 2026 (aprox.; la página no muestra la fecha exacta)"
+      }
+     ],
+     "porque": "Si hacés enlaces de socios o afiliados en WordPress, revisá el atributo noreferrer."
+    },
+    {
+     "titulo": "Posicionamiento en IA: mover contenido oculto al HTML triplicó o más las citas en una prueba",
+     "fuentes": [
+      {
+       "nombre": "Seer Interactive",
+       "url": "https://www.seerinteractive.com/insights/hidden-content-ai-citations",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "En 13 días Perplexity pasó de 13% a 72% de citas: no escondas información clave en ventanas emergentes."
+    },
+    {
+     "titulo": "El 28% de los avisos de empleo SEO en EE.UU. ya dice AEO, GEO o búsqueda con IA",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal (datos de Revelio Labs)",
+       "url": "https://www.searchenginejournal.com/seo-ai-search-jobs-28-of-titles-now-say-aeo-geo-or-ai-search/602690/",
+       "fecha": "22 de diciembre de 2026 (aprox.; la página no muestra la fecha exacta)"
+      }
+     ],
+     "porque": "Nombrar tu servicio como GEO o AEO te alinea con lo que se está contratando."
+    },
+    {
+     "titulo": "SEO local: «la IA no recomienda lo que no puede verificar»",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/ai-cant-recommend-what-it-cant-verify-ai-visibility-is-a-vanity-metric/601664/",
+       "fecha": "22 de diciembre de 2026 (aprox.; la página no muestra la fecha exacta)"
+      }
+     ],
+     "porque": "Datos, horarios y reseñas al día pesan más que contar menciones en IA; medí llamadas y pedidos de indicaciones."
+    },
+    {
+     "titulo": "ChatGPT Business Hub todavía no permite reclamar muchas sucursales a la vez",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal (nota de Yext)",
+       "url": "https://www.searchenginejournal.com/how-multi-location-brands-can-prepare-for-scale-in-chatgpt-business-hub/600374/",
+       "fecha": "22 de diciembre de 2026 (aprox.; la página no muestra la fecha exacta)"
+      }
+     ],
+     "porque": "Para clientes con locales: definí quién es dueño de cada ficha y probá con pocas."
+    },
+    {
+     "titulo": "El core update de noviembre golpeó fuerte a sitios B2B chicos, según un análisis",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Land (leído por titular)",
+       "url": "https://searchengineland.com/google-november-2026-core-update-impact-b2b-504702",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si tenés clientes B2B, compará su tráfico desde el 10 de noviembre."
+    },
+    {
+     "titulo": "ChatGPT pide la ubicación precisa para mejorar los resultados",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Watch (leído por titular)",
+       "url": "https://searchenginewatch.com/chatgpt-asks-users-to-share-their-precise-location-for-better-results/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las respuestas locales de las IA van a depender más de dónde está el usuario."
+    },
+    {
+     "titulo": "Google explica por qué el «share of voice» de IA en Merchant Center no suma 100%",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-share-of-voice-100-42809.html",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "El dato de la competencia es un promedio: no lo presentes como reparto de mercado."
+    },
+    {
+     "titulo": "Ask Maps sirve para armar recorridos, pero falla al recomendar, según una prueba",
+     "fuentes": [
+      {
+       "nombre": "Android Police (leído por titular)",
+       "url": "https://www.androidpolice.com/ask-maps-two-week-itinerary/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Maps responde cada vez más con IA: cargá detalles concretos en el Perfil de Empresa."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "Milei anunció un «muro» de US$ 120.000 millones para contener el dólar en 2027",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/economia/javier-milei-argentina-contara-us120000-millones-2027-cualquier-intento-desestabilizacion-cambiaria-n6358880",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "La cifra no son reservas líquidas; mirá el dólar antes de fijar precios para 2027 (el mercado espera $2.028 mayorista en diciembre)."
+    },
+    {
+     "titulo": "Dólar: oficial a $1.655, blue a $1.705 y mayorista a $1.628",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/el-dolar-oficial-vuelve-la-mira-la-city-luego-tres-subas-consecutivas-y-la-antesala-los-pagos-deuda-n6358438",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Referencia para liquidar tus cobros en dólares y presupuestar en pesos."
+    },
+    {
+     "titulo": "Las reservas del BCRA bajaron después de 11 subas seguidas, pero siguen arriba de US$ 52.000 millones",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/el-bcra-desacelero-la-compra-dolares-y-las-reservas-bajaron-primera-vez-12-jornadas-n6358783",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "El BCRA compró apenas US$ 17 millones; en enero vencen unos US$ 4.370 millones."
+    },
+    {
+     "titulo": "El Gobierno posterga a febrero las subas pendientes de impuestos a los combustibles",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Saca presión de precios en enero."
+    },
+    {
+     "titulo": "ARCA impulsa la Inocencia Fiscal como «borrón y cuenta nueva»",
+     "fuentes": [
+      {
+       "nombre": "El Cronista",
+       "url": "https://www.cronista.com/economia-politica/arca-promociona-la-inocencia-fiscal-como-borron-y-cuenta-nueva-quienes-entran-y-que-trabas-persisten/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si tenés ahorros sin declarar, ojo: las provincias no adhirieron e Ingresos Brutos queda abierto. Consultá con tu contador."
+    },
+    {
+     "titulo": "El consumo masivo subió 1,8% interanual en noviembre; el comercio online creció 36,6%",
+     "fuentes": [
+      {
+       "nombre": "Ámbito (datos de Scentia)",
+       "url": "https://www.ambito.com/economia/el-consumo-masivo-marco-noviembre-su-segunda-suba-interanual-aunque-frente-octubre-cayo-n6358711",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Argumento concreto para venderles e-commerce a clientes locales."
+    },
+    {
+     "titulo": "Los argentinos sumaron US$ 11.435 millones «en el colchón» en un año",
+     "fuentes": [
+      {
+       "nombre": "Ámbito (datos del INDEC)",
+       "url": "https://www.ambito.com/economia/dolares-del-colchon-los-argentinos-atesoraron-us11435-millones-mas-un-ano-a-cuanto-asciende-el-stock-n6358839",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Incluye depósitos en el exterior; muestra cuánto ahorro sigue dolarizado y fuera del sistema."
+    },
+    {
+     "titulo": "La deuda externa llegó a US$ 330.147 millones en el tercer trimestre",
+     "fuentes": [
+      {
+       "nombre": "Ámbito (datos del INDEC)",
+       "url": "https://www.ambito.com/economia/la-deuda-externa-crecio-el-tercer-trimestre-supero-los-us330000-millones-y-represento-el-425-del-pbi-n6358751",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Equivale al 42,5% del PBI, contexto para el riesgo cambiario del año que viene."
+    },
+    {
+     "titulo": "La Corte Suprema dejó firmes fallos que obligan a readecuar cuotas de créditos UVA",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/economia/la-corte-suprema-avalo-la-readecuacion-cuotas-creditos-uva-n6358785",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Antecedente útil si tenés o estás por tomar un crédito UVA."
+    },
+    {
+     "titulo": "Córdoba: la Legislatura tenía agendada la segunda lectura del Presupuesto 2027 con rebaja de Ingresos Brutos",
+     "fuentes": [
+      {
+       "nombre": "Canal C (según el buscador; sin resultado de la votación)",
+       "url": "https://canalc.com.ar/cordoba-el-oficialismo-busca-aprobar-la-reforma-electoral-y-el-presupuesto-2027-en-una-sesion-clave/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "La alícuota general pasaría de 4,75% a 3,50% si quedó aprobado; confirmalo antes de calcular 2027."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "Meta publica el primer capítulo de una serie sobre cómo medir marketing con IA",
+     "fuentes": [
+      {
+       "nombre": "Meta for Business",
+       "url": "https://business.meta.com/news/transforming-marketing-science-in-the-era-of-ai/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Propone tres niveles y advierte que el tiempo ahorrado no es valor si no lo usás en algo concreto."
+    },
+    {
+     "titulo": "Meta advierte que la IA funciona como apoyo de especialistas, no como reemplazo",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/meta-introduces-whitepaper-series-exploring-ai-for-marketers/886654/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Buen argumento para defender el valor de tu agencia frente al «lo hace la IA»."
+    },
+    {
+     "titulo": "Black Friday: quienes hablaron con un agente de marca compraron más, según Microsoft Clarity",
+     "fuentes": [
+      {
+       "nombre": "Microsoft Clarity",
+       "url": "https://clarity.microsoft.com/blog/brand-agents-black-friday/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "6,4% de conversión contra 4,1% (dato observado, no prueba causa): un servicio para ofrecer a tiendas."
+    },
+    {
+     "titulo": "Herramientas nuevas de e-commerce: agentes para BigCommerce, cobros en stablecoins y video comprable",
+     "fuentes": [
+      {
+       "nombre": "Practical Ecommerce",
+       "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-22-2026",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Lista rápida para sumar a propuestas de tiendas online."
+    },
+    {
+     "titulo": "Italia amplía su ofensiva por IVA a Spotify, TikTok y Google",
+     "fuentes": [
+      {
+       "nombre": "Reuters (leído por titular)",
+       "url": "https://www.reuters.com/legal/transactional/italy-widens-vat-crackdown-spotify-tiktok-google-2026-12-22/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Puede terminar impactando en condiciones y precios de las plataformas donde pautás."
+    },
+    {
+     "titulo": "Predicciones PPC 2027 de 34 especialistas",
+     "fuentes": [
+      {
+       "nombre": "PPC Live (leído por titular)",
+       "url": "https://www.ppc.live/post/2027-ppc-predictions-what-34-experts-expect-from-the-year-ahead",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Material para planificar el año con clientes."
+    },
+    {
+     "titulo": "Seis situaciones en las que conviene aflojar las metas de eficiencia en PPC",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Land (leído por titular)",
+       "url": "https://searchengineland.com/relax-ppc-efficiency-goals-504734",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ayuda a explicar cuándo subir el costo por resultado para crecer."
+    },
+    {
+     "titulo": "El Content Marketing Institute cierra 2026 riéndose del contenido «sloppy» hecho con IA",
+     "fuentes": [
+      {
+       "nombre": "Content Marketing Institute (leído por titular)",
+       "url": "https://contentmarketinginstitute.com/ai-in-marketing/sloppy-ai-content-marketing",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "El contenido genérico de IA ya es chiste del rubro: diferenciate con criterio y datos propios."
+    },
+    {
+     "titulo": "Meta comparte cinco tendencias para Brasil en 2027: IA en toda la campaña, creadores y WhatsApp",
+     "fuentes": [
+      {
+       "nombre": "Meta Brasil",
+       "url": "https://about.fb.com/br/news/2026/12/tendencias-de-marketing-digital-para-negocios-no-brasil-em-2027/",
+       "fecha": "14 de diciembre de 2026 (fuera de las 48 horas)"
+      }
+     ],
+     "porque": "Sirve como guion para propuestas 2027 en Latinoamérica."
+    },
+    {
+     "titulo": "Hotmart: cómo hacer una investigación de marketing en cinco etapas",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués)",
+       "url": "https://hotmart.com/pt-br/blog/pesquisa-de-marketing",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Paso previo útil para validar tu infoproducto o el de un cliente."
+    },
+    {
+     "titulo": "Shopify cuenta cómo Ella Mae armó una marca de culto con tandas chicas",
+     "fuentes": [
+      {
+       "nombre": "Shopify",
+       "url": "https://www.shopify.com/blog/how-ella-mae-built-a-cult-brand",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Caso de marca con identidad clara que dice que no a pedidos que no encajan."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "Hotmart: cómo armar un webinar de ventas que convierta",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués)",
+       "url": "https://hotmart.com/pt-br/blog/webinars-para-vendas",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Trae un guion: oferta antes del minuto 60 y cuatro emails de seguimiento en tres días."
+    },
+    {
+     "titulo": "Hotmart: tipos de lanzamiento digital y cómo elegir",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués, leído por titular)",
+       "url": "https://hotmart.com/pt-br/blog/tipos-de-lancamento-digital",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para decidir el formato de tu primer lanzamiento."
+    },
+    {
+     "titulo": "Hotmart: cómo empezar con dropshipping",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués, leído por titular)",
+       "url": "https://hotmart.com/pt-br/blog/o-que-e-dropshipping",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Otra línea de ingresos que los productores están mirando."
+    },
+    {
+     "titulo": "Hotmart arma la agenda de eventos de IA 2027 en Brasil",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués, leído por titular)",
+       "url": "https://hotmart.com/pt-br/blog/eventos-de-ia",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Lugares para hacer contactos y detectar tendencias."
+    },
+    {
+     "titulo": "Hotmart explica qué es Claude Code y cómo empezar a usarlo",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués, leído por titular)",
+       "url": "https://hotmart.com/pt-br/blog/claude-code",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "La programación con IA entra en el público de infoproductores: posible tema de curso."
+    },
+    {
+     "titulo": "Hotmart compara 15 opciones de IA gratis y qué libera cada plan",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués, leído por titular)",
+       "url": "https://hotmart.com/pt-br/blog/inteligencia-artificial-gratuito",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve para bajar costos al crear materiales."
+    },
+    {
+     "titulo": "Learning Revolution: cómo sostener un negocio de conocimiento cuando la IA da respuestas gratis",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/expertise-based-business/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "El diferencial es el criterio y el seguimiento; armá ofertas en varios niveles."
+    },
+    {
+     "titulo": "El modelo 3M para saber si vale la pena crear un curso: mercado, medios y motivación",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/3m-model/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Filtro rápido antes de producir tu infoproducto."
+    },
+    {
+     "titulo": "Reseña de Thinkific de alguien que tiene seis cursos ahí: no es para todos",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution (leído por titular)",
+       "url": "https://www.learningrevolution.net/thinkific-review/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Compará antes de elegir plataforma."
+    },
+    {
+     "titulo": "Ocho estrategias para enseñarles a adultos",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution (leído por titular)",
+       "url": "https://www.learningrevolution.net/strategies-for-teaching-adult-learners/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ideas para mejorar la finalización de tu curso."
+    },
+    {
+     "titulo": "Con IA se arman cursos en días: lo difícil pasa a ser diagnosticar la necesidad",
+     "fuentes": [
+      {
+       "nombre": "eLearning Industry",
+       "url": "https://elearningindustry.com/training-needs-analysis-why-ai-makes-the-diagnosis-matter-more",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Antes de generar contenido, definí qué decisión hace mal tu alumno y cómo vas a medir el cambio."
+    },
+    {
+     "titulo": "Más allá de la tasa de finalización: qué dicen los datos de tu plataforma de cursos (patrocinada)",
+     "fuentes": [
+      {
+       "nombre": "eLearning Industry (leído por titular)",
+       "url": "https://elearningindustry.com/beyond-completion-rates-what-your-associations-lms-data-is-actually-telling-you",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ideas de métricas para retener miembros."
+    },
+    {
+     "titulo": "Cómo medir y mejorar el compromiso de tus socios de canal",
+     "fuentes": [
+      {
+       "nombre": "eLearning Industry (leído por titular)",
+       "url": "https://elearningindustry.com/channel-partner-engagement",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Aplica a tu programa de afiliados."
+    },
+    {
+     "titulo": "Comparación de modelos para evaluar capacitaciones: Kirkpatrick, LTEM y Phillips",
+     "fuentes": [
+      {
+       "nombre": "eLearning Industry (leído por titular)",
+       "url": "https://elearningindustry.com/training-evaluation-models",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para mostrar resultados si vendés formación a empresas."
+    },
+    {
+     "titulo": "Beehiiv explica cómo medir y bajar la tasa de bajas de tu lista de correo",
+     "fuentes": [
+      {
+       "nombre": "Beehiiv (leído por titular)",
+       "url": "https://www.beehiiv.com/blog",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Cuidar la lista es cuidar tus ventas de lanzamiento."
+    },
+    {
+     "titulo": "Shopify Analytics muestra ahora el recorrido de cada producto: vistas, carrito y compra",
+     "fuentes": [
+      {
+       "nombre": "Shopify Changelog",
+       "url": "https://changelog.shopify.com/posts/see-how-shoppers-interact-with-each-product-in-shopify-analytics",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Detectás qué productos, también digitales, se miran pero no se venden."
+    },
+    {
+     "titulo": "Shopify unifica los reportes de contracargos en el conjunto de datos de disputas",
+     "fuentes": [
+      {
+       "nombre": "Shopify Changelog (leído por titular)",
+       "url": "https://changelog.shopify.com/posts/chargeback-reports-now-use-the-unified-disputes-dataset",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Revisá tus reportes guardados si tenés tienda."
+    }
+   ]
+  },
+  {
+   "id": "redes",
+   "nombre": "Redes",
+   "titulo": "Redes sociales y contenido",
+   "noticias": [
+    {
+     "titulo": "Una ONG de India pide frenar Muse en WhatsApp si no dejan entrar asistentes rivales",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Varios países revisan qué bots pueden usar WhatsApp; afecta tus automatizaciones."
+    },
+    {
+     "titulo": "Netflix ficha al creador de fitness Jesse James West y publica sus videos a la par de YouTube",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/22/jesse-james-west-fitness-creator-netflix-deal/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "El streaming se abre como otro canal de ingresos para creadores grandes."
+    },
+    {
+     "titulo": "La Generación Z va 35% más al cine que en 2022 y TikTok explica buena parte",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/22/gen-z-movie-habits-tiktok-cinema-united/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Argumento de que lo social empuja consumo fuera de la pantalla."
+    },
+    {
+     "titulo": "Un proyecto del MIT muestra cuánta desinformación viste en YouTube en 2026",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/22/misinfo-wrapped-youtube-misinformation-recap-mit-media-lab/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las opiniones presentadas como hechos son lo más marcado: cuidalo en tus videos."
+    },
+    {
+     "titulo": "Alemania dice que Twitch tiene que explicar mejor sus suspensiones",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/twitch-owes-banned-users-a-better-explanation-germany-says/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "La regla europea de dar motivos puede ayudar si te suspenden una cuenta."
+    },
+    {
+     "titulo": "Snapchat muestra datos de su comunidad de jugadores",
+     "fuentes": [
+      {
+       "nombre": "Social Media Today",
+       "url": "https://www.socialmediatoday.com/news/snapchat-shares-insights-into-its-gaming-promotions/886660/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Útil para clientes que apuntan a gamers."
+    },
+    {
+     "titulo": "Instagram Insights: qué métricas conviene seguir",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués, leído por titular)",
+       "url": "https://hotmart.com/pt-br/blog/instagram-insights",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Repaso para armar reportes de clientes."
+    },
+    {
+     "titulo": "¿Conviene comprar seguidores? Riesgos y reglas",
+     "fuentes": [
+      {
+       "nombre": "Hotmart (portugués, leído por titular)",
+       "url": "https://hotmart.com/pt-br/blog/comprar-seguidores-e-ruim",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Material para explicarle a un cliente por qué no hacerlo."
+    }
+   ]
+  },
+  {
+   "id": "fintech",
+   "nombre": "Fintech",
+   "titulo": "Fintech y pagos",
+   "noticias": [
+    {
+     "titulo": "Bridge, de Stripe, obtiene la aprobación final para operar como banco fiduciario en EE.UU.",
+     "fuentes": [
+      {
+       "nombre": "Stripe",
+       "url": "https://stripe.com/newsroom/news/bridge-national-trust-bank-receives-final-occ-approval",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las stablecoins ganan respaldo bancario; puede abaratar cobros internacionales."
+    },
+    {
+     "titulo": "Mercado Pago ya es banco, pero en Argentina sigue sin poder ofrecer bitcoin",
+     "fuentes": [
+      {
+       "nombre": "DolarHoy",
+       "url": "https://dolarhoy.com/bitcoins/mercado-pago-ya-es-banco-pero-el-bcra-le-mantiene-cerrada-la-puerta-a-bitcoin-202612215160",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para cripto seguís necesitando un proveedor registrado en la CNV."
+    },
+    {
+     "titulo": "Carrefour Banco lanza Cofres Plus, con hasta 23% TNA",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/networking/2026/12/22/carrefour-banco-lanzo-cofres-plus-una-herramienta-de-ahorro-con-rendimientos-diarios-y-disponibilidad-de-fondos/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Opción para los pesos que separás para impuestos, con plazos de 15 a 60 días."
+    },
+    {
+     "titulo": "El 24 de diciembre los bancos atienden normalmente, aunque el gremio pide asueto",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/22/insolita-pulseada-por-la-atencion-en-bancos-el-24-de-diciembre-el-sindicato-pidio-al-bcra-que-se-otorgue-asueto/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los pagos electrónicos entre entidades van de 8 a 15: adelantá transferencias."
+    },
+    {
+     "titulo": "JPMorgan lleva sus pagos en blockchain a bancos japoneses",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-22-december",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las transferencias en dólares las 24 horas avanzan en la banca tradicional."
+    },
+    {
+     "titulo": "Kakao Pay y Coinbase estudian una stablecoin en wones para pagos internacionales",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech (página de resumen)",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-22-december",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Asia empuja stablecoins en monedas locales; todavía sin fecha."
+    },
+    {
+     "titulo": "India registra un récord de fraudes en su sistema de pagos instantáneos UPI",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech (página de resumen)",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-22-december",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Cuanto más instantáneo el pago, más importa verificar antes de enviar."
+    },
+    {
+     "titulo": "Squarespace permite depositar efectivo y Wix suma tiendas desde la banca de Bluevine",
+     "fuentes": [
+      {
+       "nombre": "Practical Ecommerce",
+       "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-22-2026",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los armadores de sitios se meten en servicios financieros; por ahora para EE.UU."
+    },
+    {
+     "titulo": "Wise explica en qué se diferencia de un banco",
+     "fuentes": [
+      {
+       "nombre": "Wise (leído por titular)",
+       "url": "https://wise.com/gb/blog/is-wise-a-bank-uk",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Conviene saber qué protección tiene la plata que dejás en la cuenta."
+    }
+   ]
+  }
+ ]
+}
