@@ -1,0 +1,251 @@
+{
+ "actualizado": "2026-12-24",
+ "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
+ "nota": "Selección del 24 de diciembre de 2026: 18 noticias (salud 4, trabajo 5, tecnología 5, familia 4). Mezcla aproximada: 6 de medios argentinos y 12 del resto del mundo (EE.UU., Reino Unido, España, Australia). Abrieron: Infobae, La Nación, El Cronista, 65YMÁS, elDiario.es, La Tercera, Pensions Age, MoneySavingExpert, Medical News Today, Which?, Age UK, KFF, Next Avenue; ANSES y PAMI abrieron pero sus portadas no mostraban noticias fechadas. AARP, Kiplinger, Clarín y el resto de la lista no se intentaron. Algunas notas son anteriores al 21/12 y entran porque no habían salido. Varias cifras vienen de encuestas de empresas; las ideas de producto son sugerencias.",
+ "secciones": [
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "titulo": "Salud física y mental",
+   "noticias": [
+    {
+     "titulo": "Un año más de escuela en la adolescencia se asocia con menos demencia medio siglo después",
+     "fuentes": [
+      {
+       "nombre": "Medical News Today",
+       "url": "https://www.medicalnewstoday.com/articles/staying-in-school-longer-may-reduce-dementia-risk-decades-later",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "estudio en PNAS con datos del UK Biobank: quienes quedaron alcanzados por la reforma de 1972, que subió la edad escolar de 15 a 16, tuvieron menos diagnósticos de demencia. La nota no informa el tamaño del efecto, los casos todavía son pocos y no prueba que estudiar de grande logre lo mismo.",
+     "idea": "una pieza «¿Sirve volver a estudiar después de los 50?», separando lo probado de lo que todavía es hipótesis."
+    },
+    {
+     "titulo": "Menopausia: moverse más se asocia con más sueño profundo",
+     "fuentes": [
+      {
+       "nombre": "Medical News Today",
+       "url": "https://www.medicalnewstoday.com/articles/menopause-boosting-physical-activity-may-improve-restorative-sleep",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "análisis de 214 mujeres en San Pablo, publicado en la revista Menopause: el vínculo entre actividad física y sueño reparador apareció en las posmenopáusicas, no en las premenopáusicas. Es una asociación, no una prueba de causa.",
+     "idea": "un reto de 14 días «Caminar para dormir mejor», con registro de sueño, para el público femenino."
+    },
+    {
+     "titulo": "Parkinson hacia 2027: diagnosticar antes y sumar tecnología para vivir con más autonomía",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/salud/2026/12/24/el-desafio-del-parkinson-hacia-2027-diagnosticar-antes-y-vivir-con-mas-autonomia/",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "unas 100.000 personas lo tienen en la Argentina (Hospital de Clínicas). La pérdida del olfato, los trastornos del sueño o el ánimo bajo pueden aparecer años antes, aunque solos no permiten diagnosticar. Los sensores y la IA para seguir síntomas todavía son una posibilidad en desarrollo.",
+     "idea": "una guía para familias: qué anotar antes de la consulta y cómo organizar los horarios de medicación."
+    },
+    {
+     "titulo": "España: solo el 53% de los mayores de 65 se había vacunado contra la gripe",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/salud/solo-53-mayores-se-han-vacunado-gripe-hasta-ahora_88807_102.html",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "dato preliminar del Gripómetro, tres puntos menos que un año antes a la misma altura y lejos del 75% que recomienda la OMS. Solo 2 de cada 10 saben que la gripe puede causar infarto o ACV, y a muchos el médico no les mencionó la vacuna.",
+     "idea": "un recordatorio estacional adaptado al otoño argentino: «Qué vacunas preguntar en tu próxima consulta»."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo y dinero",
+   "titulo": "Trabajo, ingresos y jubilación",
+   "noticias": [
+    {
+     "titulo": "Argentina: decreto fija el bono de hasta $70.000 para jubilados en enero, otra vez sin aumento",
+     "fuentes": [
+      {
+       "nombre": "El Cronista",
+       "url": "https://www.cronista.com/economia-politica/jubilados-y-pensionados-anses-con-bono-y-aumento-confirmado-cuanto-cobro-en-enero-2027/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "el Decreto 1524/2026 mantiene el bono en $70.000; con la suba de 1,52% la mínima quedaría en $460.694 brutos y unos $516.874 netos con bono y descuento de PAMI (estimación del medio). La propia nota se contradice sobre la publicación del decreto; El Sol también lo da por oficializado. Conviene chequear el Boletín Oficial.",
+     "idea": "una placa «Cuánto cobro en enero» y una explicación de qué pierde la jubilación cuando el bono queda congelado."
+    },
+    {
+     "titulo": "EE.UU.: casi la mitad de los trabajadores de más de 50 cree que las deudas le demorarán o impedirán jubilarse",
+     "fuentes": [
+      {
+       "nombre": "Mortgage Professional America",
+       "url": "https://www.mpamag.com/us/news/general/debt-is-pushing-back-retirement-for-many-older-workers/601799",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "encuesta de Accredited Debt Relief y Money.com a 1.500 adultos: 45% prevé problemas (21% una demora, 24% teme no retirarse nunca) y solo 14% de quienes tienen deudas espera llegar sin ellas. La encargó en parte una empresa de alivio de deudas, que tiene interés en el tema.",
+     "idea": "un taller o planilla «Llegar a los 65 sin deudas»: ordenar qué pagar primero."
+    },
+    {
+     "titulo": "Australia: solo 45% de los mayores de 50 confía en conseguir otro trabajo en tres meses",
+     "fuentes": [
+      {
+       "nombre": "Starts at 60",
+       "url": "https://startsat60.com/media/news/the-job-conundrum-too-old-to-hire-too-young-to-retire",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "según Employment Hero (la nota no informa el tamaño de la muestra), contra 59% de los más jóvenes; la mitad dudaría en postularse si una IA filtrara su CV y más de uno de cada cinco querría cambiar de carrera.",
+     "idea": "un mini-curso «Tu CV frente a la IA después de los 50», con ejemplos antes y después."
+    },
+    {
+     "titulo": "Reino Unido: miles de docentes jubilados siguen con demoras en sus pensiones tras cambiar de administrador",
+     "fuentes": [
+      {
+       "nombre": "MoneySavingExpert",
+       "url": "https://www.moneysavingexpert.com/news/2026/12/teachers-pensions-scheme-payment-delays-tata/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "la gestión pasó de Capita a Tata el 1 de noviembre y hay pagos atrasados; se habilitó una línea para casos de apuro económico, sin reglas claras sobre montos ni devolución.",
+     "idea": "una guía «Si tu jubilación se atrasa»: qué documentos guardar y cómo reclamar paso a paso."
+    },
+    {
+     "titulo": "Reino Unido: cinco cambios en la jubilación estatal para 2027",
+     "fuentes": [
+      {
+       "nombre": "Which?",
+       "url": "https://www.which.co.uk/news/article/five-changes-happening-to-the-state-pension-in-2027-aOzge5c1dILx",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "sube 3,9% desde abril (la nueva pasa a £250,70 por semana), la edad de retiro sigue avanzando hacia los 67, hay una revisión pendiente sobre los 68 y se anuncia un tablero para ver todos los aportes en un solo lugar. La nota es anterior a la última edición y no había salido.",
+     "idea": "un comparativo «Edad de jubilación en el mundo» con la Argentina como referencia."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "titulo": "Tecnología, IA y seguridad",
+   "noticias": [
+    {
+     "titulo": "PAMI digitaliza desde enero el retiro de remedios y permite autorizar a un familiar",
+     "fuentes": [
+      {
+       "nombre": "El Destape",
+       "url": "https://www.eldestapeweb.com/sociedad/atencion-jubilados-pami-cambia-1-enero-retirar-medicamentos-farmacias-20261216164736",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "las farmacias validarán cada entrega con credencial digital o token y DNI; el papel convive hasta el 30 de junio de 2027 y no tener celular no puede ser motivo para negar la entrega. Es un cambio anterior a la última edición que no había salido.",
+     "idea": "un instructivo en video «Cómo autorizar a un hijo para retirar tus remedios», y avisar que nadie pide el token por teléfono."
+    },
+    {
+     "titulo": "La «estafa híbrida»: primero hacen transferir a una cuenta «segura» y después pagar con tarjeta",
+     "fuentes": [
+      {
+       "nombre": "Which?",
+       "url": "https://www.which.co.uk/news/article/scamwatch-a-hybrid-bank-impersonation-scam-at1He9v4A6i5",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "el falso equipo antifraude ya conoce nombre, teléfono y banco. En el Reino Unido, las transferencias hechas bajo engaño suelen reintegrarse, pero los pagos con tarjeta autorizados muchas veces no.",
+     "idea": "una tarjeta imprimible: «Ningún banco te pide mover tu plata para protegerla»."
+    },
+    {
+     "titulo": "Los Ángeles: el sheriff alerta por estafas románticas y de inversión contra mayores en las fiestas",
+     "fuentes": [
+      {
+       "nombre": "OurWeekly",
+       "url": "https://www.ourweekly.com/2026/12/23/lasd-warns-seniors-and-families-about-rising-romance-scams/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "una mujer de 72 perdió cerca de US$400.000 tras ganarse su confianza por redes sociales. A nivel nacional, los mayores de 60 denunciaron pérdidas por unos US$7.700 millones el año pasado, 59% más (FBI).",
+     "idea": "un módulo sobre amor y redes para «Nido vacío»: señales de un perfil falso y con quién consultarlo sin vergüenza."
+    },
+    {
+     "titulo": "España: un banco refuerza los avisos a mayores ante el «hijo en apuros» y otros engaños",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/economia/banca/banco-santander-redobla-proteccion-aumento-fraudes_88667_102.html",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "repasa trucos presenciales (la mancha, el falso conocido) y telefónicos; ante un supuesto secuestro o urgencia, cortar y llamar a la persona. Las cifras de fraudes evitados son del propio banco.",
+     "idea": "un juego de «palabra clave familiar» para acordar en la mesa de Navidad."
+    },
+    {
+     "titulo": "La IA llega a la Navidad: familias que consultan al chatbot por regalos, comidas y juegos",
+     "fuentes": [
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/sociedad/la-ia-tambien-desembarca-en-la-navidad-cada-vez-mas-familias-incorporan-los-chatbots-a-sus-nid23122026/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "testimonios de familias argentinas, con usos prácticos, dudas sobre la privacidad de los chicos y una abuela de 72 que prefiere sostener las tradiciones sin pantallas. Es una nota de testimonios, no un estudio.",
+     "idea": "una actividad «Abuelos y nietos preparan la fiesta con IA» como primera práctica sin presión."
+    }
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": "Familia y vida",
+   "titulo": "Familia, pareja y vínculos",
+   "noticias": [
+    {
+     "titulo": "Fiestas sin tratar a los mayores como chicos: consejos de una gerontóloga",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/generacion-silver/2026/12/24/la-gerontologa-que-advierte-contra-la-infantilizacion-en-navidad-como-las-familias-pueden-facilitar-la-autonomia-de-sus-mayores-en-las-reuniones/",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Graciela Spinelli propone reuniones más cortas, respetar horarios y medicación, tener un lugar tranquilo y preguntarle a la persona cómo quiere celebrar en vez de decidir por ella.",
+     "idea": "un checklist de una página «Antes del brindis», para hijos que cuidan."
+    },
+    {
+     "titulo": "«Las fiestas no crean la soledad, la hacen visible», dice una psicóloga",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/generacion-silver/2026/12/23/ileana-mateo-psicologa-la-navidad-y-el-ano-nuevo-no-producen-la-soledad-muchas-veces-la-hacen-visible/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ileana Mateo distingue estar solo de sentirse solo y recomienda contacto regular todo el año, espacios de pertenencia y proyectos nuevos tras la jubilación o las pérdidas.",
+     "idea": "para «Nido vacío»: un calendario de enero con un gesto de vínculo por semana."
+    },
+    {
+     "titulo": "Abuelos que pagan las vacaciones familiares: 63% aportó en el último año en el Reino Unido",
+     "fuentes": [
+      {
+       "nombre": "The Irish News",
+       "url": "https://www.irishnews.com/news/uk/generous-grandparents-contributing-to-family-holidays-survey-finds-W4XYEMZAPJNHBGMDKQTIIUTLUM/",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "encuesta de la aseguradora Staysure a 2.000 abuelos de más de 55: promedio de £2.606, 24% usó ingresos de su jubilación y 16% se endeudó o usó crédito. La nota es anterior a la última edición y no había salido.",
+     "idea": "para «Abuelos esclavos»: una guía «Ayudar sin fundirse», con frases para poner un tope."
+    },
+    {
+     "titulo": "España: «Abuelo Invisible», regalos para quienes pasan las fiestas en residencias",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/sociedad/dora-fidela-julia-se-visten-reinas-magas-impulsar-iniciativa-abuelo-invisible_88822_102.html",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "campaña de la Fundación Adopta Un Abuelo: busca 10.000 regalos y llevaba 2.566; tres residentes de 88 a 91 años se disfrazaron de Reinas Magas para difundirla.",
+     "idea": "una campaña propia de la comunidad: cartas o audios para residentes de un hogar cercano."
+    }
+   ]
+  }
+ ]
+}
