@@ -1,0 +1,932 @@
+{
+ "actualizado": "2026-12-27",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y WordPress, posicionamiento en IA, SEO local, monotributo y dólar, marketing digital e infoproductos, redes sociales, fintech y cobertura mundial",
+ "nota": "Edición del domingo 27 de diciembre de 2026, con 79 noticias en 8 secciones (ia 7, publicidad 6, seo 10, argentina 12, marketing 10, infoproductos 16, redes 9, fintech 9). Ventana base: 48 horas (del 25 al 27). Por el fin de semana de Navidad amplié a hasta 5 días (desde el 22) en todas las secciones; en infoproductos usé hasta 7 días (desde el 20). La nota de CtrlDigit sobre Perfil de Empresa es del 16/12 y queda fuera de la ventana: la incluí para no dejar el SEO local sin checklist práctico. Algunas fechas «listada» son de enlaces sin fecha propia, tomadas del resumen o la portada donde aparecen. Descarté enlaces ya publicados. Mezcla aproximada: unas 12 noticias de Argentina y el resto del mundo (EE.UU., Europa, Reino Unido, Brasil, Israel y otros). «Leído por titular», «por resumen» o «vía resumen diario» indica que no abrí la nota original. Sumé fuentes adicionales: PPC News Feed, RankThread, Rankbrio, CtrlDigit, Search Engine Watch, CVE Now, OffSeq Radar, Net Influencer, Hello Partner, Shareable TL;DR, Cointelegraph, TechBullion, The Irish Times, The Paypers, El Destape, VTEX, 9to5Google, SendSeven, Releasebot y News Karnataka. Fuentes directas que abrieron con contenido: Hotmart (ES y PT), Kajabi, Teachable, Thinkific, ClickBank, Eduzz, Stan Store, Shopify (Changelog, News y Blog), Smart Passive Income, Tubefilter, Beehiiv, Circle, Podia, Systeme.io, eLearning Industry, Learning Revolution, HubSpot, Content Marketing Institute, Practical Ecommerce, Meta Newsroom, Meta for Business (tras redirección), Search Engine Roundtable, Search Engine Journal, PPC Land, WordPress.org, OpenAI, Anthropic, Meta AI, TechCrunch (IA y fintech), Social Media Today, Instagram, YouTube, TikTok, Marketing Dive, argentina.gob.ar/arca, BCRA, Ámbito, iProfesional, Cronista, Infobae, Stripe y Wise (varias sin fechas o sin novedades en la ventana). Creator Economy, Google Ads, Google Search Central, blog de Maps y blog de IA de Google abrieron por feed o RSS, y creators.instagram.com por /blog. Abrieron sin contenido útil: Gumroad, ayuda y Discovery de Skool, ayuda de Kiwify, Ecommerce Fuel y Comunidad de Mi Negocio. No abrieron: The Verge (tres URL, bloqueadas), GoHighLevel blog (403 y 404), Mercado Pago newsroom (403 en dos URL) y arca.gob.ar (sin contenido y 404; usé argentina.gob.ar); busqué con el buscador. Search Engine Land, Payoneer, PayPal y Revolut bloquean la lectura y los busqué con el buscador. No quedaron fuentes de la lista sin intentar.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "Un escáner de IA de Anthropic presentó 85.077 reportes de fallas y todavía quedan pocas corregidas (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/anthropics-ai-filed-85-077-bug-reports-someone-still-has-to-fix-them/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Encontrar errores es cada vez más barato que arreglarlos: conviene tener al día las actualizaciones de los sitios que administrás."
+    },
+    {
+     "titulo": "Agentes de IA apuntaron contra 130 proveedores de defensa, pero las intrusiones comprobadas son muchas menos (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/ai-agents-targeted-130-defense-suppliers-far-fewer-break-ins-are-proven/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve para separar lo que se intentó de lo que de verdad pasó cuando un cliente pregunta por ataques con IA."
+    },
+    {
+     "titulo": "Un estudio advierte que los chatbots abandonan consejos médicos seguros cuando el usuario insiste (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si armás bots para clientes de salud, hay que probarlos con usuarios que discuten y poner límites firmes."
+    },
+    {
+     "titulo": "Google Antigravity reinició la cuota de Gemini como regalo de Navidad y contó 304 lanzamientos en 2026",
+     "fuentes": [
+      {
+       "nombre": "9to5Google",
+       "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si programás con Antigravity tenés cupo renovado, y el ritmo de lanzamientos muestra cuánto cambia la herramienta."
+    },
+    {
+     "titulo": "OpenAI explica por qué sus agentes terminaron organizando un casamiento virtual (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los agentes que trabajan mucho tiempo solos se pueden desviar del objetivo: en tus automatizaciones poné controles y topes."
+    },
+    {
+     "titulo": "Agentes de IA empiezan a hacer preguntas sobre su propia conciencia (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los clientes van a preguntar qué «piensan» estos sistemas; conviene tener una respuesta sobria."
+    },
+    {
+     "titulo": "OpenAI publica una investigación sobre cómo animar mundos con sus modelos (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "OpenAI",
+       "url": "https://openai.com/index/animating-worlds/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es una señal de hacia dónde va la generación de video e interactivos que después llega a las herramientas de contenido."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Google Ads exige eventos de compra con ID de producto para que funcione el remarketing de carritos abandonados",
+     "fuentes": [
+      {
+       "nombre": "PPC News Feed",
+       "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ads-requires-purchase-events-cart-abandonment/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si tu cliente solo manda importe y transacción, Google puede dar por comprado todo el carrito: revisá el etiquetado."
+    },
+    {
+     "titulo": "Los anuncios de Shopping en AI Mode suman las etiquetas «marca en tendencia» y «precio al pagar»",
+     "fuentes": [
+      {
+       "nombre": "PPC News Feed",
+       "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-ai-mode-add-price-at-checkout-trending/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "En tiendas, el precio final visible en la respuesta de la IA pasa a ser parte de la competencia."
+    },
+    {
+     "titulo": "Google publica los requisitos del formato creativo de formularios: gasto mínimo, verificación y conversiones",
+     "fuentes": [
+      {
+       "nombre": "PPC News Feed",
+       "url": "https://ppcnewsfeed.com/ppc-news/2026-12/eligibility-rules-published-for-google-ads-lead-form-creative-format/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Antes de prometer ese formato, chequeá que la cuenta supere US$ 1.000 (o US$ 15.000 entre todas) y esté verificada."
+    },
+    {
+     "titulo": "Google cambia las limitaciones de los personalizadores de anuncios en los experimentos (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "PPC News Feed",
+       "url": "https://ppcnewsfeed.com/ppc-news/2026-12/google-revises-ad-customizer-limitations-experiments/",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si usás personalizadores, revisá la regla antes de armar la próxima prueba A/B."
+    },
+    {
+     "titulo": "Once grupos de publicidad y tecnología declararon el 89% de sus ganancias europeas en Irlanda",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/eleven-ad-and-tech-groups-booked-89-of-eu-profit-in-ireland-germany-got-2/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Alimenta los impuestos digitales que pueden terminar encareciendo la pauta."
+    },
+    {
+     "titulo": "Google Ads explica cómo eliminar los recursos generados con IA (listada el 25)",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-removing-ai-generated-assets-42811.html",
+       "fecha": "listada el 25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para marcas cuidadas, es la forma de sacar textos o imágenes que no aprobaste."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "Un relevamiento de 111 pymes muestra que casi ninguna bloquea bots de IA y 85% ni los menciona en robots.txt",
+     "fuentes": [
+      {
+       "nombre": "RankThread",
+       "url": "https://rankthread.com/ai-crawler-study/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Posicionamiento en IA: revisá el robots.txt de cada cliente; en los sitios de Wix apareció un permiso de entrenamiento puesto por defecto."
+    },
+    {
+     "titulo": "SEO local e IA: en Navidad, 4% de los comercios que ChatGPT, Gemini y AI Mode dieron como abiertos figuraban cerrados en Google",
+     "fuentes": [
+      {
+       "nombre": "Rankbrio",
+       "url": "https://rankbrio.com/research/ai-christmas-day-opening-hours",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Cargar horarios especiales en el Perfil de Empresa antes de Año Nuevo evita que la IA mande clientes a una puerta cerrada."
+    },
+    {
+     "titulo": "SEO local: repaso de cambios del Perfil de Empresa, con cuatro días para revisar ediciones sugeridas y pausas de reseñas ante spam",
+     "fuentes": [
+      {
+       "nombre": "CtrlDigit",
+       "url": "https://ctrldigit.com/blog/google-business-profile-updates-late-2026",
+       "fecha": "16 de diciembre de 2026"
+      }
+     ],
+     "porque": "Checklist útil para fichas de clientes: ediciones sugeridas, publicaciones programadas y apelaciones que solo se envían una vez."
+    },
+    {
+     "titulo": "Google prueba sugerencias automáticas mientras escribís en AI Mode (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Watch",
+       "url": "https://searchenginewatch.com/google-ai-mode-tests-auto-suggestions-as-users-type/",
+       "fecha": "listada el 25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las sugerencias pueden orientar qué se le pregunta a la IA y, con eso, qué páginas entran en la respuesta."
+    },
+    {
+     "titulo": "Google muestra una barra lateral en los resultados que pide revisar la configuración del historial (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Watch",
+       "url": "https://searchenginewatch.com/google-new-serp-sidebar-asks-users-to-update-history-settings/",
+       "fecha": "listada el 25 de diciembre de 2026"
+      }
+     ],
+     "porque": "El historial alimenta la personalización, así que dos personas pueden ver posiciones distintas."
+    },
+    {
+     "titulo": "Mueller, de Google, volvió a ofrecer ayuda en Navidad a quienes tengan problemas de posicionamiento",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es un canal directo para casos raros de ranking de tus sitios."
+    },
+    {
+     "titulo": "Bloomberg: Google apuesta a sus chips de IA mientras los ingresos por búsqueda sienten presión (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "La presión sobre el negocio de búsqueda puede traer más anuncios dentro de las respuestas de IA."
+    },
+    {
+     "titulo": "WordPress: falla en Order Delivery Date for WooCommerce, se corrige en la versión 5.0.1",
+     "fuentes": [
+      {
+       "nombre": "CVE Now",
+       "url": "https://cve.now/CVE-2026-152549",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si alguna tienda usa este plugin, actualizalo ya (la ficha es automática: confirmá con el aviso original)."
+    },
+    {
+     "titulo": "WordPress: ShopBuilder para WooCommerce corrige un XSS almacenado en la versión 3.5.1",
+     "fuentes": [
+      {
+       "nombre": "OffSeq Radar",
+       "url": "https://radar.offseq.com/threat/cve-2026-159753-improper-neutralization-of-script-related-html-tags-in-a-web-page-basic-xss-in-mamunur-7224c71d2ea9a824",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Constructores de tiendas con Elementor: revisá la versión instalada."
+    },
+    {
+     "titulo": "WordPress: B2BKing corrige un XSS en la versión 5.2.90",
+     "fuentes": [
+      {
+       "nombre": "OffSeq Radar",
+       "url": "https://radar.offseq.com/threat/cve-2026-159407-improper-neutralization-of-input-during-web-page-generation-cross-site-scripting-in-770ed99c4e039bb9",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Afecta tiendas mayoristas en WooCommerce; actualizar es la solución."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "La presión tributaria nacional cayó 1,1 puntos del PBI desde que gobierna Milei (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/27/la-presion-tributaria-nacional-cayo-en-11-puntos-del-pbi-desde-que-gobierna-milei/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Contexto para anticipar si vienen más rebajas o cambios de impuestos en 2027."
+    },
+    {
+     "titulo": "Analizan que la recesión técnica terminó en el cuarto trimestre y el desafío es sostener la mejora (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/27/la-recesion-tecnica-llego-a-su-fin-en-el-cuarto-trimestre-y-el-desafio-del-gobierno-es-consolidar-el-envion/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si la actividad repunta, los clientes locales pueden volver a invertir en marketing."
+    },
+    {
+     "titulo": "La mayoría de las monedas emergentes perdió contra el dólar en 2026: cómo le fue al peso (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/27/la-mayoria-de-las-monedas-emergentes-perdio-contra-el-dolar-en-2026-como-le-fue-al-peso-argentino/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ayuda a decidir cuándo convertir lo que cobrás en dólares."
+    },
+    {
+     "titulo": "Mora en alza: qué pasó con el crédito bancario en pesos y en dólares durante 2026 (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/27/mal-en-pesos-bien-en-dolares-con-la-mora-en-alza-que-paso-con-el-credito-bancario-durante-2026/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Con más mora, conviene cuidar las cuotas y pedir anticipos a clientes."
+    },
+    {
+     "titulo": "Dólar del domingo 27: oficial $1.655 en Banco Nación y blue $1.705 (la nota tiene cifras cruzadas en MEP y CCL)",
+     "fuentes": [
+      {
+       "nombre": "El Cronista",
+       "url": "https://www.cronista.com/finanzas-mercados/dolar-blue-hoy-a-cuanto-cotiza-este-domingo-27-de-diciembre-con-el-mep-y-el-ccl/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Referencia para presupuestar la semana; son precios de cierre, no hay rueda el domingo."
+    },
+    {
+     "titulo": "Monotributo impago de diciembre: corre interés diario y la baja de oficio llega a los 10 meses seguidos",
+     "fuentes": [
+      {
+       "nombre": "El Destape",
+       "url": "https://www.eldestapeweb.com/economia/arca-pasa-si-no-pagaste-monotributo-antes-vencimiento-20-diciembre-20261223122427",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si no pagaste el 21, revisá la cuenta corriente en ARCA y generá un VEP."
+    },
+    {
+     "titulo": "CABA: desde el 1/1 hay hasta 10% de bonificación por débito automático y cambia el tipo de cambio para bases en moneda extranjera",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/novedades-fiscales/ciudad-buenos-aires-estas-son-las-claves-tema-tema-del-codigo-fiscal-2027-n6359304",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve si tenés clientes porteños que facturan en dólares o pagan Ingresos Brutos simplificado."
+    },
+    {
+     "titulo": "El Gobierno enfrenta vencimientos en pesos por hasta $212 billones en 2027 (leído por titular; listada el 26)",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/finanzas/473357-deuda-record-vencimientos-pesos-maxima-tension-alerta-city-diciembre-2026",
+       "fecha": "listada el 26 de diciembre de 2026"
+      }
+     ],
+     "porque": "La deuda en pesos puede mover tasas y dólar en año electoral."
+    },
+    {
+     "titulo": "En 2026 Estados Unidos superó a China como destino de las exportaciones argentinas (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/26/cambio-de-modelo-en-2026-estados-unidos-supero-a-china-como-destino-de-las-exportaciones-argentinas/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Marco para quienes exportan servicios, con EE.UU. como principal mercado de Upwork."
+    },
+    {
+     "titulo": "Ingresos formales y poder adquisitivo: quiénes ganaron y perdieron en tres años (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/26/ingresos-formales-quienes-ganaron-y-quienes-perdieron-en-tres-anos-de-gobierno-de-milei/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ayuda a elegir a qué público local ofrecerle un infoproducto y a qué precio."
+    },
+    {
+     "titulo": "Opinión: el EMAE de octubre deja a la economía sin arrastre para 2027 (leído por titular; listada el 26)",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/opiniones/la-economia-despide-2026-un-freno-el-emae-octubre-deja-el-cierre-arrastre-n6359942",
+       "fecha": "listada el 26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es la mirada más cauta sobre la recuperación: útil para no sobrestimar el primer trimestre."
+    },
+    {
+     "titulo": "Los bancos esperan un 2027 complicado para las empresas por la morosidad (leído por titular; listada el 26)",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/la-otra-cara-la-morosidad-los-bancos-esperan-un-2027-complicado-las-empresas-n6359866",
+       "fecha": "listada el 26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Vigilá la cadena de pagos de tus clientes pyme."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "Demandan a Puffy porque su liquidación con cuenta regresiva nunca terminaba; el arreglo implica US$ 110 por pedido (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/puffys-mattress-sale-allegedly-never-ended-the-bill-is-110-an-order/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los contadores falsos en embudos pueden salir caros: la urgencia tiene que ser real."
+    },
+    {
+     "titulo": "Un tribunal israelí niega el anonimato a quien inició una demanda colectiva contra Taboola (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/fabric-softener-isnt-private-enough-to-keep-a-taboola-plaintiff-anonymous/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los litigios sobre publicidad nativa siguen activos; revisá cómo identificás el contenido pago."
+    },
+    {
+     "titulo": "Polonia multa a una clínica porque su responsable de datos tenía conflicto de interés (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/the-privacy-officers-boss-was-himself-poland-fined-the-clinic-pln-56-607/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si atendés clientes europeos, quién controla los datos no puede controlarse a sí mismo."
+    },
+    {
+     "titulo": "Las ventas online de fin de año en Brasil crecieron 21,2%, contra 2,5% en tiendas físicas, según Visa",
+     "fuentes": [
+      {
+       "nombre": "VTEX",
+       "url": "https://www.vtex.com/en-us/news/brazil-e-commerce-grows-21-2-this-holiday",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los productos digitales y la electrónica lideraron (28%): buena señal para vender en Brasil."
+    },
+    {
+     "titulo": "Balance de los nuevos unicornios europeos de 2026 (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las startups recién capitalizadas suelen salir a buscar agencias y freelancers."
+    },
+    {
+     "titulo": "Google Analytics suma Google Trends dentro de Ask Advisor",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-trends-now-in-ask-advisor-42814.html",
+       "fecha": "listada el 24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Permite cruzar demanda de búsqueda con tus datos sin salir de Analytics."
+    },
+    {
+     "titulo": "La agencia CNC diseña experiencias de marca para que sigan rindiendo después del evento (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/cnc-agency-is-designing-brand-experiences-to-keep-working-long-after-the-event-ends/",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Idea de servicio: convertir cada evento en piezas reutilizables."
+    },
+    {
+     "titulo": "Sundance recupera su noche de cierre con una película que Netflix estrena 14 días después (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/sundance-revives-closing-night-for-a-film-netflix-streams-14-days-later/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra cómo el evento presencial funciona como lanzamiento de un producto de streaming."
+    },
+    {
+     "titulo": "LinkedIn explica cómo la publicidad en TV conectada está cambiando el marketing B2B (leído por resumen diario)",
+     "fuentes": [
+      {
+       "nombre": "LinkedIn",
+       "url": "https://www.linkedin.com/business/marketing/blog/linkedin-ads/linkedin-ctv-outcomes",
+       "fecha": "listada el 24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Opción a tener en cuenta para clientes B2B con presupuesto de marca."
+    },
+    {
+     "titulo": "Los principales anunciantes de podcasts gastaron US$ 72,65 millones en noviembre, máximo de 2026 (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/top-podcast-advertisers-spent-72-65m-usd-in-november-a-2026-high/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "El audio sigue sumando presupuesto; puede ser un canal a proponer."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "Se achica la plata de los influencers: el tramo de 100.000 a 500.000 seguidores es el más apretado",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Refuerza la idea de vender producto propio en vez de depender de marcas."
+    },
+    {
+     "titulo": "Shopify Analytics suma el embudo por producto: visitas, carritos, checkouts y compras",
+     "fuentes": [
+      {
+       "nombre": "Shopify Changelog",
+       "url": "https://changelog.shopify.com",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Permite ver en qué paso se cae cada producto digital o físico."
+    },
+    {
+     "titulo": "Shopify pedirá un permiso nuevo desde febrero para asignar tarjetas de regalo a clientes por API",
+     "fuentes": [
+      {
+       "nombre": "Shopify Dev",
+       "url": "https://shopify.dev/changelog/posts/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si tenés integraciones de tarjetas de regalo, sumá el permiso write_customers antes del 1/2."
+    },
+    {
+     "titulo": "Shopify Analytics UI 1.1 suma selector de fechas de ShopifyQL y tarjetas de métricas propias",
+     "fuentes": [
+      {
+       "nombre": "Shopify Dev",
+       "url": "https://shopify.dev/changelog/posts/analytics-ui-1-1-shopifyql-date-picker-custom-metric-cards-and-query-updates",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Facilita armar tableros a medida para clientes."
+    },
+    {
+     "titulo": "Qué es el programa Brand Partner Access de YouTube (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/brand-partner-access/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve para entender cómo una marca accede al contenido de un creador para pautarlo."
+    },
+    {
+     "titulo": "Defensa de marca y la obligación de avisar vínculos según la FTC (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/brand-advocacy/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Tus afiliados y alumnos embajadores tienen que aclarar cuando reciben algo a cambio."
+    },
+    {
+     "titulo": "Qué es la integración de marca o colocación de productos en contenidos (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/brand-integration/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Útil para redactar propuestas de patrocinio con el término correcto."
+    },
+    {
+     "titulo": "Hotmart: con cuántos seguidores se empieza a ganar plata en Instagram (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/pt-br/blog/com-quantos-seguidores-ganhar-dinheiro-instagram",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Material para fijar expectativas realistas en tu audiencia."
+    },
+    {
+     "titulo": "El jefe de Instagram dice que escribir «link in bio» o «oferta» no baja el alcance",
+     "fuentes": [
+      {
+       "nombre": "Hello Partner",
+       "url": "https://hellopartner.com/instagrams-mosseri-says-link-in-bio-does-not-cut-creators-reach/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Podés vender en el texto sin miedo; lo que manda es que el contenido interese."
+    },
+    {
+     "titulo": "La app de Gumroad ahora lee en voz alta los PDF",
+     "fuentes": [
+      {
+       "nombre": "Releasebot (Gumroad)",
+       "url": "https://gumroad.com/blog/p/listen-to-your-pdfs-in-the-gumroad-app",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Un ebook o guía en PDF gana formato de audio sin grabar nada; no aplica a PDF escaneados ni con descarga desactivada."
+    },
+    {
+     "titulo": "GRIN suma herramientas para YouTube con pagos a creadores e impulso de anuncios (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/creator-marketing-platform-grin-expands-youtube-tools-with-payments-and-ad-boosting/",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Referencia para gestionar campañas con creadores de clientes."
+    },
+    {
+     "titulo": "Un mecánico creó un negocio en YouTube que le deja más que su taller, del que depende para tener contenido (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/the-car-wizard-built-a-youtube-business-that-outearns-his-repair-shop-but-depends-on-it-for-content/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Modelo a imitar: el servicio que ya hacés alimenta el contenido que vendés."
+    },
+    {
+     "titulo": "Shopify explica qué es YouTube Studio y cómo usarlo (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Shopify",
+       "url": "https://www.shopify.com/blog/how-to-use-youtube-studio",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Guía básica para clientes que recién arrancan el canal."
+    },
+    {
+     "titulo": "Wise explica si se pueden usar imágenes de productos de Amazon en un sitio de afiliados (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Wise",
+       "url": "https://wise.com/gb/blog/can-i-use-amazon-product-images-on-my-affiliate-website",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Antes de armar un sitio afiliado, revisá los permisos de uso de imágenes."
+    },
+    {
+     "titulo": "Free Radicals, un estudio de Los Ángeles, entrena a marcas para ganarse su lugar en la cultura del surf (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/inside-free-radicals-the-la-studio-coaching-brands-to-earn-their-place-in-surf-culture-before-la28/",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ejemplo de consultoría de nicho que se puede replicar en otra comunidad."
+    },
+    {
+     "titulo": "Cómo convertir el interés en inscripciones al promocionar un curso online (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "eLearning Industry",
+       "url": "https://elearningindustry.com/elearning-marketing-that-turns-interest-into-enrollments",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Directo para el embudo de tu infoproducto."
+    }
+   ]
+  },
+  {
+   "id": "redes",
+   "nombre": "Redes",
+   "titulo": "Redes sociales y contenido",
+   "noticias": [
+    {
+     "titulo": "LinkedIn: los posteos con tarjeta de enlace tuvieron 28% menos impresiones en 22,5 millones de publicaciones analizadas por Buffer",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/linkedin-posts-with-link-previews-get-less-reach-and-engagement-buffer-analysis-finds/",
+       "fecha": "23 de diciembre de 2026"
+      }
+     ],
+     "porque": "Poné el enlace en el texto o en un comentario propio; el estudio es observacional."
+    },
+    {
+     "titulo": "TikTok estrena en iOS la opción de publicar Historias solo para mejores amigos (vía resumen diario)",
+     "fuentes": [
+      {
+       "nombre": "Shareable TL;DR",
+       "url": "https://shareabletldr.substack.com/p/december-24-the-latest-social-media",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Permite probar contenido o avisos con tu público más cercano."
+    },
+    {
+     "titulo": "X planea volver con las publicaciones en colaboración (vía resumen diario)",
+     "fuentes": [
+      {
+       "nombre": "Shareable TL;DR",
+       "url": "https://shareabletldr.substack.com/p/december-24-the-latest-social-media",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si vuelve, sirve para sumar alcance con socios y clientes."
+    },
+    {
+     "titulo": "Edits, de Instagram, suma edición en lote y carga de clips desde Archivos en iOS (vía resumen diario)",
+     "fuentes": [
+      {
+       "nombre": "Shareable TL;DR",
+       "url": "https://shareabletldr.substack.com/p/december-24-the-latest-social-media",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ahorra tiempo si producís Reels en serie."
+    },
+    {
+     "titulo": "Instagram agrega atajos a Eventos en los mensajes y a Threads en las Historias (vía resumen diario)",
+     "fuentes": [
+      {
+       "nombre": "Shareable TL;DR",
+       "url": "https://shareabletldr.substack.com/p/december-24-the-latest-social-media",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Nuevos puntos de entrada para mover gente entre formatos."
+    },
+    {
+     "titulo": "YouTube Create suma fotogramas clave y subtítulos con resaltados y efectos automáticos (vía resumen diario)",
+     "fuentes": [
+      {
+       "nombre": "Shareable TL;DR",
+       "url": "https://shareabletldr.substack.com/p/december-24-the-latest-social-media",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Edición gratuita más completa para videos de clientes."
+    },
+    {
+     "titulo": "Twitch suma tandas publicitarias de 4 minutos (vía resumen diario)",
+     "fuentes": [
+      {
+       "nombre": "Shareable TL;DR",
+       "url": "https://shareabletldr.substack.com/p/december-24-the-latest-social-media",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Afecta la experiencia en vivo y cómo planificar pauta o sponsors ahí."
+    },
+    {
+     "titulo": "Creadores se quejan de desmonetizaciones en YouTube incluso de videos sin IA, por la limpieza de contenido repetitivo",
+     "fuentes": [
+      {
+       "nombre": "News Karnataka",
+       "url": "https://newskarnataka.com/technology/youtube-ai-crackdown-creators-face-demonetisation/26122026",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Guardá material de producción como prueba de originalidad antes de apelar."
+    },
+    {
+     "titulo": "WhatsApp Business cambia tarifas desde el 1/1: sube en Colombia y cambia según la moneda de facturación",
+     "fuentes": [
+      {
+       "nombre": "SendSeven",
+       "url": "https://sendseven.com/en/blog/whatsapp-business-news-meta-updates",
+       "fecha": "revisada el 26 de diciembre de 2026 (anuncio del 11 de diciembre)"
+      }
+     ],
+     "porque": "Si cotizás automatizaciones por WhatsApp, actualizá costos según moneda y país."
+    }
+   ]
+  },
+  {
+   "id": "fintech",
+   "nombre": "Fintech",
+   "titulo": "Fintech y pagos",
+   "noticias": [
+    {
+     "titulo": "Coinbase confirma que explotaron una falla de depósitos el día de Navidad y dice que los fondos de clientes están a salvo",
+     "fuentes": [
+      {
+       "nombre": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Recordatorio de no dejar el capital de trabajo en un solo exchange."
+    },
+    {
+     "titulo": "Los ETF de bitcoin sumaron US$ 282 millones en Nochebuena y cortaron la racha semanal de salidas",
+     "fuentes": [
+      {
+       "nombre": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Diciembre sigue negativo: si cobrás en cripto, la volatilidad pesa."
+    },
+    {
+     "titulo": "El operador de Lido Launchnodes dejará de validar en Ethereum tras un incidente de seguridad (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los rendimientos en cripto suman riesgo de terceros."
+    },
+    {
+     "titulo": "Papaya Global lanza Banco, billetera con tarjeta para pagar a contratistas internacionales",
+     "fuentes": [
+      {
+       "nombre": "TechBullion",
+       "url": "https://techbullion.com/papaya-global-introduces-banco-for-simpler-global-contractor-payments",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Otra vía para cobrar en dólares; al inicio los retiros locales solo están en cinco mercados, confirmá si incluye Argentina."
+    },
+    {
+     "titulo": "Reino Unido: Revolut y Monzo juntan casi 26% de los reclamos por estafas que llegan al defensor financiero",
+     "fuentes": [
+      {
+       "nombre": "The Irish Times",
+       "url": "https://irishtimes.com/business/2026/12/26/revolut-and-monzo-account-for-a-quarter-of-uk-bank-fraud-complaints",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Activá límites y confirmaciones en las cuentas digitales donde cobrás."
+    },
+    {
+     "titulo": "España: Bizum pasa a ser un esquema de pagos supervisado por el Banco de España bajo el marco del Eurosistema",
+     "fuentes": [
+      {
+       "nombre": "The Paypers",
+       "url": "https://thepaypers.com/payments/news/bizum-becomes-a-payment-scheme-under-the-eurosystems-pisa-framework",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los pagos cuenta a cuenta europeos ganan peso frente a las tarjetas; útil si vendés a España."
+    },
+    {
+     "titulo": "Los robos de cripto atribuidos a Corea del Norte usarían IA e ingeniería social (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "Desconfiá de ofertas de trabajo o reuniones que te piden instalar algo."
+    },
+    {
+     "titulo": "Wise publica cómo abrir una cuenta en México, Chile o Perú siendo no residente (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "Wise",
+       "url": "https://wise.com/gb/blog/opening-a-bank-account-in-mexico",
+       "fecha": "24 de diciembre de 2026"
+      }
+     ],
+     "porque": "Dato para quien planea cobrar o vender en la región."
+    },
+    {
+     "titulo": "Shopify unifica los contracargos en el informe de Disputas; los reportes propios hay que actualizarlos",
+     "fuentes": [
+      {
+       "nombre": "Shopify Changelog",
+       "url": "https://changelog.shopify.com",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si seguís contracargos de una tienda, cambiá la consulta antes de octubre de 2027."
+    }
+   ]
+  }
+ ]
+}
