@@ -52,6 +52,8 @@ article h3{font-size:clamp(18px,2.4vw,21px);line-height:1.3;margin:0 0 10px;font
 .src{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute);margin:0 0 14px}
 .src a{color:var(--bl2);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(90,167,216,.4)}
 .src a:hover{color:#fff;border-color:#fff}
+.dato{display:grid;gap:4px;margin:0 0 14px}
+.dato b{font-weight:700}
 .why{margin:0;background:var(--soft);border-radius:12px;padding:12px 14px}
 .why b{color:var(--or);font-weight:700}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
@@ -97,7 +99,7 @@ const hoyLocal=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.get
 const $=id=>document.getElementById(id);
 const tabsEl=$('tabs'),panel=$('panel'),sel=$('dia'),bar=document.querySelector('.tabs-bar');
 let secs=[],fechas=[],actual='';
-const card=n=>`<article><h3>${esc(n.titulo)}</h3><p class="src">${(n.fuentes||[]).map(f=>`<span><a href="${safe(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a> · ${esc(f.fecha)}</span>`).join('')}</p><p class="why"><b>Por qué te importa:</b> ${esc(n.porque)}</p></article>`;
+const card=n=>`<article><h3>${esc(n.titulo)}</h3><p class="src">${(n.fuentes||[]).map(f=>`<span><a href="${safe(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a> · ${esc(f.fecha)}</span>`).join('')}</p>${n.lugar||n.costo?`<p class="dato">${n.lugar?`<span><b>Localidad:</b> ${esc(n.lugar)}</span>`:''}${n.costo?`<span><b>Costo:</b> ${esc(n.costo)}</span>`:''}</p>`:''}<p class="why"><b>Por qué te importa:</b> ${esc(n.porque)}</p></article>`;
 const show=(id,focus)=>{
  const s=secs.find(x=>x.id===id)||secs[0];if(!s)return;
  for(const b of tabsEl.querySelectorAll('.tab')){const on=b.dataset.id===s.id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()}

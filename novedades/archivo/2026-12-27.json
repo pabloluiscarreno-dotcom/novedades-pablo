@@ -1,7 +1,7 @@
 {
  "actualizado": "2026-12-27",
- "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y WordPress, posicionamiento en IA, SEO local, monotributo y dólar, marketing digital e infoproductos, redes sociales, fintech y cobertura mundial",
- "nota": "Edición del domingo 27 de diciembre de 2026, con 79 noticias en 8 secciones (ia 7, publicidad 6, seo 10, argentina 12, marketing 10, infoproductos 16, redes 9, fintech 9). Ventana base: 48 horas (del 25 al 27). Por el fin de semana de Navidad amplié a hasta 5 días (desde el 22) en todas las secciones; en infoproductos usé hasta 7 días (desde el 20). La nota de CtrlDigit sobre Perfil de Empresa es del 16/12 y queda fuera de la ventana: la incluí para no dejar el SEO local sin checklist práctico. Algunas fechas «listada» son de enlaces sin fecha propia, tomadas del resumen o la portada donde aparecen. Descarté enlaces ya publicados. Mezcla aproximada: unas 12 noticias de Argentina y el resto del mundo (EE.UU., Europa, Reino Unido, Brasil, Israel y otros). «Leído por titular», «por resumen» o «vía resumen diario» indica que no abrí la nota original. Sumé fuentes adicionales: PPC News Feed, RankThread, Rankbrio, CtrlDigit, Search Engine Watch, CVE Now, OffSeq Radar, Net Influencer, Hello Partner, Shareable TL;DR, Cointelegraph, TechBullion, The Irish Times, The Paypers, El Destape, VTEX, 9to5Google, SendSeven, Releasebot y News Karnataka. Fuentes directas que abrieron con contenido: Hotmart (ES y PT), Kajabi, Teachable, Thinkific, ClickBank, Eduzz, Stan Store, Shopify (Changelog, News y Blog), Smart Passive Income, Tubefilter, Beehiiv, Circle, Podia, Systeme.io, eLearning Industry, Learning Revolution, HubSpot, Content Marketing Institute, Practical Ecommerce, Meta Newsroom, Meta for Business (tras redirección), Search Engine Roundtable, Search Engine Journal, PPC Land, WordPress.org, OpenAI, Anthropic, Meta AI, TechCrunch (IA y fintech), Social Media Today, Instagram, YouTube, TikTok, Marketing Dive, argentina.gob.ar/arca, BCRA, Ámbito, iProfesional, Cronista, Infobae, Stripe y Wise (varias sin fechas o sin novedades en la ventana). Creator Economy, Google Ads, Google Search Central, blog de Maps y blog de IA de Google abrieron por feed o RSS, y creators.instagram.com por /blog. Abrieron sin contenido útil: Gumroad, ayuda y Discovery de Skool, ayuda de Kiwify, Ecommerce Fuel y Comunidad de Mi Negocio. No abrieron: The Verge (tres URL, bloqueadas), GoHighLevel blog (403 y 404), Mercado Pago newsroom (403 en dos URL) y arca.gob.ar (sin contenido y 404; usé argentina.gob.ar); busqué con el buscador. Search Engine Land, Payoneer, PayPal y Revolut bloquean la lectura y los busqué con el buscador. No quedaron fuentes de la lista sin intentar.",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y WordPress, posicionamiento en IA, SEO local, monotributo y dólar, marketing digital e infoproductos, redes sociales, fintech, eventos y cobertura mundial",
+ "nota": "Edición del domingo 27 de diciembre de 2026, con 89 noticias en 9 secciones (ia 7, publicidad 6, seo 10, argentina 12, marketing 10, infoproductos 16, redes 9, fintech 9, eventos 10). Ventana base: 48 horas (del 25 al 27). Por el fin de semana de Navidad amplié a hasta 5 días (desde el 22) en todas las secciones; en infoproductos usé hasta 7 días (desde el 20). La nota de CtrlDigit sobre Perfil de Empresa es del 16/12 y queda fuera de la ventana: la incluí para no dejar el SEO local sin checklist práctico. Algunas fechas «listada» son de enlaces sin fecha propia, tomadas del resumen o la portada donde aparecen. Descarté enlaces ya publicados. Mezcla aproximada: unas 12 noticias de Argentina y el resto del mundo (EE.UU., Europa, Reino Unido, Brasil, Israel y otros). «Leído por titular», «por resumen» o «vía resumen diario» indica que no abrí la nota original. Sumé fuentes adicionales: PPC News Feed, RankThread, Rankbrio, CtrlDigit, Search Engine Watch, CVE Now, OffSeq Radar, Net Influencer, Hello Partner, Shareable TL;DR, Cointelegraph, TechBullion, The Irish Times, The Paypers, El Destape, VTEX, 9to5Google, SendSeven, Releasebot y News Karnataka. Fuentes directas que abrieron con contenido: Hotmart (ES y PT), Kajabi, Teachable, Thinkific, ClickBank, Eduzz, Stan Store, Shopify (Changelog, News y Blog), Smart Passive Income, Tubefilter, Beehiiv, Circle, Podia, Systeme.io, eLearning Industry, Learning Revolution, HubSpot, Content Marketing Institute, Practical Ecommerce, Meta Newsroom, Meta for Business (tras redirección), Search Engine Roundtable, Search Engine Journal, PPC Land, WordPress.org, OpenAI, Anthropic, Meta AI, TechCrunch (IA y fintech), Social Media Today, Instagram, YouTube, TikTok, Marketing Dive, argentina.gob.ar/arca, BCRA, Ámbito, iProfesional, Cronista, Infobae, Stripe y Wise (varias sin fechas o sin novedades en la ventana). Creator Economy, Google Ads, Google Search Central, blog de Maps y blog de IA de Google abrieron por feed o RSS, y creators.instagram.com por /blog. Abrieron sin contenido útil: Gumroad, ayuda y Discovery de Skool, ayuda de Kiwify, Ecommerce Fuel y Comunidad de Mi Negocio. No abrieron: The Verge (tres URL, bloqueadas), GoHighLevel blog (403 y 404), Mercado Pago newsroom (403 en dos URL) y arca.gob.ar (sin contenido y 404; usé argentina.gob.ar); busqué con el buscador. Search Engine Land, Payoneer, PayPal y Revolut bloquean la lectura y los busqué con el buscador. No quedaron fuentes de la lista sin intentar.",
  "secciones": [
   {
    "id": "ia",
@@ -925,6 +925,158 @@
       }
      ],
      "porque": "Si seguís contracargos de una tienda, cambiá la consulta antes de octubre de 2027."
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "nombre": "Eventos",
+   "titulo": "Eventos de infoproductos, afiliados y creadores",
+   "noticias": [
+    {
+     "titulo": "Confirmado · Social Media Day Córdoba 2027: viernes 9 de abril, Universidad Blas Pascal",
+     "fuentes": [
+      {
+       "nombre": "Social Media Day",
+       "url": "https://smday.com.ar/cordoba/",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      },
+      {
+       "nombre": "Eventbrite",
+       "url": "https://www.eventbrite.com.ar/o/social-media-day-argentina-8950152559",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: asistir. Marketing, IA y redes en tu ciudad, bueno para contactos y posibles clientes. Entradas a la venta. Ojo: el menú del sitio todavía dice «marzo»; Eventbrite indica 9 de abril.",
+     "lugar": "Córdoba capital, Argentina",
+     "costo": "$50.000 anticipada hasta el 31 de enero; después $100.000"
+    },
+    {
+     "titulo": "Confirmado · Social Media Day Buenos Aires 2027: miércoles 30 de junio, Usina del Arte",
+     "fuentes": [
+      {
+       "nombre": "Social Media Day",
+       "url": "https://smday.com.ar/buenosaires/",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      },
+      {
+       "nombre": "Eventbrite",
+       "url": "https://www.eventbrite.com.ar/e/social-media-day-buenos-aires-2027-tickets-2007083728461",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Marketing, contenido e IA, con marcas y agencias. Entradas a la venta. Si vas a Córdoba, decidí después si suma viajar. El cronograma publicado parece ser el de 2026.",
+     "lugar": "La Boca, Ciudad de Buenos Aires, Argentina",
+     "costo": "$100.000 anticipada; precio general $200.000"
+    },
+    {
+     "titulo": "Confirmado, sede por confirmar · Emprendefest, gira 2027: Córdoba, 29 de mayo",
+     "fuentes": [
+      {
+       "nombre": "Emprendefest",
+       "url": "https://marcas-emprendefest.com/",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Es de emprendedores en general, no de infoproductos: sirve para captar clientes locales. La gira suma San Rafael (20/3), Jujuy (19/6), Rosario (28/8) y Neuquén (2/10). Entradas: por confirmar.",
+     "lugar": "Córdoba capital, Argentina",
+     "costo": "Por confirmar"
+    },
+    {
+     "titulo": "Confirmado · Hotmart FIRE Sessions Bogotá 2027: 11 y 12 de junio, Chamorro City Hall",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://fire-sessions.hotmart.app/",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: evaluar asistir. Es el más alineado con infoproductos y afiliados para hispanohablantes. Si te interesa, conviene decidir antes de fin de año, porque sube el precio. Oradores: por confirmar.",
+     "lugar": "Bogotá, Colombia",
+     "costo": "US$177 hasta el 31 de diciembre; US$217 desde el 1 de enero"
+    },
+    {
+     "titulo": "Confirmado · Afiliados Brasil 2027: 19 al 21 de mayo, Centro de Convenções Frei Caneca, San Pablo",
+     "fuentes": [
+      {
+       "nombre": "Afiliados Brasil",
+       "url": "https://afiliadosbrasil.com.br/",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Afiliados, ventas y contactos con el mercado brasileño. Estado de entradas: por confirmar. Pesa el idioma si no trabajás con Brasil.",
+     "lugar": "San Pablo, Brasil",
+     "costo": "Por confirmar"
+    },
+    {
+     "titulo": "Confirmado · Hotmart FIRE 2027: 26 al 28 de agosto, Expominas, Belo Horizonte",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://fire.hotmart.app/",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Es el evento principal de Hotmart. Entradas a la venta. Oradores y traducción al español: por confirmar.",
+     "lugar": "Belo Horizonte, Brasil",
+     "costo": "R$ 1.207 (BIZ) o R$ 2.707 (VIP); sube con el cambio de año"
+    },
+    {
+     "titulo": "Confirmado · Affiliate Summit West 2027: 26 al 28 de enero, Caesars Forum, Las Vegas",
+     "fuentes": [
+      {
+       "nombre": "Affiliate Summit",
+       "url": "https://www.affiliatesummit.com/west/attend/faqs",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: descartar el viaje esta vez, por la fecha tan cercana, salvo que ya tengas reuniones allá. Reúne afiliados, marcas y redes de EE.UU. Ofrece grabaciones a la venta.",
+     "lugar": "Las Vegas, Estados Unidos",
+     "costo": "Por confirmar: el sitio oficial no lo muestra en la página consultada"
+    },
+    {
+     "titulo": "Cambio de fecha · Affiliate World Dubai pasó de marzo de 2026 al 24 y 25 de febrero de 2027",
+     "fuentes": [
+      {
+       "nombre": "Affiliate World",
+       "url": "https://affiliateworldevents.com/dubai",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      },
+      {
+       "nombre": "iGamingXP",
+       "url": "https://igamingxp.com/affiliate-world-global-2026-postponed/",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: descartar. Apunta a compra de medios y afiliados de gran volumen, con costo y viaje altos para tu perfil. En el Dubai World Trade Centre; la página dice que las entradas salen a la venta pronto.",
+     "lugar": "Dubái, Emiratos Árabes Unidos",
+     "costo": "US$894 afiliados o US$1.262 empresas y agencias, en oferta; venta todavía no abierta"
+    },
+    {
+     "titulo": "Por confirmar · Lat Creators Summit 2027 (México): el sitio indica 15 y 16 de abril",
+     "fuentes": [
+      {
+       "nombre": "Lat Creators Summit",
+       "url": "https://creatorssummit.mx/",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Creadores y alianzas con marcas. Un resultado anterior del buscador mostraba 28 y 29 de enero, así que la fecha pudo haber cambiado. Sede: por confirmar.",
+     "lugar": "México, ciudad por confirmar",
+     "costo": "Acceso gratuito; pase PRO con precio por confirmar"
+    },
+    {
+     "titulo": "Online · The $27 Offer Summit: 20 al 22 de abril de 2027",
+     "fuentes": [
+      {
+       "nombre": "Destini Copp",
+       "url": "https://www.destinicopp.com/blog/virtual-summits-accepting-speaker-applications-2027",
+       "fecha": "verificado el 27 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Trata de productos de bajo costo creados con IA y vendidos con tráfico pago, algo aplicable a tus infoproductos para mayores de 45. En inglés.",
+     "lugar": "Online",
+     "costo": "Por confirmar"
     }
    ]
   }
