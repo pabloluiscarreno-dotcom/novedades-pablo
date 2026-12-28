@@ -1,0 +1,239 @@
+{
+ "actualizado": "2026-12-28",
+ "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
+ "nota": "Selección del 28 de diciembre de 2026: 17 noticias (salud 4, trabajo 6, tecnologia 3, familia 4). Mezcla aproximada: 7 de medios argentinos y 10 del resto del mundo (EE.UU., España, Chile y una nota sobre China). Abrieron: Infobae, La Nación, El Cronista, iProfesional, 65YMÁS, elDiario.es, La Tercera, Which?, MoneySavingExpert, Pensions Age, Medical News Today, Healthline, Age UK, Next Avenue, OMS, Medical Xpress, KOTA TV, WLRN, El Liberal, Cadena 3 y Yahoo. ANSES, PAMI y Kiplinger abrieron sin mostrar noticias fechadas útiles; AARP (403) y Clarín no abrieron. El resto de la lista no se intentó. Algunas notas son anteriores al 24/12 y entran porque no habían salido. Varias cifras vienen de encuestas de empresas; las ideas de producto son sugerencias.",
+ "secciones": [
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "titulo": "Salud física y mental",
+   "noticias": [
+    {
+     "titulo": "Con osteoporosis conviene entrenar fuerza, no quedarse quieto",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/salud/2026/12/28/como-entrenar-con-osteoporosis-sin-dejar-de-fortalecer-los-huesos/",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "la nota cita el ensayo LIFTMOR: con pesas supervisadas la densidad ósea lumbar subió 2,9% y con gimnasia suave en casa bajó 1,2%. Recomienda consultar a un profesional y evitar giros rápidos o espalda redondeada al levantar peso.",
+     "idea": "una guía «Fuerza sin miedo después de los 50», con cuándo pedir supervisión."
+    },
+    {
+     "titulo": "Moverse poco y dormir entrecortado se asocia con casi el doble de riesgo de demencia",
+     "fuentes": [
+      {
+       "nombre": "Medical Xpress",
+       "url": "https://medicalxpress.com/news/2026-12-older-adults-poorly-dementia.html",
+       "fecha": "7 de diciembre de 2026"
+      }
+     ],
+     "porque": "estudio en JAMA Network Open con 3.973 mayores británicos seguidos con pulsera durante una mediana de 12 años. En quienes tenían buen ritmo diario y actividad, dormir mal no pareció subir el riesgo. Es una asociación: no prueba que cambiar hábitos lo evite. Es anterior a la última edición y no había salido.",
+     "idea": "un registro de una semana: cuánto me moví, cuándo me acosté y cómo dormí."
+    },
+    {
+     "titulo": "Huevo y soja: un estudio chino liga la lecitina con mejor cognición después de los 60",
+     "fuentes": [
+      {
+       "nombre": "Medical News Today",
+       "url": "https://www.medicalnewstoday.com/articles/lecithin-from-eggs-soybeans-may-help-protect-aging-brain-health",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "casi 2.000 mayores: quienes comían más lecitina puntuaron mejor y tenían menos deterioro leve. Se midió con un cuestionario de dieta y un experto aclara que no demuestra causa y efecto.",
+     "idea": "un «¿Alimento o suplemento?» que explique qué se sabe y qué no, antes de gastar en pastillas para la memoria."
+    },
+    {
+     "titulo": "Dolor lumbar: seguir en movimiento y trabajar la cabeza ayuda cuando se vuelve crónico",
+     "fuentes": [
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/salud/dolor-de-espalda-por-que-afecta-a-mas-de-600-millones-de-personas-como-tratarlo-y-que-papel-juega-el-nid27122026/",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "traducción de una nota del New York Times: 619 millones de personas lo padecen y la proyección es 843 millones para 2050. Recomienda ejercicio, equipo médico especializado y apoyo psicológico para el dolor. No es un dato específico de mayores.",
+     "idea": "una serie corta «Mi espalda a los 60»: rutina suave y diario del dolor para llevar a la consulta."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo y dinero",
+   "titulo": "Trabajo, ingresos y jubilación",
+   "noticias": [
+    {
+     "titulo": "España: más de un tercio de los trabajadores de 55 a 65 sufrió discriminación por edad",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/comite-expertos/talento-senior/casi-tercio-trabajadores-asegura-haber-sufrido-edadismo-laboral_88756_102.html",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "análisis de InfoJobs: 36% en esa franja (28% en el total y 48% entre los más jóvenes) en dos años. El 61% de las empresas dice haber contratado mayores de 50. Los mayores de 45 concentran el 74,6% del paro de larga duración (SEPE, 2025).",
+     "idea": "un taller «Cómo contar tu experiencia sin que te descarten por la fecha de nacimiento»."
+    },
+    {
+     "titulo": "EE.UU.: la mitad de los mayores de 50 piensa seguir cobrando un sueldo ya jubilado",
+     "fuentes": [
+      {
+       "nombre": "KOTA TV",
+       "url": "https://www.kotatv.com/2026/12/27/survey-finds-more-americans-expect-keep-working-during-retirement/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "encuesta de My Guide to Retirement a 1.000 adultos: 49% espera seguir trabajando, 81% lo ve cada vez más como necesidad y 27% siguió consejos de retiro en redes que le hicieron perder plata o empeorar sus finanzas. Muestra chica, de un sitio del rubro.",
+     "idea": "un test «¿Quiero o necesito seguir trabajando?» y una lista para chequear consejos de YouTube y Facebook."
+    },
+    {
+     "titulo": "China: jubilarse más tarde dispara la ansiedad de la clase media",
+     "fuentes": [
+      {
+       "nombre": "elDiario.es",
+       "url": "https://www.eldiario.es/economia/reforma-pensiones-prolonga-63-anos-edad-jubilacion-china-dispara-ansiedad-clase-media_1_13756307.html",
+       "fecha": "25 de diciembre de 2026"
+      }
+     ],
+     "porque": "la reforma lleva gradualmente la edad hasta 63 (hombres) y 55 a 58 (mujeres) para 2040 y sube los aportes mínimos de 15 a 20 años desde 2030. Choca con la dificultad de conservar el empleo a partir de cierta edad.",
+     "idea": "un video comparado «A qué edad se jubilan en otros países, y qué pasa si nadie te contrata antes»."
+    },
+    {
+     "titulo": "España: desde enero la jubilación ordinaria pasa a los 67 años",
+     "fuentes": [
+      {
+       "nombre": "elDiario.es",
+       "url": "https://www.eldiario.es/economia/edad-jubilacion-llega-67-anos-novedades-pensiones-2027_1_13756161.html",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "se puede seguir a los 65 con 38 años y 6 meses aportados; para cobrar el 100% harán falta 37 años. Las pensiones suben 3,5% y las mínimas entre 8,8% y 14,2%.",
+     "idea": "una pieza para audiencia en España o con aportes allá: «Qué cambia para vos en 2027»."
+    },
+    {
+     "titulo": "Chile: el fondo más conservador pierde afiliados tras caídas fuertes",
+     "fuentes": [
+      {
+       "nombre": "La Tercera",
+       "url": "https://www.latercera.com/pulso/noticia/fondo-e-vive-su-momento-menos-popular-registra-la-menor-cantidad-de-afiliados-en-ocho-anos/",
+       "fecha": "26 de diciembre de 2026"
+      }
+     ],
+     "porque": "el fondo E llegó a su menor cantidad de afiliados en ocho años y acumulaba a noviembre una baja real de 8,3%. Muestra que «conservador» no significa sin riesgo para quien está por jubilarse.",
+     "idea": "una explicación simple: «Mi ahorro para el retiro también puede bajar: qué mirar cerca de la edad»."
+    },
+    {
+     "titulo": "Reinventarse después de los 50: tres pasos de un especialista argentino",
+     "fuentes": [
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/economia/despues-de-los-50-por-que-la-carrera-profesional-todavia-puede-tener-mucho-camino-por-delante-nid21122026/",
+       "fecha": "21 de diciembre de 2026"
+      }
+     ],
+     "porque": "Andrés Hatum propone separar la identidad del último cargo, armar equipos con gente más joven y probar en concreto (un curso, una mentoría, una consultoría). Es opinión de experto, sin datos.",
+     "idea": "un cuaderno de trabajo «Mi segunda carrera en 30 días» para Nido vacío."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "titulo": "Tecnología, IA y seguridad",
+   "noticias": [
+    {
+     "titulo": "España: las grandes empresas ya deben ofrecer atención por una persona, no solo un robot",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/economia/consumo/llega-ley-atencion-cliente-empresas-ya-no-se-pueden-negar-te-atienda-persona_88775_102.html",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "vence hoy el plazo de adaptación de la Ley 10/2025: opción de hablar con una persona en el menú y 95% de las llamadas atendidas en menos de tres minutos en promedio. Alcanza a servicios básicos y grandes empresas.",
+     "idea": "un debate con la audiencia: «¿Deberíamos tener este derecho en Argentina?», con experiencias propias."
+    },
+    {
+     "titulo": "Córdoba: detenidos por engañar a un jubilado con una falsa promoción de combustible en Facebook",
+     "fuentes": [
+      {
+       "nombre": "El Liberal",
+       "url": "https://www.elliberal.com.ar/nota/99991/2026/12/seis-detenidos-en-total-por-la-estafa-virtual-de-8-millones-a-un-jubilado-santiagueno",
+       "fecha": "4 de diciembre de 2026"
+      }
+     ],
+     "porque": "un santiagueño de 71 años perdió unos $8 millones: tras ver el aviso lo llamaron, entregó claves y le sacaron un préstamo. Hay seis detenidos, cinco en allanamientos en Córdoba. Es anterior a la última edición y no había salido.",
+     "idea": "una placa «Ninguna promoción necesita tu clave» con el recorrido de la estafa paso a paso."
+    },
+    {
+     "titulo": "EE.UU.: las estafas a mayores subieron 59% y la cripto es la principal vía de pago",
+     "fuentes": [
+      {
+       "nombre": "WLRN",
+       "url": "https://www.wlrn.org/law-justice/2026-12-10/ai-driven-scams-ripped-off-seniors-from-more-than-7-billion-last-year-says-sen-rick-scott",
+       "fecha": "10 de diciembre de 2026"
+      }
+     ],
+     "porque": "informe del Comité de Envejecimiento del Senado con datos del FBI de 2025: US$7.700 millones perdidos, US$38.500 en promedio por víctima y US$4.350 millones enviados en criptomonedas.",
+     "idea": "un «freno de mano familiar»: antes de transferir o comprar cripto, llamar a una persona de confianza."
+    }
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": "Familia y vida",
+   "titulo": "Familia, pareja y vínculos",
+   "noticias": [
+    {
+     "titulo": "Si a un hijo adulto lo despiden antes de las fiestas: escuchar antes de resolver",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Lifestyle (Kiplinger)",
+       "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/adult-child-laid-off-holidays-152532941.html",
+       "fecha": "22 de diciembre de 2026"
+      }
+     ],
+     "porque": "terapeutas sugieren validar, no dar consejos sin permiso y cuidar la ayuda económica para no comprometer la propia jubilación. Cita que 41% de millennials y 50% de la generación Z recibieron plata de sus padres en dos años (LendingTree).",
+     "idea": "un guion «Qué decir y qué no» y una planilla de cuánto puedo ayudar sin quedarme sin nada."
+    },
+    {
+     "titulo": "Serrat, a los 83: contra los diminutivos y el maltrato a los mayores",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/generacion-silver/2026/12/28/joan-manuel-serrat-83-los-mayores-no-son-gilipollas-no-son-necesariamente-tontos-me-mosquea-el-maltrato-que-les-dan/",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "criticó que se los trate de «abuelito» con desprecio y que se los aparte del trabajo, y propuso un pacto entre generaciones.",
+     "idea": "una campaña participativa «No me digas abuelito», con frases que los seguidores ya no quieren oír."
+    },
+    {
+     "titulo": "Sexo después de los 60: el tabú afloja, pero aparece la presión por rendir como joven",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/generacion-silver/2026/12/27/que-tabues-siguen-pesando-sobre-la-sexualidad-a-una-edad-avanzada/",
+       "fecha": "27 de diciembre de 2026"
+      }
+     ],
+     "porque": "la nota repasa estudios con hombres de 65 a 84 años y mujeres de 60 o más: la mayoría de ellas sigue sexualmente activa, pero faltan espacios para hablarlo y pesan los prejuicios por edad.",
+     "idea": "un contenido de pareja para la etapa del nido vacío: cómo conversar de intimidad sin exigencias."
+    },
+    {
+     "titulo": "Quién cuida al que cuida: cómo repartir la carga en las fiestas",
+     "fuentes": [
+      {
+       "nombre": "Cadena 3",
+       "url": "https://www.cadena3.com/noticia/buen-dia-argentina/quien-cuida-a-los-que-cuidan-como-aliviar-la-sobrecarga-durante-las-fiestas-de-fin-de-ano_623225",
+       "fecha": "19 de diciembre de 2026"
+      }
+     ],
+     "porque": "la psicóloga Débora Pedace pide repartir tareas, ofrecer ayuda concreta sin esperar el pedido, reconocer al cuidador y adaptar horarios y ruidos. Es anterior a la última edición y no había salido.",
+     "idea": "una tabla imprimible de turnos entre hermanos, útil también para Año Nuevo."
+    }
+   ]
+  }
+ ]
+}
