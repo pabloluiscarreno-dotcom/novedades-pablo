@@ -99,7 +99,7 @@ const hoyLocal=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.get
 const $=id=>document.getElementById(id);
 const tabsEl=$('tabs'),panel=$('panel'),sel=$('dia'),bar=document.querySelector('.tabs-bar');
 let secs=[],fechas=[],actual='';
-const card=n=>`<article><h3>${esc(n.titulo)}</h3><p class="src">${(n.fuentes||[]).map(f=>`<span><a href="${safe(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a> · ${esc(f.fecha)}</span>`).join('')}</p>${n.lugar||n.costo?`<p class="dato">${n.lugar?`<span><b>Localidad:</b> ${esc(n.lugar)}</span>`:''}${n.costo?`<span><b>Costo:</b> ${esc(n.costo)}</span>`:''}</p>`:''}<p class="why"><b>Por qué te importa:</b> ${esc(n.porque)}</p></article>`;
+const card=n=>`<article><h3>${esc(n.titulo)}</h3><p class="src">${(n.fuentes||[]).map(f=>`<span><a href="${safe(f.url)}" target="_blank" rel="noopener">${esc(f.nombre)}</a> · ${esc(f.fecha)}</span>`).join('')}</p>${n.eje||n.lugar||n.costo?`<p class="dato">${n.eje?`<span><b>Tema:</b> ${esc(n.eje)}</span>`:''}${n.lugar?`<span><b>Localidad:</b> ${esc(n.lugar)}</span>`:''}${n.costo?`<span><b>Costo:</b> ${esc(n.costo)}</span>`:''}</p>`:''}<p class="why"><b>Por qué te importa:</b> ${esc(n.porque)}</p></article>`;
 const show=(id,focus)=>{
  const s=secs.find(x=>x.id===id)||secs[0];if(!s)return;
  for(const b of tabsEl.querySelectorAll('.tab')){const on=b.dataset.id===s.id;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()}
