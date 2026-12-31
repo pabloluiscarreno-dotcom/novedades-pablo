@@ -1,0 +1,1183 @@
+{
+ "actualizado": "2026-12-31",
+ "temas": "inteligencia artificial, publicidad digital (Meta y Google Ads), SEO y WordPress, posicionamiento en IA, SEO local, monotributo y dólar, marketing digital e infoproductos, redes sociales, fintech, eventos y cobertura mundial",
+ "nota": "Edición del jueves 31 de diciembre de 2026, con 76 noticias y 18 fichas de eventos en 9 secciones (ia 6, publicidad 7, seo 12, argentina 8, marketing 10, infoproductos 16, redes 8, fintech 9, eventos 18). Ventana: 48 horas (del 29 al 31); infoproductos quedó dentro de ese plazo. Excepción: el recordatorio de recategorización del monotributo es del 3 de diciembre. Algunos hechos son de unos días o semanas antes de la nota que los cuenta. «Leído por titular» o «por resumen» indica que no abrí la nota original; varias de las demás las leí por el listado de la fuente. Las de Behind Fintech salen de un boletín sin link por noticia. No encontré cambios de SEO local en 48 horas: lo local es la conexión de Gemini con el Perfil de Empresa. Tampoco encontré nada nuevo de Córdoba ni de WhatsApp. Mezcla aproximada: unas 10 noticias sobre Argentina y el resto del mundo (EE.UU., Europa, Brasil, Corea, India, Singapur, Nigeria, Ecuador y otros). Eventos: copiados de la edición del 30, sin eventos terminados ni precios vencidos; no los reverifiqué (toca los lunes). El precio de FIRE Sessions Bogotá sube mañana, 1° de enero. Fuentes adicionales: The Next Web, The Decoder, CNBC, Unite AI, Net Influencer, Behind Fintech, CVE.now, TLDR Daily News, iProUP y AI News. Fuentes directas que abrieron: Hotmart (ES y PT), Kajabi, Teachable, Thinkific, ClickBank, Eduzz, Stan Store, Shopify (Changelog, News y Blog), Smart Passive Income, Tubefilter, Beehiiv, Circle, Podia, Systeme.io, eLearning Industry, Learning Revolution, HubSpot, Content Marketing Institute, Practical Ecommerce, Meta Newsroom, Meta for Business (tras redirección), Search Engine Roundtable, Search Engine Journal, PPC Land, WordPress.org, OpenAI, Anthropic, Meta AI, TechCrunch (IA y fintech), Social Media Today, Instagram, YouTube, TikTok, Marketing Dive, argentina.gob.ar/arca, BCRA, Ámbito, iProfesional, Cronista, Infobae, Stripe y Wise (varias sin nada nuevo en la ventana o sin fechas visibles). Google Ads, IA y Maps de Google y Search Central se leyeron por RSS o feed, Creator Economy además por su feed y creators.instagram.com por /blog. Abrieron sin contenido útil: Gumroad, ayuda y Discovery de Skool, ayuda de Kiwify, Ecommerce Fuel, Comunidad de Mi Negocio y arca.gob.ar. No abrieron: The Verge (creators, IA y RSS, bloqueadas), GoHighLevel (403 en blog y 404 en RSS) y Mercado Pago newsroom (403 en dos URL). The Verge, GoHighLevel, Search Engine Land, Gumroad, Skool, Kiwify, Mercado Pago, Payoneer, PayPal y Revolut los busqué con el buscador, sin encontrar nada fechado en la ventana que sumar. No intenté las fuentes de eventos, que se abren solo los lunes.",
+ "secciones": [
+  {
+   "id": "ia",
+   "nombre": "IA",
+   "titulo": "Inteligencia artificial",
+   "noticias": [
+    {
+     "titulo": "Claude Opus 5.6 obliga a guardar los pedidos 30 días y hay empresas molestas porque contaban con retención cero",
+     "fuentes": [
+      {
+       "nombre": "The Next Web",
+       "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Aplica a clientes de API y nubes, no a los planes Free, Pro, Max y Ultra. Si le prometiste a un cliente que sus datos no se guardan, revisá qué modelo usás."
+    },
+    {
+     "titulo": "Según el New York Times, SpaceX usó modelos de Anthropic para entrenar a Grok y Anthropic le cortó el acceso",
+     "fuentes": [
+      {
+       "nombre": "The Decoder",
+       "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Entrenar un modelo competidor con las respuestas de otro va contra las condiciones de uso. Es una versión periodística basada en fuentes internas."
+    },
+    {
+     "titulo": "Anthropic dice que borra los datos de una prueba antifraude en Claude Desktop que generó quejas de privacidad",
+     "fuentes": [
+      {
+       "nombre": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "La prueba alcanzó a menos del 10% de las cuentas Free, Pro, Max y Ultra entre el 15 y el 27. La empresa afirma que no leyó chats ni documentos."
+    },
+    {
+     "titulo": "Corea del Sur aprueba un plan para crear una empresa privada de IA de frontera con 4,6 billones de wones públicos en 2027",
+     "fuentes": [
+      {
+       "nombre": "Unite AI",
+       "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las postulaciones van del 31 de diciembre al 30 de marzo. Muestra que los países quieren modelos propios."
+    },
+    {
+     "titulo": "La italiana Translated compra 7.400 millones de palabras de traducciones humanas para entrenar su IA",
+     "fuentes": [
+      {
+       "nombre": "The Next Web",
+       "url": "https://thenextweb.com/news/translated-taus-ai-translation-data",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Los datos propios y bien hechos tienen precio. Si traducís tus infoproductos para EE.UU., mirá Lara como una opción más."
+    },
+    {
+     "titulo": "Peter Yang publica /wrapped, una habilidad gratuita que repasa tu año con IA a partir de tus chats",
+     "fuentes": [
+      {
+       "nombre": "Creator Economy",
+       "url": "https://creatoreconomy.so/p/use-my-free-wrapped-skill-to-review-your-year-and-plan",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve para detectar en qué gastaste el tiempo y planear 2027. Antes de usarla, pensá qué chats tienen datos de clientes."
+    }
+   ]
+  },
+  {
+   "id": "publicidad",
+   "nombre": "Publicidad",
+   "titulo": "Publicidad digital",
+   "noticias": [
+    {
+     "titulo": "Google Ads va a pausar las cuentas que publiquen contenido restringido sin la certificación que corresponde, desde enero",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-pause-without-cert-42879.html",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Borrar o editar el aviso no levanta la pausa: hay que certificarse. Revisá los rubros de tus clientes antes de que empiece."
+    },
+    {
+     "titulo": "Aparece en Google Ads la conversión «llamadas calificadas por IA», que analiza la grabación para detectar intención",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-ai-qualified-call-leads-42870.html",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para clientes que venden por teléfono permite optimizar por llamadas buenas. Exige grabar las llamadas, así que avisá y cumplí la ley."
+    },
+    {
+     "titulo": "Google Ads suma la puja automática a nivel de grupo de anuncios",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-ads-automated-bidding-ad-group-level-42874.html",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es un control más fino dentro de una campaña. Probalo en una sola antes de cambiar todas."
+    },
+    {
+     "titulo": "Google permite poner un logo por campaña en Shopping estándar, por ahora solo en la ayuda de EE.UU. y Canadá",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/amazon-sent-out-845m-in-prime-refunds-only-237m-had-been-accepted/",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "Recomienda 1200 x 1200 píxeles. Google no anunció fecha de lanzamiento (dato dentro del resumen diario del medio)."
+    },
+    {
+     "titulo": "Meta suma una opción para guardar 90 días datos cifrados del cliente en una cookie y reconocerlo cuando vuelve",
+     "fuentes": [
+      {
+       "nombre": "Practical Ecommerce",
+       "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-30-2026",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Puede mejorar la medición de conversiones. Requiere la API de Conversiones, hay que activarla y no está en la Unión Europea."
+    },
+    {
+     "titulo": "Conectar una IA a las cuentas publicitarias es gratis, pero cada consulta gasta tokens: una puede salir de US$0,14 a US$1,15",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/connecting-ai-to-ad-accounts-is-free-the-meter-starts-after-that/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si vas a auditar cuentas con agentes, calculá el costo por cliente. Los números salen de una empresa que vende una alternativa."
+    },
+    {
+     "titulo": "Redes de anuncios en apps para 2027: AppLovin con unos US$20.000 millones y AdMob con US$8.000 a 10.000 millones, según un ranking",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/twelve-ad-networks-want-into-the-app-five-get-in-on-day-one/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Útil si algún cliente monetiza una app. Son estimaciones de un consultor y uno de sus auspiciantes figura en la lista."
+    }
+   ]
+  },
+  {
+   "id": "seo",
+   "nombre": "SEO",
+   "titulo": "SEO y sitios web",
+   "noticias": [
+    {
+     "titulo": "SEO local: Gemini puede conectarse a Google Ads y también al Perfil de Empresa de Google y Analytics",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/gemini-connect-to-google-ads-42864.html",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Permite consultar datos de un cliente desde el chat. La conexión es opcional y pide consentimiento: acordalo antes con cada cliente."
+    },
+    {
+     "titulo": "Posicionamiento en IA: en ChatGPT el nombre de tu empresa se puede cambiar una vez cada 60 días",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si reclamás el perfil de un cliente en ChatGPT Business Hub, cargá bien el nombre desde el principio."
+    },
+    {
+     "titulo": "Posicionamiento en IA y SEO: Hotmart suma a sus 14 consejos cómo prepararse para AI Overviews, AI Mode y ChatGPT",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/es/blog/consejos-seo",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Trae una lista de control para publicar, útil para tus páginas de venta y las de afiliados."
+    },
+    {
+     "titulo": "Un comercio pasó de 352.000 páginas en Google a una sola y calcula US$1,3 millones de ventas perdidas",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/google-listed-352-000-of-a-shops-pages-now-it-lists-one/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Tenía 536.000 fichas y vendía cerca del 1% del catálogo, con textos de IA en unas 200.000. No publiques páginas en masa en sitios de clientes."
+    },
+    {
+     "titulo": "Un blog de finanzas con años de trayectoria perdió 86% de los clics de Google y su autor lo atribuye a AI Overviews",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/after-534-posts-a-finance-blog-loses-86-of-its-google-clicks/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Conserva más de 34.000 suscriptores por correo. Armá una lista propia y no dependas solo del buscador."
+    },
+    {
+     "titulo": "Volver a un dominio anterior después de un año no viola reglas, pero Mueller advierte que la mudanza tiene riesgo",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Roundtable",
+       "url": "https://www.seroundtable.com/google-reverting-site-move-42862.html",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si migrás un sitio, mové todas las versiones, conservá el dominio viejo con redirecciones y no cambies por impulso."
+    },
+    {
+     "titulo": "Google Search Central repasa 2026: reportes de IA generativa en Search Console, guía de optimización y 14 eventos, uno en Buenos Aires",
+     "fuentes": [
+      {
+       "nombre": "Google Search Central",
+       "url": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve de índice para ponerte al día. Activá los reportes de IA en Search Console y sumalos a los informes de clientes."
+    },
+    {
+     "titulo": "WordPress: WS Form LITE corrige una falla XSS grave que no pide iniciar sesión (actualizar a 1.12.28)",
+     "fuentes": [
+      {
+       "nombre": "CVE.now",
+       "url": "https://cve.now/CVE-2026-159882",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si algún sitio usa ese formulario, actualizalo hoy."
+    },
+    {
+     "titulo": "WordPress: Yatra, plugin de viajes, corrige una falla CSRF de gravedad alta en la 3.3.7",
+     "fuentes": [
+      {
+       "nombre": "TLDR Daily News",
+       "url": "https://tldrdailynews.com/news/security/security/patchstack-discloses-high-severity-csrf-flaw-in-wordpress-yatra-plugin-kxnmsa3r6i",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Puntaje 8,8 sobre 10 y requiere que alguien haga clic en un enlace malicioso. Actualizá en clientes de turismo."
+    },
+    {
+     "titulo": "WordPress: MainWP, para administrar muchos sitios, corrige un XSS almacenado en la 6.5.5",
+     "fuentes": [
+      {
+       "nombre": "CVE.now",
+       "url": "https://cve.now/CVE-2026-159961",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si gestionás los sitios de clientes desde MainWP, es prioridad: es el panel que controla a todos."
+    },
+    {
+     "titulo": "WordPress: Checkout Fields for Blocks, de WP Desk, corrige un XSS almacenado en la 1.4.4",
+     "fuentes": [
+      {
+       "nombre": "CVE.now",
+       "url": "https://cve.now/CVE-2026-159948",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Pide un usuario con pocos permisos. Actualizá en tiendas que personalizan el pago."
+    },
+    {
+     "titulo": "WordPress: Flexible Subscriptions corrige una falta de control de permisos en la 1.8.16",
+     "fuentes": [
+      {
+       "nombre": "TLDR Daily News",
+       "url": "https://tldrdailynews.com/news/technology/technology/patchstack-discloses-medium-severity-broken-access-control-flaw-in-wp-desk-flexible-subscriptions-plugin-9kxlx-cdu7",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Gravedad media. Importa si cobrás membresías o suscripciones con ese plugin."
+    }
+   ]
+  },
+  {
+   "id": "argentina",
+   "nombre": "Monotributo y dólar",
+   "titulo": "Monotributo y dólar",
+   "noticias": [
+    {
+     "titulo": "Dólar del jueves 31: oficial $1.655 en Banco Nación, blue $1.715, MEP $1.658,52 y tarjeta $2.151,50",
+     "fuentes": [
+      {
+       "nombre": "El Cronista",
+       "url": "https://www.cronista.com/finanzas-mercados/dolar-oficial-hoy-a-cuanto-cotiza-en-los-bancos-de-la-city-este-jueves-31-de-diciembre/",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es la referencia para facturar y cobrar al cierre del año. Los valores pueden cambiar durante el día."
+    },
+    {
+     "titulo": "En noviembre los argentinos compraron en neto US$3.666 millones en billetes, el nivel más alto desde las elecciones de 2025",
+     "fuentes": [
+      {
+       "nombre": "iProfesional",
+       "url": "https://www.iprofesional.com/finanzas/473831-compra-dolares-salto-feroz-alerta-ahorristas-diciembre-2026",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sumando turismo, servicios y giros llega a US$4.618 millones. Anticipa más tensión cambiaria en un año electoral."
+    },
+    {
+     "titulo": "El BCRA cerró 2026 con compras netas por US$17.148 millones y reservas de US$50.359 millones",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/finanzas/el-bcra-compro-us17148-millones-2026-la-segunda-mayor-cifra-23-anos-cuanto-crecieron-las-reservas-n6361206",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es la segunda mayor compra anual desde 2003 y el mayorista subió cerca de 12% en el año."
+    },
+    {
+     "titulo": "Objetivos del BCRA para 2027: seguir con el control de agregados monetarios, más interoperabilidad de transferencias y menos fraude en pagos",
+     "fuentes": [
+      {
+       "nombre": "BCRA",
+       "url": "https://www.bcra.gob.ar/noticias/objetivos-y-planes-2027/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Es la hoja de ruta oficial para planificar. La página no habla de bandas numéricas ni de cripto."
+    },
+    {
+     "titulo": "Enero de 2027: la luz baja 3,26% y el gas sube 2,13% de tarifa; con subsidio, el descuento en electricidad cae de 75% a 73%",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/31/se-definieron-los-aumentos-de-gas-y-luz-que-pasara-con-las-boletas-en-enero-2027-tras-los-cambios-en-los-subsidios/",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ajustá el presupuesto de gastos fijos de la oficina o de tu casa."
+    },
+    {
+     "titulo": "La mora de las familias bajó por cuarto mes: 11,1% en noviembre, pero 16,8% contando la cartera dada de baja",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/economia/2026/12/31/la-mora-de-las-familias-cayo-por-cuarto-mes-consecutivo-el-impacto-del-credito-y-el-factor-contable-que-potencia-la-baja/",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "El crédito al consumo sigue frágil: pensá cuotas y precios de tus ofertas con eso en mente. Noviembre es una estimación."
+    },
+    {
+     "titulo": "CABA posterga hasta el 30 de junio de 2027 la obligación de mostrar Ingresos Brutos en los comprobantes a consumidor final",
+     "fuentes": [
+      {
+       "nombre": "Ámbito",
+       "url": "https://www.ambito.com/novedades-fiscales/caba-prorrogo-nuevamente-la-puesta-marcha-la-transparencia-fiscal-ingresos-brutos-n6361265",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si facturás o asesorás comercios en la Ciudad, hay más tiempo para adaptar el sistema."
+    },
+    {
+     "titulo": "Monotributo: la recategorización de febrero vence el 5, con topes nuevos que se conocerán en enero",
+     "fuentes": [
+      {
+       "nombre": "El Cronista",
+       "url": "https://www.cronista.com/economia-politica/monotributo-2027-llega-una-nueva-recategorizacion-y-arca-mirara-5-datos-para-definirla/",
+       "fecha": "3 de diciembre de 2026"
+      }
+     ],
+     "porque": "Juntá la facturación de 2026 desde ahora. La nota es del 3 de diciembre y la sumo como recordatorio, fuera de la ventana."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "titulo": "Marketing digital en el mundo",
+   "noticias": [
+    {
+     "titulo": "Snap acuerda pagar US$337,4 millones a 38 estados de EE.UU. y limitar a 90 minutos diarios los videos para adolescentes",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/snap-agrees-to-pay-337m-and-cap-teen-feeds-at-90-minutes-chat-stays-open/",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "El chat queda afuera del límite y falta aprobación judicial. Marca el rumbo de las reglas para las redes."
+    },
+    {
+     "titulo": "Amazon emitió US$845 millones en reintegros de Prime y solo se cobraron US$237 millones",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/amazon-sent-out-845m-in-prime-refunds-only-237m-had-been-accepted/",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "Surge del acuerdo con la FTC por las suscripciones. Si vendés membresías, que darse de baja sea claro y fácil."
+    },
+    {
+     "titulo": "Ecuador prohíbe usar datos del cerebro para marketing directo y pide justificación para publicidad con datos de salud",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/ecuador-puts-brain-data-off-limits-to-direct-marketing/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Alcanza a apps de bienestar y empresas extranjeras con usuarios allí. Ojo si segmentás por salud a mayores de 45."
+    },
+    {
+     "titulo": "Operación de Interpol en 48 jurisdicciones: US$142 millones incautados y Meta dio de baja 11.000 cuentas publicitarias",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/interpol-fraud-sweep-seizes-142m-a-third-of-last-years-haul/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "El informe es del 21 y lo recogió PPC Land el 30. Cuidá tus cuentas y desconfiá de cambios de CBU por correo."
+    },
+    {
+     "titulo": "Corea del Sur habilita a sus empleados públicos a cortar llamadas de agentes de IA",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/whos-calling-please-south-koreas-public-staff-may-hang-up-on-ai-agents/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si automatizás llamadas, avisá que es una IA y ofrecé hablar con una persona."
+    },
+    {
+     "titulo": "10 tendencias de marketing para 2027: en EE.UU. el 68% de las búsquedas en Google ya termina sin clic",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Pesan más la prueba real, el contenido humano y medir ventas. Buen material para una propuesta anual."
+    },
+    {
+     "titulo": "Hotmart Brasil: en Meta, el presupuesto diario puede gastarse hasta 75% de más en un día y desde 2026 se suman impuestos",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/pt-br/blog/como-anunciar-no-facebook",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "El tope semanal sigue siendo siete veces el diario. Los impuestos que detalla son de Brasil."
+    },
+    {
+     "titulo": "Hotmart: qué es el brand equity, cómo medirlo y los modelos de Aaker y Keller (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/es/blog/que-es-brand-equity-ejemplos",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ayuda a explicarle a un cliente por qué la marca permite cobrar más."
+    },
+    {
+     "titulo": "Hotmart: marketing fuera de internet y cómo combinarlo con el online en siete pasos (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/es/blog/marketing-offline",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para clientes locales, o para llegar a un público mayor que no pasa todo el día en redes."
+    },
+    {
+     "titulo": "KarpReilly invierte US$15 millones en Beauty Blitz, que vende en vivo por Whatnot y TikTok Shop",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/boxycharm-backer-karpreilly-invests-15m-usd-in-live-commerce-company-behind-beauty-blitz/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "La venta en vivo ya atrae capital: la belleza en TikTok LIVE sumó US$769,6 millones en un año."
+    }
+   ]
+  },
+  {
+   "id": "infoproductos",
+   "nombre": "Infoproductos",
+   "titulo": "Infoproductos en el mundo",
+   "noticias": [
+    {
+     "titulo": "¿Todavía conviene vender cursos? Sí, pero ahora se paga por criterio, devolución, comunidad y resultados",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/sell-courses-online/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sugiere un piloto pago de 10 a 25 personas antes de producir todo. Es el paso lógico para tu infoproducto."
+    },
+    {
+     "titulo": "Siete formas de monetizar un newsletter: la conversión mediana a pago es apenas 0,62%",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/monetize-your-email-newsletters/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Con 5.000 suscriptores, vender un curso de US$297 al 1% rinde mucho más que la suscripción."
+    },
+    {
+     "titulo": "Negocio de seminarios: entradas desde US$49 y una prueba chica se arma con US$180 a 650",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/how-to-start-your-own-seminar-business/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Un taller presencial es una buena forma de validar el tema con gente de 45 a 65."
+    },
+    {
+     "titulo": "Skool contra Thinkific: Skool Pro (US$99) sale más barato en ventas, Thinkific gana en certificados y estructura",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/skool-vs-thinkific/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Elegí según vendas comunidad o curso. Ojo con la comisión de 30% de Skool a los miembros que te trae."
+    },
+    {
+     "titulo": "Ocho generadores de voz con IA comparados: desde US$6 por mes y casi ningún plan gratis permite uso comercial",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/ai-voice-generators/",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve para locutar lecciones o anuncios. Verificá la licencia antes de publicar."
+    },
+    {
+     "titulo": "Uscreen suma coaching para creadores y afirma que con coach es 4 veces más probable duplicar suscriptores en seis meses",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/30/uscreen-creator-coaching-plans-daniel-kosmala/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acompañar además de dar la herramienta es un servicio que NIGOZ puede vender. La nota es patrocinada."
+    },
+    {
+     "titulo": "Corea del Sur: la industria de creadores supera los US$4.500 millones, pero caen las agencias de creadores",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/south-korea-creator-industry-tops-4-5b-usd-as-agency-sales-decline/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Crece 11% y el 60,7% de las empresas usa IA generativa. La intermediación sola se achica."
+    },
+    {
+     "titulo": "SHeCOMMERCE: un pódcast de nicho sobre comercio y mujeres superó las 250.000 descargas en un año",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/how-shecommerce-is-building-a-media-brand-around-the-conversations-women-in-commerce-were-missing/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Muestra cómo un nicho claro abre eventos y alianzas. No informa ingresos."
+    },
+    {
+     "titulo": "Hotmart: 12 ideas de negocio para madres que emprenden desde casa",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/es/blog/madre-emprendedora",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Ideas de ángulos y públicos para productos digitales."
+    },
+    {
+     "titulo": "Hotmart: benchmarking para analizar productos digitales sin copiar a la competencia",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/es/blog/que-es-benchmarking",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Hacelo antes de fijar precio y promesa de tu curso."
+    },
+    {
+     "titulo": "Hotmart: 16 emprendedoras de distintos países y la lección de cada una (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/es/blog/mujeres-emprendedoras",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Historias útiles para contenido y correos."
+    },
+    {
+     "titulo": "Hotmart Brasil: las cinco fases de un proyecto, con un lanzamiento de curso como ejemplo (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/pt-br/blog/etapas-de-um-projeto",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sirve de esqueleto para planificar tu lanzamiento."
+    },
+    {
+     "titulo": "Hotmart Brasil: 20 fórmulas para escribir títulos de venta (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/pt-br/blog/como-escrever-headlines",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Material para pruebas A/B en anuncios y páginas."
+    },
+    {
+     "titulo": "Hotmart Brasil: más de 50 frases de venta, del primer contacto a la posventa (leído por resumen)",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://hotmart.com/pt-br/blog/frases-para-vender",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Base para guiones de WhatsApp; adaptalas al tono rioplatense."
+    },
+    {
+     "titulo": "beehiiv: guía para armar una comunidad paga (leído por titular)",
+     "fuentes": [
+      {
+       "nombre": "beehiiv",
+       "url": "https://www.beehiiv.com/blog",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para pensar un ingreso recurrente después del curso."
+    },
+    {
+     "titulo": "Medir si una organización aprende: completar cursos no alcanza, hay que mirar conductas",
+     "fuentes": [
+      {
+       "nombre": "eLearning Industry",
+       "url": "https://elearningindustry.com/measuring-learning-culture-what-data-can-and-cannot-tell-you-about-whether-your-organization-learns",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si vendés capacitación a empresas, prometé cambios observables y no horas vistas."
+    }
+   ]
+  },
+  {
+   "id": "redes",
+   "nombre": "Redes",
+   "titulo": "Redes sociales y contenido",
+   "noticias": [
+    {
+     "titulo": "Florida demanda a YouTube y Google por cuentas de menores de 14 y pide hasta US$50.000 por infracción",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/florida-sues-youtube-for-up-to-50-000-per-underage-account-holder/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "La demanda es del 17 y Google niega las acusaciones. Más presión sobre la verificación de edad."
+    },
+    {
+     "titulo": "Demanda colectiva: de un Super Thanks de US$1,99 pagado en iPhone, el creador recibiría US$0,98",
+     "fuentes": [
+      {
+       "nombre": "PPC Land",
+       "url": "https://ppc.land/a-1-99-youtube-tip-on-an-iphone-pays-the-creator-98-cents-lawsuit-says/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Apple toma 30% antes del reparto. Si cobrás a tu comunidad, mandala a pagar por la web cuando se pueda."
+    },
+    {
+     "titulo": "El video de «El juego del calamar» de MrBeast, con 1.000 millones de vistas, dejó unos US$3,7 millones en YouTube",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/mrbeast-billion-view-squid-game-video-earned-3-7m-on-youtube/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Producirlo costó casi lo mismo. Los temas de finanzas y marketing rinden bastante más por cada mil vistas que el entretenimiento."
+    },
+    {
+     "titulo": "Mark Rober llevó el estilo YouTube a Netflix y pasó un mes enseñando a los editores",
+     "fuentes": [
+      {
+       "nombre": "Tubefilter",
+       "url": "https://www.tubefilter.com/2026/12/30/mark-rober-netflix-schooled-behind-the-scenes-editing-for-netflix/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "El arranque que funciona como tráiler ya es un estándar: usalo en tus videos."
+    },
+    {
+     "titulo": "Qué redes tienen más uso para 2027: YouTube, Facebook, Instagram y TikTok, lejos del resto",
+     "fuentes": [
+      {
+       "nombre": "Search Engine Journal",
+       "url": "https://www.searchenginejournal.com/social-media/the-top-10-social-media-sites-platforms/",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "Para tu público de 45 a 65, YouTube y Facebook siguen siendo apuestas fuertes. El índice mide uso de apps."
+    },
+    {
+     "titulo": "BookTok: más de 80 millones de publicaciones y unos 59 millones de libros vendidos en EE.UU. en 2024",
+     "fuentes": [
+      {
+       "nombre": "Learning Revolution",
+       "url": "https://www.learningrevolution.net/booktok-tiktok-for-authors/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Sugiere tres o cuatro videos cortos por semana y promocionar lo propio en uno de cada cuatro."
+    },
+    {
+     "titulo": "Singapur: un panel pide más control sobre la publicidad de influencers, incluidos testimonios y respaldos hechos con IA",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/singapore-consumer-panel-recommends-stronger-oversight-of-influencer-ads/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Son recomendaciones, no ley. Etiquetá siempre canjes, afiliados y regalos."
+    },
+    {
+     "titulo": "Nigeria baja la tarifa para aprobar anuncios digitales y exige aprobación previa también a los influencers",
+     "fuentes": [
+      {
+       "nombre": "Net Influencer",
+       "url": "https://www.netinfluencer.com/nigeria-revises-ad-vetting-fees-for-brands-and-influencers-report-says/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Cada país tiene su regla: revisala antes de una campaña con creadores en el exterior."
+    }
+   ]
+  },
+  {
+   "id": "fintech",
+   "nombre": "Fintech",
+   "titulo": "Fintech y pagos",
+   "noticias": [
+    {
+     "titulo": "El BCRA crea un registro digital de cupones de tarjeta para que los comercios negocien con quién adelantar el cobro",
+     "fuentes": [
+      {
+       "nombre": "BCRA",
+       "url": "https://www.bcra.gob.ar/noticias/el-bcra-crea-un-registro-digital-de-cupones-de-tarjetas-de-credito-que-mejorara-el-financiamiento-de-los-comercios/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las procesadoras deberán separar el costo de cobrar del costo de adelantar. Hay hasta seis meses para implementarlo."
+    },
+    {
+     "titulo": "La CNV investigará el hackeo a Ripio; la empresa dice que no hubo pérdida de fondos",
+     "fuentes": [
+      {
+       "nombre": "iProUP",
+       "url": "https://www.iproup.com/economia-digital/74374-cnv-investigara-a-ripio-por-hackeo-que-preocupa-a-ahorristas",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "No dejes en una sola plataforma plata que necesitás para operar (leído por titular y resumen del buscador)."
+    },
+    {
+     "titulo": "Corea del Sur probará desde 2027 pagos hechos por agentes de IA, empezando por transferencias propias y montos limitados",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-31-december",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Marca cómo se van a habilitar las compras hechas por agentes: de a poco y con topes."
+    },
+    {
+     "titulo": "Corea del Sur frena la compra de Dunamu (Upbit) por Naver Financial, de US$11.300 millones",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-31-december",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "El regulador teme concentración, incluso en futuras stablecoins en wones."
+    },
+    {
+     "titulo": "Nueva York adapta sus reglas de stablecoins a la ley GENIUS: rescate en dos días hábiles desde el 18 de enero",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-31-december",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si cobrás en stablecoins, fijate quién la emite y bajo qué regla."
+    },
+    {
+     "titulo": "Encuesta en Reino Unido: la mitad se siente incómoda con que un agente de IA mueva plata entre sus propias cuentas",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-30-december",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Si ofrecés automatizaciones con dinero, dejá la aprobación final en manos del cliente."
+    },
+    {
+     "titulo": "Azerbaiyán: un banco lanza un agente de IA que compra y paga con Mastercard Agent Pay desde su app",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-31-december",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "Las tiendas van a necesitar catálogos que un agente pueda leer."
+    },
+    {
+     "titulo": "India: una comisión parlamentaria considera prematuro regular cripto de forma integral",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-30-december",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "El país suma unos 44 millones de tenedores y el gobierno ve riesgos en las stablecoins extranjeras."
+    },
+    {
+     "titulo": "Más de 150 bancos de Singapur se comprometen a compensar pérdidas por fallas en su ciberseguridad",
+     "fuentes": [
+      {
+       "nombre": "Behind Fintech",
+       "url": "https://behindfintech.substack.com/p/behind-fintech-daily-31-december",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "No cubre estafas en general: el cuidado propio sigue siendo necesario."
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "nombre": "Eventos",
+   "titulo": "Eventos de infoproductos, afiliados, creadores y negocios online",
+   "noticias": [
+    {
+     "titulo": "Confirmado · Hotmart FIRE Sessions Bogotá 2027: 11 y 12 de junio, Chamorro City Hall",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://fire-sessions.hotmart.app/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: asistir si podés viajar; decidilo hoy 31 de diciembre porque desde mañana sube el precio. Es el más alineado con infoproductos y afiliados para hispanohablantes, con más de 30 oradores anunciados.",
+     "lugar": "Bogotá, Colombia",
+     "costo": "US$177 hasta el 31 de diciembre; US$217 desde el 1 de enero",
+     "eje": "Infoproductos"
+    },
+    {
+     "titulo": "Confirmado · Hotmart FIRE 2027: 26 al 28 de agosto, Expominas, Belo Horizonte",
+     "fuentes": [
+      {
+       "nombre": "Hotmart",
+       "url": "https://fire.hotmart.app/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Es el evento principal de Hotmart. Entradas a la venta. Oradores y traducción al español: por confirmar.",
+     "lugar": "Belo Horizonte, Brasil",
+     "costo": "R$ 1.207 (BIZ) o R$ 2.707 (VIP); sube con el cambio de año",
+     "eje": "Infoproductos"
+    },
+    {
+     "titulo": "Online · The $27 Offer Summit: 20 al 22 de abril de 2027",
+     "fuentes": [
+      {
+       "nombre": "Destini Copp",
+       "url": "https://www.destinicopp.com/blog/virtual-summits-accepting-speaker-applications-2027",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Trata de productos de bajo costo creados con IA y vendidos con tráfico pago, algo aplicable a tus infoproductos para mayores de 45. En inglés.",
+     "lugar": "Online",
+     "costo": "Por confirmar",
+     "eje": "Infoproductos"
+    },
+    {
+     "titulo": "Confirmado · Afiliados Brasil 2027: 19 al 21 de mayo, Centro de Convenções Frei Caneca, San Pablo",
+     "fuentes": [
+      {
+       "nombre": "Afiliados Brasil",
+       "url": "https://afiliadosbrasil.com.br/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      },
+      {
+       "nombre": "Afiliados Brasil (entradas)",
+       "url": "https://afiliadosbrasil.com.br/ingresso/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Afiliados, ventas y contactos con el mercado brasileño; ya publicó precios. Pesa el idioma si no trabajás con Brasil.",
+     "lugar": "San Pablo, Brasil",
+     "costo": "Lote 1: R$ 148 (Gold) o R$ 398 (VIP); el lote siguiente es R$ 198 y R$ 498, sin fecha de cambio publicada",
+     "eje": "Marketing de afiliados"
+    },
+    {
+     "titulo": "Confirmado · Affiliate Summit West 2027: 26 al 28 de enero, Caesars Forum, Las Vegas",
+     "fuentes": [
+      {
+       "nombre": "Affiliate Summit",
+       "url": "https://www.affiliatesummit.com/west/attend/faqs",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: descartar el viaje esta vez, por la fecha tan cercana, salvo que ya tengas reuniones allá. Reúne afiliados, marcas y redes de EE.UU.; en paralelo se hace Creator Economy Live West (27 y 28 de enero).",
+     "lugar": "Las Vegas, Estados Unidos",
+     "costo": "Por confirmar: el sitio oficial no lo muestra en la página consultada",
+     "eje": "Marketing de afiliados"
+    },
+    {
+     "titulo": "Cambio de fecha · Affiliate World Dubai pasó de marzo de 2026 al 24 y 25 de febrero de 2027",
+     "fuentes": [
+      {
+       "nombre": "Affiliate World",
+       "url": "https://affiliateworldevents.com/dubai",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      },
+      {
+       "nombre": "iGamingXP",
+       "url": "https://igamingxp.com/affiliate-world-global-2026-postponed/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: descartar. Apunta a compra de medios y afiliados de gran volumen, con costo y viaje altos para tu perfil. En el Dubai World Trade Centre; la página dice que las entradas salen a la venta pronto.",
+     "lugar": "Dubái, Emiratos Árabes Unidos",
+     "costo": "US$912 afiliados o US$1.291 empresas y agencias, precio de oferta; la venta figura como «próximamente»",
+     "eje": "Marketing de afiliados"
+    },
+    {
+     "titulo": "Confirmado · Affiliate Summit East 2027: 26 y 27 de julio, New York Marriott Marquis",
+     "fuentes": [
+      {
+       "nombre": "Affiliate Summit",
+       "url": "https://www.affiliatesummit.com/east",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Afiliados, tráfico pago y alianzas en EE.UU.; útil si combinás el viaje con reuniones con clientes.",
+     "lugar": "Nueva York, Estados Unidos",
+     "costo": "Gratis para afiliados y compradores de medios según el sitio; resto por confirmar",
+     "eje": "Marketing de afiliados"
+    },
+    {
+     "titulo": "Por confirmar · Lat Creators Summit 2027 (México): el sitio indica 15 y 16 de abril, sede a confirmar",
+     "fuentes": [
+      {
+       "nombre": "Lat Creators Summit",
+       "url": "https://creatorssummit.mx/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Creadores y alianzas con marcas. El sitio menciona como aliado al municipio de Querétaro, pero no confirma la sede.",
+     "lugar": "México, ciudad por confirmar",
+     "costo": "Acceso gratuito; pase PRO con precio por confirmar",
+     "eje": "Economía de creadores"
+    },
+    {
+     "titulo": "Confirmado · 1 Billion Followers Summit 2027: 8 al 10 de enero, Jumeirah Emirates Towers, DIFC y Museum of the Future",
+     "fuentes": [
+      {
+       "nombre": "1 Billion Summit",
+       "url": "https://www.1billionsummit.com/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: descartar el viaje por la cercanía; monitorear anuncios. Es una cumbre de referencia de la economía de creadores.",
+     "lugar": "Dubái, Emiratos Árabes Unidos",
+     "costo": "Por confirmar: el sitio oficial no mostraba precios al consultarlo",
+     "eje": "Economía de creadores"
+    },
+    {
+     "titulo": "Confirmado · Creator Economy Live East 2027: 28 de julio, New York Marriott Marquis",
+     "fuentes": [
+      {
+       "nombre": "Creator Economy Live",
+       "url": "https://www.creatoreconomylive.com/east/attend",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Marcas, agencias y creadores; queda pegado a Affiliate Summit East. La página todavía muestra restos de la fecha 2026.",
+     "lugar": "Nueva York, Estados Unidos",
+     "costo": "Por confirmar",
+     "eje": "Economía de creadores"
+    },
+    {
+     "titulo": "Por confirmar · IAB Now 2027: sin fecha anunciada (en 2026 fue el 25 de agosto)",
+     "fuentes": [
+      {
+       "nombre": "Cadena 3",
+       "url": "https://www.cadena3.com/noticia/sociedad/iab-now-2026-reunira-a-lideres-del-marketing-los-medios-y-la-publicidad-digital-en-buenos-aires_580800",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "lugar": "Ciudad de Buenos Aires, Argentina (sede de 2026)",
+     "costo": "Por confirmar; en 2026 la inscripción fue gratuita",
+     "porque": "Acción: monitorear. Publicidad digital, medios y plataformas; en 2026 tuvo paneles de influencers y marketing de afiliados.",
+     "eje": "Tráfico pago"
+    },
+    {
+     "titulo": "Confirmado · SEOcamp 2027: jueves 11 de marzo, Sala Siranush, Palermo",
+     "fuentes": [
+      {
+       "nombre": "SEOcamp",
+       "url": "https://eleven.agency/seocamp/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "lugar": "Ciudad de Buenos Aires, Argentina",
+     "costo": "Virtual gratis; presencial US$25 en preventa 2, después US$30",
+     "porque": "Acción: asistir en modalidad virtual, que es gratis. SEO, búsqueda con IA y adquisición digital, útil para NIGOZ y para vender online. Las dos primeras tandas presenciales ya se agotaron.",
+     "eje": "Redes sociales y negocios online (Argentina)"
+    },
+    {
+     "titulo": "Confirmado · Social Media Day Córdoba 2027: viernes 9 de abril, Universidad Blas Pascal",
+     "fuentes": [
+      {
+       "nombre": "Social Media Day",
+       "url": "https://smday.com.ar/cordoba/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      },
+      {
+       "nombre": "Eventbrite",
+       "url": "https://www.eventbrite.com.ar/o/social-media-day-argentina-8950152559",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: asistir. Marketing, IA y redes en tu ciudad, bueno para contactos y posibles clientes. Entradas a la venta. Ojo: la web todavía mezcla datos de 2026 (12 de marzo); Eventbrite indica 9 de abril de 2027.",
+     "lugar": "Córdoba capital, Argentina",
+     "costo": "$50.000 anticipada hasta el 31 de enero; después $100.000",
+     "eje": "Redes sociales y negocios online (Argentina)"
+    },
+    {
+     "titulo": "Confirmado, sede por confirmar · Emprendefest, gira 2027: Córdoba, 29 de mayo",
+     "fuentes": [
+      {
+       "nombre": "Emprendefest",
+       "url": "https://marcas-emprendefest.com/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Es de emprendedores en general, no de infoproductos: sirve para captar clientes locales. La gira suma San Rafael (20/3), Jujuy (19/6), Rosario (28/8) y Neuquén (2/10). Entradas: por confirmar.",
+     "lugar": "Córdoba capital, Argentina",
+     "costo": "Por confirmar",
+     "eje": "Redes sociales y negocios online (Argentina)"
+    },
+    {
+     "titulo": "Confirmado · Social Media Day Buenos Aires 2027: miércoles 30 de junio, Usina del Arte",
+     "fuentes": [
+      {
+       "nombre": "Social Media Day",
+       "url": "https://smday.com.ar/buenosaires/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      },
+      {
+       "nombre": "Eventbrite",
+       "url": "https://www.eventbrite.com.ar/e/social-media-day-buenos-aires-2027-tickets-2007083728461",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "porque": "Acción: monitorear. Marketing, contenido e IA, con marcas y agencias. Entradas a la venta. Si vas a Córdoba, decidí después si suma viajar. La agenda de la web sigue mostrando la de 2026.",
+     "lugar": "La Boca, Ciudad de Buenos Aires, Argentina",
+     "costo": "$100.000 anticipada; general $200.000; on demand $60.000 (sin fecha límite publicada)",
+     "eje": "Redes sociales y negocios online (Argentina)"
+    },
+    {
+     "titulo": "Confirmado, sede por confirmar · eCommerce DAY Argentina 2027: jueves 19 de agosto",
+     "fuentes": [
+      {
+       "nombre": "eCommerce DAY",
+       "url": "https://ecommerceday.org/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      },
+      {
+       "nombre": "eCommerce Institute",
+       "url": "https://ecommerce.institute/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "lugar": "Ciudad de Buenos Aires, Argentina",
+     "costo": "Por confirmar",
+     "porque": "Acción: monitorear. Comercio electrónico y negocios digitales, con marcas y proveedores que pueden ser clientes. El sitio argentino todavía mezcla datos de la edición 2026.",
+     "eje": "Redes sociales y negocios online (Argentina)"
+    },
+    {
+     "titulo": "Por confirmar · eCommerce Go Córdoba 2027: sin fecha anunciada (en 2026 fue el 23 de julio)",
+     "fuentes": [
+      {
+       "nombre": "CACE",
+       "url": "https://cace.org.ar/blogs/news/el-ecommerce-go-cordoba-2026-buscara-transformar-los-negocios-digitales-bajo-el-eje-de-la-accion-y-la-rentabilidad",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "lugar": "Córdoba capital, Argentina (sede de 2026)",
+     "costo": "Por confirmar",
+     "porque": "Acción: monitorear de cerca. Es en tu ciudad y reúne comercios y emprendedores que venden online, buen lugar para conseguir clientes.",
+     "eje": "Redes sociales y negocios online (Argentina)"
+    },
+    {
+     "titulo": "Por confirmar · Mercado Libre Experience 2027: sin fecha anunciada (en 2026 fue el 10 de septiembre)",
+     "fuentes": [
+      {
+       "nombre": "Economis",
+       "url": "https://economis.com.ar/segunda-edicion-mercado-libre-experience/",
+       "fecha": "verificado el 28 de diciembre de 2026"
+      }
+     ],
+     "lugar": "Ciudad de Buenos Aires, Argentina (sede de 2026)",
+     "costo": "Por confirmar; en 2026 la entrada general arrancó en $75.000",
+     "porque": "Acción: monitorear. Ventas online, publicidad y contactos con pymes. No hay confirmación de que se repita en 2027.",
+     "eje": "Redes sociales y negocios online (Argentina)"
+    }
+   ]
+  }
+ ]
+}
