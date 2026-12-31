@@ -1,0 +1,239 @@
+{
+ "actualizado": "2026-12-31",
+ "temas": "salud, trabajo y dinero, tecnología, y familia y vida de las personas de más de 50, en Argentina y en el mundo.",
+ "nota": "Selección del 31 de diciembre de 2026: 17 noticias (salud 4, trabajo 5, tecnologia 4, familia 4). Mezcla aproximada: 7 de medios argentinos y 10 del resto del mundo (EE.UU., Reino Unido y España). Abrieron y se usaron: Infobae, La Nación, Medical News Today, Perfil, InvestmentNews, The Motley Fool, LBC, Libre Mercado, 0264Noticias, Click2Houston, Which?, Shaunti.com y 65YMÁS. Abrieron sin aportar notas nuevas: MoneySavingExpert, Pensions Age, elDiario.es, La Tercera, Healthline, Age UK, KFF, Next Avenue, El Cronista, iProfesional, OMS, ANSES y PAMI (las dos últimas sin noticias fechadas). No abrieron: AARP (403), Clarín y NPR (503). El resto de la lista no se intentó. Varias cifras vienen de encuestas; las ideas de producto son sugerencias.",
+ "secciones": [
+  {
+   "id": "salud",
+   "nombre": "Salud",
+   "titulo": "Salud física y mental",
+   "noticias": [
+    {
+     "titulo": "Sentirse solo de forma sostenida se asocia con más demencia; la soledad ocasional, no",
+     "fuentes": [
+      {
+       "nombre": "Medical News Today",
+       "url": "https://www.medicalnewstoday.com/articles/chronic-loneliness-linked-38-higher-dementia-risk-30-year-study",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "estudio francés publicado en Aging & Mental Health: en mayores de 65 seguidos durante años, la soledad crónica se asoció con 38% más riesgo de demencia. Se analizaron 1.540 de los 3.777 participantes y no prueba causa y efecto.",
+     "idea": "un test amable «¿Es un mal día o hace meses que me siento solo?», con tres primeros pasos concretos."
+    },
+    {
+     "titulo": "Pesas después de los 50: entrenar la fuerza antes de extrañarla",
+     "fuentes": [
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/salud/fitness/las-razones-por-las-que-es-fundamental-levantar-pesas-nid28122026/",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "es una columna que liga el músculo con autonomía, equilibrio y movilidad: levantarse de una silla, subir escaleras, cargar bolsas. Pide programa adaptado, progresión y supervisión cuando haga falta; no hace falta levantar mucho peso.",
+     "idea": "un desafío de enero «Fuerza para la vida real», con ejercicios atados a tareas cotidianas y apto médico previo."
+    },
+    {
+     "titulo": "Melatonina o magnesio para dormir: la evidencia es limitada y hay interacciones",
+     "fuentes": [
+      {
+       "nombre": "La Nación",
+       "url": "https://www.lanacion.com.ar/salud/descanso/melatonina-o-magnesio-cual-es-mejor-para-cuando-no-se-puede-dormir-de-corrido-nid29122026/",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "los dos se venden sin receta, pero pueden interactuar con anticoagulantes, antihipertensivos, anticonvulsivos y remedios para la diabetes. La nota no habla específicamente de mayores.",
+     "idea": "una ficha «Antes de tomar algo para dormir», con la lista de remedios para mostrarle al médico o farmacéutico."
+    },
+    {
+     "titulo": "Demencia: una perra de terapia generó más respuesta que un gato robot",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/generacion-silver/2026/12/29/perra-de-terapia-versus-gato-robotico-el-estudio-argentino-premiado-que-comparo-dos-formas-de-llegar-a-personas-con-demencia/",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "estudio argentino premiado en el congreso de gerontología: las dos opciones ayudaron, y con la perra hubo más placer, atención e interés. La nota no informa cuántas personas participaron, así que es una señal, no una prueba.",
+     "idea": "una guía para familias «Cómo conectar en la visita»: mascotas, fotos y recuerdos como disparadores de charla."
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "nombre": "Trabajo y dinero",
+   "titulo": "Trabajo, ingresos y jubilación",
+   "noticias": [
+    {
+     "titulo": "ANSES oficializa 1,52% para enero: la mínima con bono queda en $530.694",
+     "fuentes": [
+      {
+       "nombre": "Perfil",
+       "url": "https://www.perfil.com/economia/anses-oficializo-el-aumento-de-las-jubilaciones-de-enero-2027-cuanto-se-cobrara-con-el-bono-de-70.000-a7X8u3Q2L0RX",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Resolución 347/2026: mínima de $460.694,41 más bono de $70.000. Como el bono sigue congelado, quien cobra mínima y bono sube en la práctica cerca de 1,32%.",
+     "idea": "una placa «Cuánto cobro en enero y cuánto aumentó de verdad», con una planilla simple de gastos del mes."
+    },
+    {
+     "titulo": "EE.UU.: 64% de los votantes de más de 50 está preocupado por su bolsillo",
+     "fuentes": [
+      {
+       "nombre": "InvestmentNews (encuesta AARP)",
+       "url": "https://www.investmentnews.com/retirement-planning/retirement-cost-fears-grip-older-americans-ahead-of-new-congress/269606",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "encuesta a 1.200 votantes: 89% pone la protección de la Seguridad Social como prioridad, más de 80% teme que los gastos de salud se coman el haber y la mitad señala los precios de los alimentos.",
+     "idea": "un cuestionario a la audiencia «¿Qué gasto te preocupa más en 2027?» para elegir el próximo producto."
+    },
+    {
+     "titulo": "EE.UU. 2027: más haber y más margen para trabajar antes de la edad plena",
+     "fuentes": [
+      {
+       "nombre": "The Motley Fool",
+       "url": "https://www.fool.com/retirement/social-security/2026/12/28/3-social-security-2027-may-surprise-americans/",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "los beneficios suben 3,6% y quienes cobran antes de la edad plena podrán ganar hasta US$25.560 al año (antes US$24.480) sin retenciones. El tope de sueldo que aporta pasa a US$192.300.",
+     "idea": "para audiencia en EE.UU.: una calculadora «¿Puedo cobrar y seguir trabajando sin que me descuenten?»."
+    },
+    {
+     "titulo": "Reino Unido: un demógrafo plantea que la edad de retiro sostenible sería 80",
+     "fuentes": [
+      {
+       "nombre": "LBC",
+       "url": "https://www.lbc.co.uk/article/optimal-age-for-retirement-is-80-data-expert-5Hjdq8B_2/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "Stephen Shaw propone bajar la carga de a poco en vez de cortar de golpe. Es la opinión de un experto, no una medida: la edad estatal es 66 y está subiendo a 67. La nota cita que en 2027 habrá unas tres personas en edad de trabajar por cada mayor de 65.",
+     "idea": "un debate «¿Retiro de golpe o de a poco?» y una guía para pensar un trabajo parcial o de mentoría."
+    },
+    {
+     "titulo": "España: un empresario dice que para ciertos puestos prefiere mayores de 40 o 50",
+     "fuentes": [
+      {
+       "nombre": "Libre Mercado",
+       "url": "https://www.libertaddigital.com/libremercado/2026-12-28/un-empresario-desmonta-el-mito-del-edadismo-segun-el-puesto-de-trabajo-prefiero-a-personas-de-40-o-50-anos-7510165/",
+       "fecha": "28 de diciembre de 2026"
+      }
+     ],
+     "porque": "destaca la confianza y la responsabilidad, pero para puestos tecnológicos busca veinteañeros. La nota suma que más del 56% de los 2,42 millones de desempleados tiene más de 45. Es un testimonio, no una tendencia medida.",
+     "idea": "un ejercicio «Mi ventaja en una frase»: convertir experiencia y confiabilidad en ejemplos concretos para el CV y la entrevista."
+    }
+   ]
+  },
+  {
+   "id": "tecnologia",
+   "nombre": "Tecnología",
+   "titulo": "Tecnología, IA y seguridad",
+   "noticias": [
+    {
+     "titulo": "San Juan: un falso beneficio para jubilados le costó $745.000",
+     "fuentes": [
+      {
+       "nombre": "0264Noticias",
+       "url": "https://www.0264noticias.com.ar/noticias/2026/12/30/122790-una-jubilada-de-76-anos-cayo-en-el-engano-de-un-falso-subsidio-y-le-sacaron-casi-un-millon-de-pesos",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "a una mujer de 76 la llamó un supuesto empleado de Ecogas, siguió por WhatsApp con el logo de la empresa, la guio para hacer transferencias y le pidió una videollamada con gestos. Después apareció otra extracción no autorizada.",
+     "idea": "un video corto «Si te piden transferir o mirar a la cámara para darte un beneficio, cortá»."
+    },
+    {
+     "titulo": "Texas: a los 78 perdió más de US$150.000 con un falso agente que decía protegerla",
+     "fuentes": [
+      {
+       "nombre": "Click2Houston (KPRC 2)",
+       "url": "https://click2houston.com/news/local/2026/12/29/78-year-old-katy-woman-loses-more-than-150k-in-fraud-scheme-that-was-my-retirement",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "todo empezó con una alerta falsa de Apple; durante semanas la hicieron pagar con tarjetas de regalo, transferencias y cripto, le pidieron borrar mensajes y vigilaban su teléfono. Lo descubrió y se lo contó a su hija.",
+     "idea": "una «palabra clave familiar» y una regla: quien te pide guardar el secreto es el estafador."
+    },
+    {
+     "titulo": "Reino Unido: un SMS de un gran pago en tu cuenta te lleva a llamar al estafador",
+     "fuentes": [
+      {
+       "nombre": "Which?",
+       "url": "https://www.which.co.uk/news/article/the-latest-scam-alerts-from-which-aBRLy2b02WkC",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "el mensaje imita a Barclays, da un número y del otro lado presionan para entregar datos o pasar la plata a una cuenta «segura». El truco sirve con cualquier banco.",
+     "idea": "una tarjeta para el monedero: «No llames al número del mensaje; llamá al del dorso de tu tarjeta»."
+    },
+    {
+     "titulo": "Siete charlas sobre IA para el brindis: de los trámites a las voces clonadas",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/generacion-silver/2026/12/31/lo-que-un-silver-tiene-que-saber-sobre-la-ia-antes-del-brindis-de-fin-de-ano-siete-conversaciones-para-arrancar-el-2027/",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "repasa asistentes de voz, agentes que hacen gestiones, lectura de análisis médicos, empleo y clonación de voz. Recomienda cautela con las claves y que el diagnóstico siga en manos del médico.",
+     "idea": "un mazo «Sobremesa sin miedo a la IA»: preguntas para que hijos, padres y nietos prueben y conversen juntos."
+    }
+   ]
+  },
+  {
+   "id": "familia",
+   "nombre": "Familia y vida",
+   "titulo": "Familia, pareja y vínculos",
+   "noticias": [
+    {
+     "titulo": "Texas cierra un programa de apoyo a abuelos que crían a sus nietos",
+     "fuentes": [
+      {
+       "nombre": "Click2Houston (KPRC 2)",
+       "url": "https://click2houston.com/news/local/2026/12/29/texas-ends-program-that-helped-grandparents-relatives-raise-children-outside-foster-care",
+       "fecha": "29 de diciembre de 2026"
+      }
+     ],
+     "porque": "el estado lo atribuye a un fuerte recorte de fondos federales. En su último año dio ayuda intensiva a más de 347 cuidadores con 600 chicos.",
+     "idea": "una guía «Abuelos a cargo»: papeles, asignaciones disponibles en Argentina y redes de apoyo."
+    },
+    {
+     "titulo": "El miedo a ser el último que guarda sus propios recuerdos",
+     "fuentes": [
+      {
+       "nombre": "Infobae",
+       "url": "https://www.infobae.com/generacion-silver/2026/12/30/miedo-a-envejecer-a-olvidar-y-a-no-tener-testigos-el-dilema-de-quienes-son-los-ultimos-guardianes-de-su-propia-historia/",
+       "fecha": "30 de diciembre de 2026"
+      }
+     ],
+     "porque": "columna con testimonios: aparecen el temor a la soledad, a ser una carga, a depender de otros y a que no queden testigos de la propia vida.",
+     "idea": "un producto «Mi historia contada»: un cuaderno o audios con preguntas para que los nietos entrevisten a sus abuelos."
+    },
+    {
+     "titulo": "Fiestas con el nido vacío: aflojar tradiciones y sumar otros vínculos",
+     "fuentes": [
+      {
+       "nombre": "Shaunti Feldhahn (blog)",
+       "url": "https://shaunti.com/2026/12/the-empty-nest-christmas-letting-go-and-finding-new-joy/",
+       "fecha": "15 de diciembre de 2026"
+      }
+     ],
+     "porque": "propone ofrecer fechas alternativas, preguntar a los hijos qué tradiciones quieren conservar e invertir en la pareja y los amigos. Es un blog de orientación cristiana, sin datos. Es anterior a la última edición y no había salido.",
+     "idea": "para Nido vacío: un plan de enero «La casa en silencio», con una actividad de pareja o amistad por semana."
+    },
+    {
+     "titulo": "España: los mayores hacen balance de 2026, con avances y deudas",
+     "fuentes": [
+      {
+       "nombre": "65YMÁS",
+       "url": "https://www.65ymas.com/sociedad/victorias-mayores-en-2026-secretaria-estado-dependencia-publicidad-contra-edadismo_88867_102.html",
+       "fecha": "31 de diciembre de 2026"
+      }
+     ],
+     "porque": "destaca la estrategia estatal contra la soledad no deseada y un manifiesto contra el edadismo en la publicidad (77% de los anuncios de 2025 no incluía mayores, según un estudio). Queda pendiente la discriminación al contratar.",
+     "idea": "una convocatoria «Mostrame un aviso que te represente (o que te ofenda)» para abrir conversación con la audiencia."
+    }
+   ]
+  }
+ ]
+}
